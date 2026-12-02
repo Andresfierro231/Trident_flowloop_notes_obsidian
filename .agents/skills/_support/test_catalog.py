@@ -39,12 +39,26 @@ class CatalogChecks(unittest.TestCase):
         cases = {'equations':'trident-equation-audit', 'citations':'trident-source-check',
                  'failures':'trident-debug', 'scoped diff':'trident-code-review',
                  'Obsidian':'trident-obsidian', 'LaTeX':'trident-manuscript',
-                 'Slurm':'trident-hpc-jobs'}
+                 'Slurm':'trident-hpc-jobs', 'research prose':'trident-writing'}
         for query, expected in cases.items():
             selected = [item['name'] for item in items if query.casefold() in
                         (item['name']+' '+item['description']).casefold()]
             self.assertIn(expected, selected)
         self.assertFalse([item for item in items if 'unrelated arithmetic' in item['description']])
+
+
+    def test_writing_guide_is_accessible_through_existing_aliases(self):
+        catalog.link_checkout(self.target, True, self.pack, self.index)
+        guide = self.target/'.agents/skills/trident-writing/WRITING_SKILLS.md'
+        self.assertTrue(guide.is_file())
+        self.assertEqual(guide.read_bytes(), (self.pack/'trident-writing/WRITING_SKILLS.md').read_bytes())
+        self.assertGreater(catalog.check_writing_links(self.pack), 0)
+
+    def test_missing_nested_writing_template_is_detected(self):
+        template = self.pack/'trident-writing/templates/citation-map.md'
+        template.unlink()
+        with self.assertRaises(ValueError):
+            catalog.validate(self.pack, self.index)
 
     def test_dry_run_writes_nothing(self):
         result = catalog.link_checkout(self.target, False, self.pack, self.index)

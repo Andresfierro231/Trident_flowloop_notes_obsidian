@@ -30,3 +30,8 @@ before repeating literature discovery.
 
 Use text/numeric inspection first. Source images follow the owning visual-access
 rule. Keep missing-source questions specific; continue independent verified work.
+
+When a reading informs a research choice or manuscript claim, use
+[literature-to-research guidance](../trident-writing/references/literature-to-research.md)
+to link insight, decision, actual use and citation in existing owner records.
+Bibliographic identity alone does not verify claim support or implementation.

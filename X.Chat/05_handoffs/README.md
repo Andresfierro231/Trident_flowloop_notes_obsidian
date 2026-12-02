@@ -27,3 +27,5 @@ Use YYYY-MM-DD_TASK-ID_short_topic.md for new coherent tasks. Keep old handoffs 
 
 
 - [OPS-012: existing Trident skills strengthened](2026-12-02_OPS-012_skill_strengthening.md).
+
+- [OPS-012: writing skill tree and literature-use records](2026-12-02_OPS-012_writing_skill_tree.md).

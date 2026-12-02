@@ -2,7 +2,7 @@
 title: Trident on-demand skills
 status: maintained
 owner: notes skill pack
-updated: 2026-11-04
+updated: 2026-12-02
 tags: [project/trident, doc/index, domain/agent_coordination]
 ---
 
@@ -22,6 +22,9 @@ only for a distinct required subtask. Existing owner instructions and user scope
 | [trident-manuscript](.agents/skills/trident-manuscript/SKILL.md) | Revise or build the Trident LaTeX manuscripts while preserving author format, bibliography alignment and existing build checks. |
 | [trident-obsidian](.agents/skills/trident-obsidian/SKILL.md) | Maintain Obsidian wikilinks, embeds, properties and note organization when editing the Trident notes vault. |
 | [trident-source-check](.agents/skills/trident-source-check/SKILL.md) | Verify citations and original property correlations when adding references, tracing coefficients or checking scientific claims. |
+| [trident-writing](.agents/skills/trident-writing/SKILL.md) | Draft or edit research prose, remove empty AI phrasing, plan paper arguments, and connect literature insights to research decisions and citations. |
+
+Writing papers or revising research prose? Read the [writing skills guide](.agents/skills/trident-writing/WRITING_SKILLS.md), then only its relevant branch.
 
 Optional offline lookup: `python3 .agents/skills/_support/catalog.py list --match equation`.
 [Maintenance, setup and source provenance](.agents/skills/_support/README.md)

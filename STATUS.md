@@ -57,3 +57,9 @@ tasks; the proposal's agent status owns manuscript claims.
 
 
 - OPS-012 / Trident coordinator — seven existing skills strengthened; no new automatic workflows. Checks passed; exact Git/Box publication receipts remain with the modeling run. Handoff: X.Chat/05_handoffs/2026-12-02_OPS-012_skill_strengthening.md.
+
+- OPS-012 / Trident coordinator: writing-tree implementation and literature-use
+  records implemented; eight discoverable skills, five conditional writing branches,
+  four templates. Handoff: X.Chat/05_handoffs/2026-12-02_OPS-012_writing_skill_tree.md.
+  Actual Git/Box delivery and checks are recorded in the modeling run; no active
+  manuscript or scientific scope change.

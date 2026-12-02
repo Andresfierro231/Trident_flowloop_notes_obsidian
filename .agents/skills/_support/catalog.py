@@ -61,7 +61,7 @@ def render(items):
 title: Trident on-demand skills
 status: maintained
 owner: notes skill pack
-updated: 2026-11-04
+updated: 2026-12-02
 tags: [project/trident, doc/index, domain/agent_coordination]
 ---
 
@@ -78,14 +78,37 @@ only for a distinct required subtask. Existing owner instructions and user scope
     rows = '\n'.join(f"| [{item['name']}]({item['path']}) | {item['description']} |" for item in items)
     return header + rows + '''
 
+Writing papers or revising research prose? Read the [writing skills guide](.agents/skills/trident-writing/WRITING_SKILLS.md), then only its relevant branch.
+
 Optional offline lookup: `python3 .agents/skills/_support/catalog.py list --match equation`.
 [Maintenance, setup and source provenance](.agents/skills/_support/README.md)
 are needed only when adding/updating skills or setting up another checkout.
 '''
 
 
+
+def check_writing_links(pack):
+    """Check the optional writing subtree; no external requests or alias traversal."""
+    writing = pack / 'trident-writing'
+    count = 0
+    if not writing.is_dir():
+        return count
+    for path in sorted(writing.rglob('*.md')):
+        if path.is_symlink():
+            raise ValueError('Writing references must be owned regular files')
+        for target in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf-8')):
+            if '://' in target or target.startswith('#'):
+                continue
+            destination = target.split('#', 1)[0]
+            if destination and not (path.parent / destination).is_file():
+                raise ValueError(f'{path}: broken writing reference {target}')
+            count += 1
+    return count
+
+
 def validate(pack=PACK, catalog=None):
     items = entries(pack)
+    writing_links = check_writing_links(pack)
     expected = render(items)
     if len(expected) > MAX_CATALOG:
         raise ValueError('Catalog budget exceeded')
@@ -118,6 +141,7 @@ def validate(pack=PACK, catalog=None):
                 raise ValueError('Broken catalog link: ' + destination)
     discovery = '\n'.join(item['name'] + ' ' + item['description'] + ' ' + str(pack/item['name']/'SKILL.md') for item in items)
     return {'status': 'passed', 'skills': len(items),
+            'writing_local_links': writing_links,
             'description_characters': sum(len(item['description']) for item in items),
             'discovery_characters_including_paths': len(discovery),
             'discovery_tokens_rough_estimate': math.ceil(len(discovery)/4),

@@ -164,6 +164,109 @@
         "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
         "local_notice": "licenses/mattpocock_skills.txt"
       }
+    },
+    {
+      "repository": "msimchowitz/writing-skills",
+      "revision": "214981fe02326f27b0fc8790d00eb4b731607073",
+      "review_date": "2026-12-02",
+      "files": [
+        {
+          "path": "for-agents/academic-voice/SKILL.md",
+          "url": "https://raw.githubusercontent.com/msimchowitz/writing-skills/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/academic-voice/SKILL.md",
+          "sha256": "8696023f2d243a620122716fbefc394d2aae17dffd7c77c17983e24960eac82c",
+          "bytes": 4541
+        }
+      ],
+      "local_skills": [
+        "trident-writing"
+      ],
+      "adopted": "Selected argument-planning, citation-mapping, semantic preservation and academic explanation concepts; exact adaptations are mapped in the writing-methods record.",
+      "not_adopted": "Automatic full-paper generation, reviewer-score acceptance, autonomous agents or visual inspection, rigid word/punctuation bans, and mandatory repeated draft output.",
+      "reuse": "Original Trident wording and templates; no upstream skill bodies or executable scripts vendored.",
+      "upstream_license": {
+        "source_path": "LICENSE",
+        "sha256": "440dcfb890f65fd7ece3aad27a00432742fce7f92603c2f43997d7a6fdd75078",
+        "local_notice": "licenses/msimchowitz_writing-skills.txt"
+      }
+    },
+    {
+      "repository": "blader/humanizer",
+      "revision": "a32f24407364c74c812b43c15926d638bee1e072",
+      "review_date": "2026-12-02",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "url": "https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md",
+          "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+          "bytes": 33628
+        }
+      ],
+      "local_skills": [
+        "trident-writing"
+      ],
+      "adopted": "Selected argument-planning, citation-mapping, semantic preservation and academic explanation concepts; exact adaptations are mapped in the writing-methods record.",
+      "not_adopted": "Automatic full-paper generation, reviewer-score acceptance, autonomous agents or visual inspection, rigid word/punctuation bans, and mandatory repeated draft output.",
+      "reuse": "Original Trident wording and templates; no upstream skill bodies or executable scripts vendored.",
+      "upstream_license": {
+        "source_path": "LICENSE",
+        "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+        "local_notice": "licenses/blader_humanizer.txt"
+      }
+    },
+    {
+      "repository": "docwriter-org/plain-writing-skill",
+      "revision": "f0d3630983ac7a82aa580f1c1509d72df739ee12",
+      "review_date": "2026-12-02",
+      "files": [
+        {
+          "path": "skills/plain-writing/SKILL.md",
+          "url": "https://raw.githubusercontent.com/docwriter-org/plain-writing-skill/f0d3630983ac7a82aa580f1c1509d72df739ee12/skills/plain-writing/SKILL.md",
+          "sha256": "a8872867695a9715b64c0e7a2d51d72ae130c99cc25627c94e0e06558b42268b",
+          "bytes": 14297
+        }
+      ],
+      "local_skills": [
+        "trident-writing"
+      ],
+      "adopted": "Selected argument-planning, citation-mapping, semantic preservation and academic explanation concepts; exact adaptations are mapped in the writing-methods record.",
+      "not_adopted": "Automatic full-paper generation, reviewer-score acceptance, autonomous agents or visual inspection, rigid word/punctuation bans, and mandatory repeated draft output.",
+      "reuse": "Original Trident wording and templates; no upstream skill bodies or executable scripts vendored.",
+      "upstream_license": {
+        "source_path": "LICENSE",
+        "sha256": "39faf3ed00fe4fe65ffb58cf1d5e8444e193d52f3c0c08437cbfca65e974b1fd",
+        "local_notice": "licenses/docwriter-org_plain-writing-skill.txt"
+      }
+    },
+    {
+      "repository": "google-research/paper-orchestra",
+      "revision": "d9bae997e793a015ed38bb1605be9eb58c00284f",
+      "review_date": "2026-12-02",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/google-research/paper-orchestra/d9bae997e793a015ed38bb1605be9eb58c00284f/README.md",
+          "sha256": "6d48d5b964cb09e8362541a7c5c0df800e8b179636415299a66abc562863a795",
+          "bytes": 4967
+        },
+        {
+          "path": "external/PaperOrchestra_arxiv2604.05018v1.html",
+          "url": "https://arxiv.org/html/2604.05018v1",
+          "sha256": "d466d3200eb887e4f2f43d501351ca4fe171e2ec60a50ffb751edb2d5ce0bc31",
+          "bytes": 818118,
+          "read_scope": "Section4 and AppendixA; benchmark construction Section3 consulted; no rendered figure inspection"
+        }
+      ],
+      "local_skills": [
+        "trident-writing"
+      ],
+      "adopted": "Selected argument-planning, citation-mapping, semantic preservation and academic explanation concepts; exact adaptations are mapped in the writing-methods record.",
+      "not_adopted": "Automatic full-paper generation, reviewer-score acceptance, autonomous agents or visual inspection, rigid word/punctuation bans, and mandatory repeated draft output.",
+      "reuse": "Original Trident wording and templates; no upstream skill bodies or executable scripts vendored.",
+      "upstream_license": {
+        "source_path": "LICENSE",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "local_notice": "licenses/google-research_paper-orchestra.txt"
+      }
     }
   ],
   "discovery_contract": "https://learn.chatgpt.com/docs/build-skills",

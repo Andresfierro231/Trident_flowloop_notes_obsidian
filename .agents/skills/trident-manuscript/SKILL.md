@@ -30,3 +30,8 @@ Keep constructed examples distinct from measured or simulated results.
 Put detailed source audits and coordination in the owner's existing support
 records. Rendered committee text stays brief. No invented results, silent changes
 to property laws, new experiments or unrequested journal-submission procedures.
+
+For argument/prose revision, use the relevant branch of the
+[writing guide](../trident-writing/WRITING_SKILLS.md). Compile-only work does not
+need the writing tree. Keep citation support and author-feedback records with
+the existing manuscript owner.

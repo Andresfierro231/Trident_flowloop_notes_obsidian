@@ -114,7 +114,7 @@ algebra, not facility applicability; no solver/configuration change was made.
 ## On-demand agent skills — OPS-012
 
 [SKILLS.md](SKILLS.md) is the compact generated catalog. This Git repository owns
-`.agents/skills/`:seven targeted skills, used only when relevant. The optional
+`.agents/skills/`:eight targeted skills, used only when relevant. The optional
 `_support/README.md` inside that directory owns setup/extension commands and
 pinned upstream provenance; ordinary agents do not read it at startup.
 Mac notes receive the pack on Git pull. Other verified checkouts use machine-local
@@ -128,3 +128,12 @@ activate research tasks, auto-run experiments or add a second task registry.
 
 
 - [December2 skill improvements and evidence limits](X.Chat/05_handoffs/2026-12-02_OPS-012_skill_strengthening.md): seven existing skills, pinned upstream concepts, bounded diagnosis, clear observables and plain-language explanations. No new execution authority.
+
+## Research writing and literature use — December2
+
+[Writing skill tree](.agents/skills/trident-writing/WRITING_SKILLS.md) routes argument,
+academic voice, clarity edits, literature use and author workshops. The
+[worked citation/adoption map](X.Chat/01_sources/WRITING_METHODS_CITATION_MAP.md)
+shows which sources informed the writing tools; scientific literature retains its
+existing owner registries and claim IDs. [Handoff](X.Chat/05_handoffs/2026-12-02_OPS-012_writing_skill_tree.md)
+records source pins, evidence limits and checks.

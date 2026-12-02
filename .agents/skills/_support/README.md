@@ -100,3 +100,13 @@ A source/schema check validates packaging, not agent behavior or scientific trut
 Use a small realistic walkthrough for instruction-only changes; independent model
 experiments are optional, justified and subject to existing delegation permission.
 Close out with what changed, actual checks and unresolved limits in plain language.
+
+## Writing tree
+
+`trident-writing/WRITING_SKILLS.md` is the branch guide linked by generated
+SKILLS.md. Keep its argument, voice, clarity, literature and review pages conditional;
+ordinary agents load only what the task needs. Keep substantive templates below
+that owner, not as a second global registry. `catalog.py check` validates local
+writing-tree links as well as existing metadata/budgets. Add a workshop example
+when a real author correction changes guidance; distinguish constructed fixtures,
+independent trials and actual author acceptance. Provenance remains in sources.json.

@@ -79,3 +79,14 @@
 ## Program context and author-feedback route
 
 - Use [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/80_repository_links/Papers/Trident_papers/Clarno_writeup/Clarno_trident_vision/main.tex|TRIDENT Vision]] and [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/80_repository_links/Papers/Trident_papers/Clarno_writeup/clarno_trident_modSim_overview/main.tex|TRIDENT Modeling Overview]] under the user-specified Clarno_writeup folder for program purpose, data flow and interfaces. [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/M. Meeting Notes/'26 Oct 14 - Moser meeting feedback on abstract.md|Moser feedback]] guides selection of decision-relevant QoIs; literature supplies evidence for those questions.
+
+## From reading to use and citation
+
+For an active reading, method choice or manuscript claim, use the
+[writing tree's literature-to-research guidance](../../.agents/skills/trident-writing/references/literature-to-research.md).
+Link the existing source/question ID to the specific insight, applicability limits,
+proposed or actual decision/test and manuscript claim/anchor. Keep identity,
+passage support, implementation and citation insertion as separate statuses.
+Reuse the registries and crosswalks above; do not create another global bibliography.
+The [writing-method map](../01_sources/WRITING_METHODS_CITATION_MAP.md) is a scoped
+worked example, not a certification of existing scientific citations.
