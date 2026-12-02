@@ -26,7 +26,9 @@ Edit for meaning before diction. Each retained sentence should supply a claim,
 evidence, explanation, necessary context or transition. Prefer concrete actions
 and relations; keep necessary technical terms and warranted uncertainty. Preserve
 numbers, equations, units, citations, defined terms, scope and causal strength.
-Do not add plausible details to make weak prose sound specific.
+Do not add plausible details to make weak prose sound specific. For substantial
+methods revisions, apply the [action, purpose and decision check](references/clarity-edit.md#check-that-the-method-explains-a-decision); distinguish an unclear explanation
+from a missing research choice.
 
 Return the requested artifact with a short account of material changes and open
 support questions. Ordinary edits need no interview, score, full-tree read or

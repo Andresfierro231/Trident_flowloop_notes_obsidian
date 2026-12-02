@@ -14,6 +14,8 @@ Argument: can the reader follow the inference, see why the comparison matters an
 distinguish prior work, our method, observed results and proposed work? Is material
 repeated or placed before its prerequisites?
 
+Methods: use the [action, purpose and decision check](clarity-edit.md#check-that-the-method-explains-a-decision). Record missing methodological choices separately from prose repairs.
+
 Prose: do subjects and references remain clear, does each paragraph advance the
 argument, and does emphasis follow the evidence? Use the clarity-edit page for
 specific habits rather than maximize a style score.

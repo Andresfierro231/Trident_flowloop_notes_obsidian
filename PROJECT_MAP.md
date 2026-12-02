@@ -137,3 +137,7 @@ academic voice, clarity edits, literature use and author workshops. The
 shows which sources informed the writing tools; scientific literature retains its
 existing owner registries and claim IDs. [Handoff](X.Chat/05_handoffs/2026-12-02_OPS-012_writing_skill_tree.md)
 records source pins, evidence limits and checks.
+
+The December2 [method-clarity check](.agents/skills/trident-writing/references/clarity-edit.md#check-that-the-method-explains-a-decision)
+asks what is done, why and which decision follows; distinguishes unclear prose
+from missing evidence or a research choice. [Author-requested application](X.Chat/05_handoffs/2026-12-02_OPS-012_writing_method_clarity.md) records scope and evidence limits.

@@ -17,6 +17,28 @@ conditions, and according to which evidence? Use an available specific fact or
 narrow the wording. If the missing detail is essential, leave a precise internal
 question. Never invent a comparison, number, mechanism or citation to improve prose.
 
+## Check that the method explains a decision
+
+For substantive proposal or methods revisions, check each methodological paragraph
+or connected equation/definition block for three things: **what will be done,
+why it is needed, and how the result changes a decision**. Do not force all three
+into every definition sentence. Check that the overall argument names the engineering
+problem, the closest prior limitation, the proposed advance and the comparison
+that would establish its value. Separate implemented work, observed results and
+planned tests.
+
+Replace labels such as “qualified,” “supported” or “declared” with the actual
+criterion when it affects interpretation. Consolidate repeated assumptions and
+limitations at their technical point of use or in a risk section. Preserve a
+qualification when removing it changes uncertainty, applicability or causal strength.
+
+Classify a weak passage before repairing it: unclear explanation, missing evidence,
+or unresolved methodological choice. Check changed technical descriptions against
+the actual implementation and original-source record. If a needed algorithm,
+threshold, prior, measurement or comparison is missing, record a precise author
+question and narrow the claim. Do not invent the detail or use smoother wording
+to make an unfinished method appear complete. A missing decision is not a prose defect.
+
 ## Common repairs
 
 | Habit | Repair |

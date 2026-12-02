@@ -63,3 +63,5 @@ tasks; the proposal's agent status owns manuscript claims.
   four templates. Handoff: X.Chat/05_handoffs/2026-12-02_OPS-012_writing_skill_tree.md.
   Actual Git/Box delivery and checks are recorded in the modeling run; no active
   manuscript or scientific scope change.
+
+- OPS-012 method-clarity amendment / December2: author-requested action/purpose/decision check, concrete criteria and consolidated qualifications added to trident-writing. Applied to the proposal with preserved before-text; author acceptance and scientific assessment remain separate. Handoff: `X.Chat/05_handoffs/2026-12-02_OPS-012_writing_method_clarity.md`. Git/Box verification is recorded outside notes by the publication receipt.
