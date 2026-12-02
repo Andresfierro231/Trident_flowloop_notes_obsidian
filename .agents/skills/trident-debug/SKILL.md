@@ -6,21 +6,31 @@ description: "Diagnose reproducible solver, script or build failures; use a smal
 # Focused diagnosis
 
 Use the owning task and current code; preserve unrelated dirty files and issued
-results. Start with the smallest relevant error and exact invocation.
+results. Identify the exact invocation, input revision and reported symptom.
 
-- Build or reuse a bounded pass/fail reproduction that exercises the reported
-  symptom. A successful process exit alone may not test numerical correctness.
-- Pin inputs and random seeds when relevant. Compare an independent calculation,
-  prior revision or alternate configuration only when it isolates a hypothesis.
-- State a hypothesis, run one discriminating check and inspect the result.
-  Minimize the reproducer before broadening tests or instrumentation.
-- If execution is unavailable, perform a qualified static diagnosis and identify
-  the exact missing evidence. Do not block useful work behind a mandatory
-  questionnaire or demand instrumentation that the task does not need.
-- Fix the cause, verify the original symptom and run the owner's affected checks.
-  Stop broadening once the issue and material regressions are covered.
+- Build or reuse a bounded reproducer whose assertion catches that symptom.
+  Replaying a saved trace or a synthetic timing fixture may isolate an observer
+  defect without another solver run. A synthetic pass does not prove native behavior.
+- Minimize setup and sharpen the verdict before expanding instrumentation. Pin
+  seeds, time and dependencies where they affect reproducibility. Keep a failed
+  baseline so the check can distinguish the defect from mere process success.
+- When the cause is uncertain, compare plausible explanations and state what
+  observation would distinguish them. Run the cheapest discriminating check;
+  preserve its result before changing another variable. Label static hypotheses
+  when execution or the rejecting snapshot is unavailable; continue useful work
+  without inventing a cause or demanding an unnecessary questionnaire.
+- Separate launch, parser, collector, solver, convergence and physical-admission
+  failures. Exit zero, reduced residual, timeout and accepted fields are different
+  outcomes. For performance, measure a defined interval and its instrumentation
+  overhead; unmeasured gaps and censored work remain explicit.
+- Fix the demonstrated cause, then verify the original symptom and affected
+  regressions. Prefer a test of externally observable behavior over one that
+  copies the implementation. Stop broadening once material risks are covered.
 
-No automatic stress campaign, dependency installation, reviewer agents or
-external-service calls. Expensive runs use the existing HPC execution workflow;
-this skill does not authorize them. Keep full logs with the task and show a short
-result with the remaining uncertainty.
+Finish with the reproducer command, before/after verdict, changed cause and
+remaining uncertainty. Keep full logs with the owner; explain the engineering
+consequence in plain language. If blocked, name the smallest missing artifact
+and a next check that could change the decision, rather than claiming a fix.
+
+This skill adds no stress campaign, dependency install, reviewer agent or native
+retry authority. Expensive or external actions retain the owner's execution gates.

@@ -20,6 +20,10 @@ before repeating literature discovery.
 - For the proposal, internal Trident notes and candidate-library manifests stay
   in provenance records, not its scholarly bibliography. Preserve explicit
   unresolved status when the original fit source is unavailable.
+- Bind an important claim to its exact source locator and reading depth. An
+  inspected example input is not an executed case; a planned end time is not an
+  achieved horizon. Record contradictory evidence and keep unresolved identity
+  questions separate from model inadequacy.
 - Maintain the existing source record and citation keys. After citation-order
   changes, let the owner's bibliography tool number references and align its
   Markdown companion. Do not silently change numerical laws while fixing citations.

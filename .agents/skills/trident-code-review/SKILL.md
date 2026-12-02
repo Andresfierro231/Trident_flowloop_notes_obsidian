@@ -5,22 +5,31 @@ description: "Review a scoped diff for requirement fidelity and correctness when
 
 # Scoped review
 
-Identify the owner, requested change and exact diff or files. Use the supplied
-baseline; if none is given, inspect the current task diff without attributing
-pre-existing dirty work to this task.
+Identify the owner, requested behavior and exact diff or files. Use the supplied
+baseline; otherwise inspect the current task diff without attributing pre-existing
+dirty work to this task. Read only affected contracts and dependencies.
 
 Review two distinct questions:
-- Does the change implement the user-approved requirement and selected physical
-  model? Trace important equations or numerical behavior to actual code/tests.
-- Does it respect the owner's documented conventions and interfaces? Prioritize
-  correctness, conservation, regressions and maintainability over style preferences.
+- Requirement fidelity: does the change implement the approved behavior and
+  selected physical model? Trace consequential equations, observations and
+  acceptance criteria to actual code/configuration and relevant checks.
+- Correctness and design: does it preserve conservation, interfaces, failure
+  handling and owner conventions? Examine early exits, missing/stale artifacts,
+  cleanup and evidence labels where they can change the outcome.
 
-Read only affected contracts and dependencies. Use existing deterministic tooling
-for checks it already enforces; do not invent a new issue tracker or mandatory
-specification document. Do not launch parallel reviewers by default.
+For repeated execution/receiving logic, ask whether one cohesive interface can
+contain the complexity now repeated by callers. Its contract includes ordering,
+resources, side effects and failure meanings, not just arguments. Recommend an
+abstraction for demonstrated repetition or variation; avoid speculative layers
+and broad rewrites in a scoped fix. Test through the interface where possible;
+mocked lifecycle checks do not establish real scheduler or solver behavior.
 
-Report actionable findings with file/line, concrete failure or risk, and severity.
-Separate demonstrated defects from questions and optional improvements. If there
-are no findings, state the checks and remaining test limits rather than making
-an unqualified correctness claim. Review does not authorize editing or committing
-another owner's files.
+Reuse deterministic tooling for rules it already enforces. Evaluate whether tests
+would catch the reported defect and material regressions; test count is not an
+acceptance argument. No new tracker, mandatory spec or parallel reviewers by default.
+
+Report actionable findings with file/line, concrete trigger, consequence and
+severity. Separate demonstrated defects, unresolved questions and optional design
+improvements. If there are no findings, state checked behavior and remaining
+limits. Explain why a finding matters before specialist detail. Review alone does
+not authorize editing or committing another owner's files.

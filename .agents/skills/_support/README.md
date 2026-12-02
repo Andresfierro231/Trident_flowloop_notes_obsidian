@@ -85,3 +85,18 @@ Upstream changes are not pulled automatically. Review the specific needed
 change, preserve local exceptions, update its pin/hash/notice, then run offline
 checks and a realistic bounded use case. Existing user authorization governs;
 this process adds no new permission or approval ritual.
+
+## Writing a focused improvement
+
+Use a demonstrated task failure or repeated cost to choose the change. Keep the
+skill description specific enough to select the right workflow without loading
+its body. Put the action, required evidence and completion condition together;
+move substantial conditional guidance behind a clearly triggered reference only
+when that reduces irrelevant reading. Reuse owner definitions and tools instead
+of caching evolving settings or adding a glossary/dispatcher by default.
+
+Prefer a behavior check that distinguishes the bad outcome from the desired one.
+A source/schema check validates packaging, not agent behavior or scientific truth.
+Use a small realistic walkthrough for instruction-only changes; independent model
+experiments are optional, justified and subject to existing delegation permission.
+Close out with what changed, actual checks and unresolved limits in plain language.

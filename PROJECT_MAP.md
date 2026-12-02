@@ -125,3 +125,6 @@ activate research tasks, auto-run experiments or add a second task registry.
 - Box literature discovery: [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/01_sources/box_library/README.md|content catalog, bounded search and refresh]]. Tool: python3 tools/box_library.py; original PDFs stay in Box, source-specific notes and curation remain separate from generated records.
 
 - [OPS-015: active dated Box folder and verified local reconciliation](X.Chat/05_handoffs/2026-11-06_OPS-015_active_box_reconciliation.md). Existing undated vault-root links still resolve through the local Git alias; they can open the Git copy. No vault rewiring or frozen-link rewrite was performed.
+
+
+- [December2 skill improvements and evidence limits](X.Chat/05_handoffs/2026-12-02_OPS-012_skill_strengthening.md): seven existing skills, pinned upstream concepts, bounded diagnosis, clear observables and plain-language explanations. No new execution authority.

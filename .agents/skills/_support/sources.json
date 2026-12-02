@@ -1,6 +1,6 @@
 {
   "pack_version": 1,
-  "reviewed_date": "2026-11-04",
+  "reviewed_date": "2026-12-02",
   "mode": "Reviewed local adaptations; pinned sources for provenance, no automatic upstream updates.",
   "sources": [
     {
@@ -119,6 +119,50 @@
       "reuse": "Original Trident wording informed by reviewed concepts; no upstream SKILL.md or executable script vendored.",
       "upstream_license": {
         "status": "No root license file retained; reference-only concepts, no text/code redistribution."
+      }
+    },
+    {
+      "repository": "mattpocock/skills",
+      "revision": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "review_date": "2026-12-02",
+      "files": [
+        {
+          "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/diagnosing-bugs/SKILL.md",
+          "sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+          "bytes": 8664
+        },
+        {
+          "path": "skills/engineering/codebase-design/SKILL.md",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/codebase-design/SKILL.md",
+          "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+          "bytes": 6446
+        },
+        {
+          "path": "skills/productivity/writing-for-agents/SKILL.md",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md",
+          "sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+          "bytes": 10886
+        },
+        {
+          "path": "skills/productivity/wait-what/SKILL.md",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/wait-what/SKILL.md",
+          "sha256": "d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905",
+          "bytes": 396
+        }
+      ],
+      "local_skills": [
+        "trident-debug",
+        "trident-code-review",
+        "trident-manuscript"
+      ],
+      "adopted": "Symptom-specific minimized feedback loops; simple cohesive interfaces; explicit completion criteria and conditional context; plain-language re-explanation.",
+      "not_adopted": "Rigid phase blocking, mandatory interviews, stress loops, new trackers, automatic subagents, mandated vocabulary replacing engineering terms, or upstream setup/installers.",
+      "reuse": "Original Trident wording; concepts only, no upstream skill text or executable vendored.",
+      "upstream_license": {
+        "source_path": "LICENSE",
+        "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "local_notice": "licenses/mattpocock_skills.txt"
       }
     }
   ],

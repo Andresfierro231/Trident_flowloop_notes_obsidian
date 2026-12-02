@@ -54,3 +54,6 @@ tasks; the proposal's agent status owns manuscript claims.
 
 
 - OPS-015 / agent-root-active-box-20261106: review — author explicitly identifies the dated pre_git folder as active. All 371 baseline hashes unchanged; one Box-only note imported; existing local author notes/image/whitespace preserved. Backup and reconciliation evidence: `X.Chat/01_sources/LOCAL_BOX_RECONCILIATION_2026-11-06.json`. Organization checks and 93 local navigation links pass; all author-source bytes preserved. Publication is the commit containing this update; actual local delivery is recorded in the active folder’s LOCAL_BOX_PUBLICATION.json and backup-directory publication.json. Cloud delivery remains unverified on this Mac.
+
+
+- OPS-012 / Trident coordinator — seven existing skills strengthened; no new automatic workflows. Checks passed; exact Git/Box publication receipts remain with the modeling run. Handoff: X.Chat/05_handoffs/2026-12-02_OPS-012_skill_strengthening.md.

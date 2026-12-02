@@ -5,21 +5,29 @@ description: "Check model equations against implementation, units, signs and con
 
 # Equation audit
 
-Resolve the model owner from the active project map. Read the relevant row of
-its `reports/IMPORTANT_REPORTS.md`, then only the named theory and implementation.
+Resolve the owner from the active project map. Read the relevant row of its
+`reports/IMPORTANT_REPORTS.md`, then only the named theory and implementation.
 
-- Identify the selected model, states, units, signs, boundaries and configuration
-  switches. Separate the implemented equation from a proposed approximation.
-- Check each transfer enters connected cells with opposite signs. Sum the
-  balances: internal transfers cancel; external power and storage remain.
-- Distinguish axial fluid conduction, advected enthalpy and radial heat exchange.
-  They can coexist. Zero bulk flow removes advection; it does not remove conduction.
-  Explain a dimensionless comparison when useful without imposing a new cutoff.
-- Check limiting cases, flow reversal, enthalpy reference and temperature-dependent
-  properties where relevant. Prefer a bounded independent residual calculation
-  over a new campaign. Reuse the owning verification script if it answers the question.
-- Report source path/revision, actual checks and evidence limits. A manuscript
-  correction does not change code or validate a physical operating point.
+- Identify selected states, equations, units, signs, boundaries and configuration
+  switches. Separate implemented terms, proposed approximations and fixed inputs.
+- Define each compared observable: location/support, averaging weights, sign,
+  datum, time window and units. A shared name such as temperature or pressure
+  does not establish the same quantity. Distinguish a state, a derived observation
+  and a closure; do not equate additional mesh resolution with new physical states.
+- Check each internal transfer enters connected cells with opposite signs. Sum
+  actual discrete balances: internal transfers cancel; external power and storage
+  remain. Bind source magnitude and allocation to the executed input/export,
+  rather than assuming a reference formula is the implemented weak load.
+- Distinguish axial conduction, advected enthalpy and radial exchange. Zero bulk
+  flow removes advection, not conduction. Check flow reversal, zero denominators,
+  enthalpy reference and temperature-dependent properties where relevant.
+- Use limiting cases and bounded independent residual calculations to test the
+  consequence of an assumption. Reuse the owner's verification script when it
+  answers the question. A constructed algebraic example illustrates a mechanism;
+  it is not a CFD or experimental result.
 
-Preserve the author's selected assumptions. Record consequential changes in the
-owner's existing theory/decision/index workflow; do not create another task system.
+Finish with the source revision, checked equation-to-code correspondence, actual
+checks, unresolved terms and engineering implication. An algebraic match or small
+residual does not establish physical applicability or parameter identifiability.
+Preserve selected assumptions; record consequential changes in the existing
+owner theory/decision/index workflow, without creating another task system.

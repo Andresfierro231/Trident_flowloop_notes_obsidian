@@ -9,7 +9,7 @@ Resolve the requested manuscript owner and read its current `AGENTS.md` and buil
 entry point. An external reference's default manuscript does not change the task.
 
 - Edit the active source, not an archived staged copy. Preserve the author's
-  current structure and format; the proposal currently uses concise bullets.
+  current structure and format from its latest instructions, not an old template.
 - Preserve citation keys and source evidence. Use the owner's bibliography tool
   for numbering; align its Markdown companion if the compiled order changes.
 - Prefer the existing build script and a separate output directory. On TACC,
@@ -20,6 +20,12 @@ entry point. An external reference's default manuscript does not change the task
 - Use existing numerical transcription/equation checks only when the changed
   content affects them. Do not rebuild or rerun unrelated studies for an agent
   instruction, link or ordinary Markdown-only edit.
+
+Explain the engineering question before the mathematics or figure. Define terms
+and state what the reader should conclude, what the evidence establishes and what
+remains unresolved. If an explanation did not land, supply the missing context
+and a small labeled example rather than repeat the same jargon or reduce precision.
+Keep constructed examples distinct from measured or simulated results.
 
 Put detailed source audits and coordination in the owner's existing support
 records. Rendered committee text stays brief. No invented results, silent changes

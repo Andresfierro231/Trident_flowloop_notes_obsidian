@@ -25,4 +25,5 @@ infer Mac paths from TACC paths.
   aliases or read the whole library.
 
 Text/link checks do not authorize rendered-image inspection. Git is the notes
-transport; existing session pull/scoped-commit/push rules remain in effect.
+transport; follow the owner's current pull/scoped-commit/push and verified Box
+publication workflow. A Git push alone is not delivery to the active Box vault.
