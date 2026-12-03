@@ -54,3 +54,11 @@ whether the author can follow the argument, whether meaning survives, and how
 much avoidable rework remains. Record a desk walkthrough, an independent agent
 trial and actual author acceptance as different evidence. No detector score
 establishes human authorship, scientific truth or publication readiness.
+
+
+For a proposal-wide repair, check the output-to-decision connection across the
+active document and trace each author comment to the changed passage. Preserve
+the positive engineering analogy when removing repetitive caveats. Re-read the
+result in context before marking comments addressed. The
+[proposal revision examples](proposal-revision-examples.md) illustrate this check;
+a desk walkthrough and build checks remain distinct from author acceptance.

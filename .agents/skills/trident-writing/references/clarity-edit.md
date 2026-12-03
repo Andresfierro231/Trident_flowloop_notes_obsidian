@@ -63,6 +63,32 @@ point. Preserve the author's intended stance and warranted uncertainty. Do not
 make every paragraph uniformly terse or conversational. A careful technical
 explanation may need a longer sentence or a defined term.
 
+## Remove review bookkeeping from the explanation
+
+In committee prose, state the engineering mechanism, assumption or consequence.
+Move receipt labels such as “author-supplied,” source-intake status and statements
+about what a schematic does not prove into support records. Preserve actual
+figure credits, provisional-property status and limits that affect interpretation.
+
+Review rhetorical contrasts such as “X, not Y,” “rather than,” and “does not
+substitute for” in their full paragraph. When the rejected alternative is obvious
+or was never proposed, delete the contrast and explain the positive technical
+point. A reactor analogy should name the circuit, source and heat path that make
+the experiment relevant before discussing differences.
+
+Introduce an interface, model state or output before assigning it a role. When
+revising an output list, follow it through motivation, methods, assessment and
+deliverables; check definitions, units, locations, time horizon and intended use.
+Use the author's actual requirements and distinguish existing work from future
+records. Keep missing numerical choices explicit without inventing them.
+
+Apply this review to every active section and caption affected by the request.
+Record representative before/after passages and meaningful qualifications retained.
+Punctuation or phrase searches can locate candidates; contextual reading decides
+the repair. Preserve negative mathematical conditions, source gaps and real model
+limits. See [proposal revision examples](proposal-revision-examples.md) for the
+author's concrete corrections and the scope of the applied check.
+
 ## Check what changed
 
 Compare original and revision for names, numerical values, units, equations,
