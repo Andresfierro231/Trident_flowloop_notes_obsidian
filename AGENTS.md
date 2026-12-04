@@ -50,38 +50,36 @@ Preserve the ACU operating-data hold and other documented execution gates.
 Writing work does not authorize CFD, experiments, new data processing or
 messages to third parties.
 
-## Source and storage boundaries
+## Current single working tree — December 4, 2026
 
-Agents collaborate through Git; the author reads and may edit the Box-backed
-Obsidian notes. November 6 explicit author direction supersedes the earlier
-archive-only assumption: **after every successful notes Git push, update the
-confirmed active Box Trident notes folder with that exact pushed revision**.
-This applies to direct Git pushes as well as `tools/git_session.py finish`.
-Latest author confirmation (OPS-015, November 6): active destination is
-`box:Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes_pre_git_2026-11-03`. The author opens and edits the dated folder.
-It is active despite its name; the earlier undated-folder confirmation is
-superseded. Back up its current bytes before publication and reconcile author
-edits first. The undated local path remains a symlink to the Git checkout.
-A notes handoff is incomplete until both GitHub and Box are verified, or the
-Box failure/blocker is reported explicitly. Follow GIT_WORKFLOW.md for the
-required Box-edit reconciliation, preserved versions and hash receipt. Never
-mirror `.git`, follow external aliases, delete Box-only files or overwrite
-unreconciled author edits. This authorizes notes publication, not experimental
-deposit uploads or unattended bidirectional synchronization.
-Large experimental raw data live outside this repository under the initiative's
-`box/data/`; do not add them to Git here.
+Explicit author direction supersedes the November 3/6 split-copy setup.
+On this Mac the only editable notes tree is the real Box folder:
+`/Users/andres/Library/CloudStorage/Box-Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes`.
+Git metadata stays outside Box at `/Users/andres/.local/share/trident-notes/git`;
+the worktree's `.git` file points there. Run ordinary Git commands and
+`tools/git_session.py` from the Box folder. Pulls update those actual files.
+Do not recreate the retired Projects notes checkout or publish an old local copy.
+Box Drive uploads saved regular files; Git commits/pushes are separate checkpoints.
+Keep this folder available offline. Box does not synchronize hidden configuration,
+Git metadata or symlink targets; restore machine configuration from Git/backups.
+Do not run Git writers concurrently or edit the same notes from multiple machines.
+Never automatically stash, reset, force-push or overwrite unsaved author edits.
 
-Preserve notes, citations, source IDs, image embeds and attachments. Do not
-move/restructure source content without a move map and link checks. Reading
-filenames or copying/hashing files is not scientific review.
-Never visually inspect images, screenshots, plots or rendered PDF pages without
-explicit human approval for the image set and purpose. Do not parse or execute
-external CAD without the applicable explicit approval. Do not expose secrets.
+On other machines, keep their independent Git clones and pull before editing.
+After their pushes, this Mac must pull while its Box worktree is clean; a remote
+push alone does not update Box. There is no unattended bidirectional copier or
+scheduled automatic Git pull. Remote agents must not export over this live Git
+worktree. Report GitHub and Box service verification separately.
+Preserve historical receipts; they describe earlier destinations and revisions.
+See `GIT_WORKFLOW.md` and the December 4 migration handoff for recovery evidence.
 
-## November 3 local cutover
+## Source preservation
 
-- Local notes owner: /Users/andres/projects/research/Trident/Trident_flowloop_notes_obsidian/. The November3 receipt recorded a local alias and preserved Trident_FlowLoop_Notes_pre_git_2026-11-03. That receipt is historical: the author clarified November6 that current Obsidian uses Box. Verify the actual active Box folder; do not infer it from the old alias or change the vault setup. The author now identifies the dated folder as active (OPS-015); reconcile its edits and publish there after backing it up. See X.Chat/05_handoffs/2026-11-06_OPS-015_active_box_reconciliation.md.
-- Read X.Chat/05_handoffs/2026-11-03_03_notes_git_sync.md for reconciliation, source move map and receipt limits. Preserve both local and HPC directions; latest explicit author instructions control intent.
+Preserve notes, citations, source IDs, embeds and attachments. Do not move source
+content without a move map and link checks. Never follow external aliases during
+recursive scans or stage experimental raw data. Research ownership and execution
+holds above remain in effect. Do not visually inspect source images or parse CAD
+without the applicable explicit approval.
 
 ## Committee proposal direction — November 3
 - Introduce the project, demonstrate PhD merit and a credible twelve-month plan. Undergraduate engineering language, short claims and specific planned results.
@@ -105,7 +103,7 @@ external CAD without the applicable explicit approval. Do not expose secrets.
 
 At task start or a meaningful scope change, use available skill names/descriptions
 to select relevant guidance. For specialized work without that metadata, consult
-[SKILLS.md](SKILLS.md); routine work may need none. Read only the matched
+[SKILLS.md](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/SKILLS.md); routine work may need none. Read only the matched
 `SKILL.md` and needed references. Do not load the whole pack or call a model to route.
 Owning AGENTS.md and explicit user scope still control. If local links are missing,
 use the notes checkout from the current machine map and its documented catalog
@@ -115,4 +113,4 @@ use the notes checkout from the current machine map and its documented catalog
 
 ## Canonical reference collection — November6
 
-`X.Reference/` is the sole physical and editable source collection. Use [its current index](X.Reference/INDEX.md) and the [current migration record](X.Chat/01_sources/reference_migration/2026-11-06/X_REFERENCE_RENAME/README.md). Do not create another notes `reference/` folder. The modeling repository’s `reference` symlink is compatibility only. Preserve immutable sources and issued manifests; `python3 tools/resolve_reference_path.py ORIGINAL_PATH --json` resolves recorded old names and bootstrap relocations without changing the records.
+`X.Reference/` is the sole physical and editable source collection. Use [its current index](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Reference/INDEX.md) and the [current migration record](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/01_sources/reference_migration/2026-11-06/X_REFERENCE_RENAME/README.md). Do not create another notes `reference/` folder. The modeling repository’s `reference` symlink is compatibility only. Preserve immutable sources and issued manifests; `python3 tools/resolve_reference_path.py ORIGINAL_PATH --json` resolves recorded old names and bootstrap relocations without changing the records.

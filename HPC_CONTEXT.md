@@ -6,7 +6,7 @@ root of the HPC initiative. Trident Notes has origin
 `git@github.com:Andresfierro231/Trident_flowloop_notes_obsidian.git` and exchanges
 edits through Git, not bidirectional Box sync.
 
-The notes [project map](PROJECT_MAP.md) routes geometry, material and writer
+The notes [project map](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/PROJECT_MAP.md) routes geometry, material and writer
 sources. The outer HPC `PROJECT_MAP.md` below supplies the reciprocal route
 back to these notes. Consult either side as needed while preserving source
 ownership, revision and evidence status. Verify accessibility using the active

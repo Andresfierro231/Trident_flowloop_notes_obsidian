@@ -1,6 +1,6 @@
 Based on Gentry's [[MainVault/Box/VCU ACU Shared Research/Design_Documentation/Drawings/ACU STNCL Loop Drawings/3D Models/ExtractedMeasurements.txt|ExtractedMeasurements]]
 
-Back: [[Trident - STNCL Loops]]
+Back: [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/0. Overview and intro/Trident - STNCL Loops]]
 
 > Loop position is the distance along the loop axis, beginning at the middle of the `DOWN_BOTTOM` bend. All positions and lengths are in centimeters unless otherwise stated.
 

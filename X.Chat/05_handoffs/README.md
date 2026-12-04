@@ -23,9 +23,11 @@ Use YYYY-MM-DD_TASK-ID_short_topic.md for new coherent tasks. Keep old handoffs 
 
 - [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/05_handoffs/2026-11-06_REFMOVE-002_X_Reference.md|REFMOVE-002: completed X.Reference rename, source paths and compatibility repairs]].
 
-- [OPS-015: active dated Box notes reconciliation](2026-11-06_OPS-015_active_box_reconciliation.md).
+- [OPS-015: active dated Box notes reconciliation](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/05_handoffs/2026-11-06_OPS-015_active_box_reconciliation.md).
 
 
 - [OPS-012: existing Trident skills strengthened](2026-12-02_OPS-012_skill_strengthening.md).
 
 - [OPS-012: writing skill tree and literature-use records](2026-12-02_OPS-012_writing_skill_tree.md).
+
+- [OPS-016: single Box working tree](2026-12-04_OPS-016_single_box_worktree.md).

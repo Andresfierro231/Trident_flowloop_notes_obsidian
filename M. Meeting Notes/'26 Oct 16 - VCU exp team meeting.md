@@ -46,7 +46,7 @@ All heaters connected to transformers
 Band heaters in addition to clamp heater because of power density. Mat heater limited on power input
 
 - [x] I need to make Heater circuit and make sure we understand how much heat is put into loop
-![[Pasted image 20261022171306.png]]
+![[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/M. Meeting Notes/Attachments/Pasted image 20261022171306.png]]
 ### ***Chiller***
 
 Inlet and outlet into tank

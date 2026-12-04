@@ -8,11 +8,11 @@
 		1.  1.049  in ID, 1.315 in OD, % Wall thickness : 
 			1. Gentry's [[MainVault/Box/VCU ACU Shared Research/Design_Documentation/Drawings/ACU STNCL Loop Drawings/3D Models/ExtractedMeasurements.txt|ExtractedMeasurements]] from [[ ANEC-000126_06302026.stpz|CAD]] claim:
 				1. Pipe ID 1.33 cm; Pipe OD 1.67 cm
-				2. See [[Gentry's ACU Flow-Loop Specifications]] ⭐️
-		2. Pipe bending can be seen D-000117a [[D-000117a 1.pdf]]
-			![[Gentry's ACU Flow-Loop Specifications#Bend Geometry]]
+				2. See [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/Gentry's ACU Flow-Loop Specifications]] ⭐️
+		2. Pipe bending can be seen D-000117a [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/D-000117a 1.pdf]]
+			![[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/Gentry's ACU Flow-Loop Specifications#Bend Geometry]]
 			
-	2. Top-Left Exit -   D000118 rev A |  [[D-000118 updated.pdf]]
+	2. Top-Left Exit -   D000118 rev A |  [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/D-000118 updated.pdf]]
 		1. 1.278 in ID, 1.656 in OD,  % Wall thickness : 0.189 in
 		2. 8 in long
 		- Center-Line 3.658 in away from left end of loop
@@ -22,7 +22,7 @@
 ### HX
 HX: (Called D-000177 but not currently in box 03Apr26)
 		- Unapproved version: [[D-000177.pdf]]
-	1. Inner piping: 1.61 in ID, 1.9 in OD - [[D-000167 1.pdf]]
+	1. Inner piping: 1.61 in ID, 1.9 in OD - [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/D-000167 1.pdf]]
 		1. How long?? Is it *48.75 in long* ? 
 ### Heater
 1. Heater: (Called D-000181 but not currently in box 03Apr26)
@@ -30,9 +30,9 @@ HX: (Called D-000177 but not currently in box 03Apr26)
 	2. There will be trace heating 
 
 ### Loop Specs: 
-Vertical height ([[D-000117a 1.pdf]]): 50 in
+Vertical height ([[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/D-000117a 1.pdf]]): 50 in
 B_H_leg length: 49.750 in    # Modeling as 50 in % Bottom Horiz leg
-T_H_leg:             49.750 in  % D-000183 rev A [[D-000183 1.pdf]]
+T_H_leg:             49.750 in  % D-000183 rev A [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/A. Appendix/local_version_drawings_frozen/D-000183 1.pdf]]
 
 
 ### ~~Bends:~~ 

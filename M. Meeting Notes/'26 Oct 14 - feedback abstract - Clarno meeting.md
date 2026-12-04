@@ -3,7 +3,7 @@ Abstract in email
 
 
 Some of their desired capabilities: 
-[['26 Oct 14 - ACU desired ROM capabilities - Tim Head]]
+[[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/M. Meeting Notes/'26 Oct 14 - ACU desired ROM capabilities - Tim Head]]
 
 People in comittee
 - Salko

@@ -9,7 +9,7 @@ tags: [project/trident, doc/specification]
 # Mac startup and local sources
 
 - Select this map for verified Darwin hosts. Recorded local notes checkout:
-  `/Users/andres/projects/research/Trident/Trident_flowloop_notes_obsidian/`.
+  `/Users/andres/Library/CloudStorage/Box-Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/`.
 - Recorded proposal:
   `/Users/andres/projects/research/Paper_and_Presentations/Andres_Fierro_Dissertation_Proposal/`.
   Read its `doc_support/agent/LOCAL.md` for its own source/library routes.
@@ -47,19 +47,26 @@ The command and collision/ignore rules are in
 machine/checkout; never guess another machine's paths. Existing Git and research
 ownership rules still apply.
 
-## Required notes Box publication — November 6
 
-The author reads Box-backed Obsidian while agents collaborate through Git.
-After EVERY successful notes Git push, publish the exact pushed revision to
-the confirmed active Box notes folder and verify its file hashes. This applies
-to direct pushes and git_session.py alike. Root GIT_WORKFLOW.md controls the
-single workflow: reconcile independent Box edits, preserve differing versions,
-copy only committed notes/attachments with no deletion mirror or alias/Git/raw
-data export, and record destination, commit and copy/check results. GitHub-only
-success leaves Box publication pending. Verify the actual target rather than
-using the historical alias. Author-confirmed destination:
-`box:Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes_pre_git_2026-11-03` (latest direct author
-confirmation, OPS-015). The dated folder is actively edited; earlier undated
-publication instructions are superseded. Preserve a hash-verified backup
-before updating it. The undated Mac path is a symlink to the Git checkout.
-Do not alter Obsidian/Box client setup or unrelated repositories as part of it.
+## Current single working tree — December 4, 2026
+
+Explicit author direction supersedes the November 3/6 split-copy setup.
+On this Mac the only editable notes tree is the real Box folder:
+`/Users/andres/Library/CloudStorage/Box-Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes`.
+Git metadata stays outside Box at `/Users/andres/.local/share/trident-notes/git`;
+the worktree's `.git` file points there. Run ordinary Git commands and
+`tools/git_session.py` from the Box folder. Pulls update those actual files.
+Do not recreate the retired Projects notes checkout or publish an old local copy.
+Box Drive uploads saved regular files; Git commits/pushes are separate checkpoints.
+Keep this folder available offline. Box does not synchronize hidden configuration,
+Git metadata or symlink targets; restore machine configuration from Git/backups.
+Do not run Git writers concurrently or edit the same notes from multiple machines.
+Never automatically stash, reset, force-push or overwrite unsaved author edits.
+
+On other machines, keep their independent Git clones and pull before editing.
+After their pushes, this Mac must pull while its Box worktree is clean; a remote
+push alone does not update Box. There is no unattended bidirectional copier or
+scheduled automatic Git pull. Remote agents must not export over this live Git
+worktree. Report GitHub and Box service verification separately.
+Preserve historical receipts; they describe earlier destinations and revisions.
+See `GIT_WORKFLOW.md` and the December 4 migration handoff for recovery evidence.

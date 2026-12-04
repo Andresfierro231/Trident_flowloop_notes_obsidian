@@ -3,7 +3,7 @@
 
 [Git Lab](https://rsicc-gitlab.tacc.utexas.edu/ut-computational-ne/bubble_flow_loop_digital_twin/bubble_loop_digital_twin/-/boards)
 
-[[Trident - STNCL Loops]]
+[[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/0. Overview and intro/Trident - STNCL Loops]]
 - Note: [[Conceptual loop.pptx]]
 
 Internal Note: 

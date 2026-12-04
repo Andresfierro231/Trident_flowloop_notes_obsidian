@@ -1,4 +1,4 @@
 3 April 26 
 
-![[Slack message documentation.png]]
+![[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/attachments/attachments/Slack message documentation.png]]
 

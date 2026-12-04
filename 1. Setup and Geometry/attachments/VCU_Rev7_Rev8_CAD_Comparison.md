@@ -15,7 +15,7 @@ chart_count: 0
 
 # VCU_Rev7_Rev8_CAD_Comparison
 
-来源: [[VCU_Rev7_Rev8_CAD_Comparison.xlsx]]
+来源: [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/1. Setup and Geometry/attachments/VCU_Rev7_Rev8_CAD_Comparison.xlsx]]
 当前工作表: Comparison
 选中区域: `A1`
 

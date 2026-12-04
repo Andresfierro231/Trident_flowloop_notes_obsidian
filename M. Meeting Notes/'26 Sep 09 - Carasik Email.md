@@ -1,4 +1,4 @@
-![[Pasted image 20261013142523.png|300]]
+![[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/M. Meeting Notes/Attachments/Pasted image 20261013142523.png|300]]
 
 ### CFD
 No CFD team yet

@@ -65,3 +65,5 @@ tasks; the proposal's agent status owns manuscript claims.
   manuscript or scientific scope change.
 
 - OPS-012 method-clarity amendment / December2: author-requested action/purpose/decision check, concrete criteria and consolidated qualifications added to trident-writing. Applied to the proposal with preserved before-text; author acceptance and scientific assessment remain separate. Handoff: `X.Chat/05_handoffs/2026-12-02_OPS-012_writing_method_clarity.md`. Git/Box verification is recorded outside notes by the publication receipt.
+
+- OPS-016 / Mac: reconciled Box, Projects and GitHub; canonical owner is the real Box `Trident_FlowLoop_Notes` folder, Git database outside Box. See the December 4 handoff and external verification receipt.

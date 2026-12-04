@@ -1,3 +1,27 @@
+## Current single working tree — December 4, 2026
+
+Explicit author direction supersedes the November 3/6 split-copy setup.
+On this Mac the only editable notes tree is the real Box folder:
+`/Users/andres/Library/CloudStorage/Box-Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes`.
+Git metadata stays outside Box at `/Users/andres/.local/share/trident-notes/git`;
+the worktree's `.git` file points there. Run ordinary Git commands and
+`tools/git_session.py` from the Box folder. Pulls update those actual files.
+Do not recreate the retired Projects notes checkout or publish an old local copy.
+Box Drive uploads saved regular files; Git commits/pushes are separate checkpoints.
+Keep this folder available offline. Box does not synchronize hidden configuration,
+Git metadata or symlink targets; restore machine configuration from Git/backups.
+Do not run Git writers concurrently or edit the same notes from multiple machines.
+Never automatically stash, reset, force-push or overwrite unsaved author edits.
+
+On other machines, keep their independent Git clones and pull before editing.
+After their pushes, this Mac must pull while its Box worktree is clean; a remote
+push alone does not update Box. There is no unattended bidirectional copier or
+scheduled automatic Git pull. Remote agents must not export over this live Git
+worktree. Report GitHub and Box service verification separately.
+Preserve historical receipts; they describe earlier destinations and revisions.
+See `GIT_WORKFLOW.md` and the December 4 migration handoff for recovery evidence.
+
+
 # Research organization instructions
 
 - First identify local/TACC/unknown from hostname, OS and verified paths. Read README.md, 00_navigation/AGENT_START.md, latest relevant handoff and author decisions.

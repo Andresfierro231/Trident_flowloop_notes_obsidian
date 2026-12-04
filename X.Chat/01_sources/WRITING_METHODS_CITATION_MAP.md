@@ -38,6 +38,6 @@ not every dependency, study or original work cited by those repositories.
   evidence status and remaining uncertainty using the tree's workshop template.
 
 For actual project literature, start with the existing
-[literature resources](../00_navigation/LITERATURE_RESOURCES.md) and the modeling
+[literature resources](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/00_navigation/LITERATURE_RESOURCES.md) and the modeling
 literature hub, not this methods-only map. The framework provides a way to track
 insights; it does not retroactively certify every previous citation or reading.

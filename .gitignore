@@ -20,3 +20,7 @@ credentials*.json
 # Per-machine external repository aliases: recreate using X.Chat/tools/setup_repository_link.py
 /X.Chat/80_repository_links/Papers
 /X.Chat/03_proposal/current
+
+# Historical Box publication receipts are operational metadata.
+/X.Chat/01_sources/BOX_PUBLICATION.json
+/X.Chat/01_sources/LOCAL_BOX_PUBLICATION.json

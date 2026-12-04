@@ -20,6 +20,6 @@ Registers and inventories are reference metadata. Preserve source/question IDs a
 
 - [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/01_sources/REFERENCE_INPUTS.md|Reference collection and exact move provenance]].
 
-- [OPS-015: active dated Box notes reconciliation](LOCAL_BOX_RECONCILIATION_2026-11-06.json).
+- [OPS-015: active dated Box notes reconciliation](MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/01_sources/LOCAL_BOX_RECONCILIATION_2026-11-06.json).
 
 - [Writing-method citation and adoption map](WRITING_METHODS_CITATION_MAP.md): scoped worked example linking consulted sources to actual guidance, with reading/use/insertion limits.

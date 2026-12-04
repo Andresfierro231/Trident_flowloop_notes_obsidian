@@ -15,3 +15,5 @@ tags: [project/trident, doc/index]
 - Maintain: [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/00_navigation/ORGANIZATION.md|conventions]]; [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/90_templates/README.md|templates]]; [[MainVault/Box/Andres_Obsidian_Notes_Box/Trident_FlowLoop_Notes/X.Chat/tools/README.md|maintenance tools]].
 - HPC retains current research direction and qualified evidence. Notes support literature/synthesis/writing; the separate proposal Git repo owns the manuscript. Prepared requests are not scientific answers.
 - Git is primary transport; each agent pulls and reads the current handoff. Original Box and dated proposal packages are preserved history. No background synchronization is installed.
+
+- `codex_markdown_test.md` is the preserved November 2 smoke-test note; its root location is an intentional historical exception.
