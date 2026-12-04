@@ -57,8 +57,11 @@ contains .gitignore and .gitattributes. No unique source notes or attachments ar
 missing from the reconciled tree. Differing contents match known historical Git
 versions except the preserved historical BOX_PUBLICATION.json receipt.
 The canonical live folder retains service ID 363409108726 and is now named
-Trident_FlowLoop_Notes. The redundant cloud tree is retired to recoverable Box
-Trash after its verified local ZIP and file snapshot are complete.
+Trident_FlowLoop_Notes. The redundant cloud tree is archived inside the existing Box publication-history
+folder as `20261204_cutover_cloud_before` after its verified local ZIP and file
+snapshot are complete. Finder offered immediate deletion, so that action was
+cancelled; nothing was permanently deleted. This archive is recovery evidence,
+not another editable notes owner.
 
 Active-navigation validation: 104 documents, 339 resolving local links, zero
 errors or active local link debt. The wider Obsidian X.Chat scan reports 18
