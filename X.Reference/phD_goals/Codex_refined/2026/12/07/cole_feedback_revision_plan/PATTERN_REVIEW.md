@@ -63,3 +63,7 @@ After structural revision, regenerate candidates in a new review bundle and
 compare dispositions, not hit totals. Recheck actual source meaning and full
 feedback coverage before build/publication. The frozen initial snapshot is not
 updated in place to make progress look better.
+
+## Implemented revision
+
+See the [nine-question full-source review](NINE_QUESTION_REVIEW.md), [all 55 dispositions](IMPLEMENTATION.md) and separate final candidate snapshot. The initial snapshot above stays unchanged as intake evidence. Candidate counts are not writing-quality scores.

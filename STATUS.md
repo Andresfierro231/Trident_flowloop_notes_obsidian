@@ -71,3 +71,13 @@ tasks; the proposal's agent status owns manuscript claims.
 ## December 7 — Cole feedback analysis and writing rules
 
 Writer owns [feedback inventory and implementation plan](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md): exact source preserved; general rules installed in writing/manuscript skills and agent routes. Manuscript tasks W01–W16 remain planned; no scientific execution. Git commit/checks are recorded in the task support receipt. December 4 single-Box-worktree workflow applies: after remote push, Mac must pull at a clean checkpoint; remote export over the live tree is prohibited.
+
+## December7 — Cole feedback fully implemented in proposal draft
+
+Writer completed the [55 item dispositions](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/IMPLEMENTATION.md)
+and [nine-question review](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/NINE_QUESTION_REVIEW.md).
+The separate proposal owns the revised 36-page PDF and technical choices; all new
+case/parameter/error/runtime specifications are explicitly provisional. No CFD,
+native solve, campaign processing or physical validation was performed. Current
+proposal commit is pinned in REQUESTS.json after publication. The earlier plan-only
+status is superseded. Mac/Box delivery still requires a clean Mac pull.

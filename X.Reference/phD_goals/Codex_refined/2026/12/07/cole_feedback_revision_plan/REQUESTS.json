@@ -27,8 +27,15 @@
           "excerpt": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 209,
+        "disposition": "Named thermal/hydraulic baselines, lost-information explanation and a complete first comparison replace deferred general intentions.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C02",
@@ -47,8 +54,15 @@
           "excerpt": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 3,
+        "disposition": "Conventional section balances now start the methods. States, signs, units and removed spatial information lead to a closure/applicability inventory; SAM notation is reconciled without claiming its automatic selections match this benchmark.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C03",
@@ -67,8 +81,15 @@
           "excerpt": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and thermal boundary c"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 231,
+        "disposition": "The Sellars fully developed uniform-flux limit is the named comparison; a proposed axial-development law, suspect assumptions and complete input/case/output specification are given.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C04",
@@ -87,8 +108,15 @@
           "excerpt": "The CFD request follows the proposed reduction. Output-focused basis construction needs the chosen engineering outputs evaluated from solved reduced equations; conservative finite-volume reduction needs control-volume me"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 223,
+        "disposition": "18 proposed complete conditions are specified: six gravity-off endpoint-power development cases; three intermediate-power and nine gravity-on cases withheld. Regional fit quantities and error/uncertainty tests are explicit.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C05",
@@ -107,8 +135,15 @@
           "excerpt": "The two alternatives are fitted separately using the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 239,
+        "disposition": "Proposed choices are concrete but explicitly provisional. Search bounds are not measured uncertainty; development evidence can revise them before assessment release.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C06",
@@ -127,8 +162,15 @@
           "excerpt": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescr"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "main.tex",
+        "line": 32,
+        "disposition": "Abstract and opening lead with MSR thermal-hydraulic prediction for real-time feedback/control-optimization support, then natural circulation and closure research.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C07",
@@ -147,8 +189,15 @@
           "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 3,
+        "disposition": "Natural circulation explains the coupled temperature/flow problem before ACU/VCU are introduced as the research setting.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C08",
@@ -167,8 +216,15 @@
           "excerpt": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 19,
+        "disposition": "The 1D reduction removes cross-sectional fields; closure and observation relations must recover their consequential effects.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C09",
@@ -187,8 +243,15 @@
           "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "writing guidance/review implemented",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "notes",
+        "file": "X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/NINE_QUESTION_REVIEW.md",
+        "line": 1,
+        "disposition": "All nine categories were used for the full-source review; a new active-source candidate audit and per-candidate dispositions accompany the request audit.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C10",
@@ -207,8 +270,15 @@
           "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "writing guidance/review implemented",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "notes",
+        "file": ".agents/skills/trident-writing/references/engineering-writing.md",
+        "line": 1,
+        "disposition": "General principles are mandatory through both writing/manuscript skills and agent routes, with a single maintained canonical reference. Numeric targets remain proposal-specific.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C11",
@@ -233,8 +303,15 @@
           "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "main.tex",
+        "line": 32,
+        "disposition": "Rebuilt abstract and introductory opening in objective → natural circulation → loops → closure contribution order; preparatory work and future campaign status retained.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C12",
@@ -253,8 +330,15 @@
           "excerpt": "In liquid-fuel molten-salt reactor (MSR) designs with a secondary (non-fuel) salt circuit, heat exchangers transfer heat from the primary (fueled) circuit into the secondary salt and onward to the ultimate heat sink. The"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 7,
+        "disposition": "Explained exchanger/pipe-heater/cooler correspondence, wall exchange, density/buoyancy and resistance; bounded the secondary-circuit analogy without adding reactor-core validation.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C13",
@@ -273,8 +357,15 @@
           "excerpt": "In liquid-fuel molten-salt reactor (MSR) designs with a secondary (non-fuel) salt circuit, heat exchangers transfer heat from the primary (fueled) circuit into the secondary salt and onward to the ultimate heat sink. The"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 7,
+        "disposition": "Removed color narration from body; kept colors and the verified ORNL drawing/report citation in the MSRE caption.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C14",
@@ -293,8 +384,15 @@
           "excerpt": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/02_evidence.tex",
+        "line": 72,
+        "disposition": "Expected reference is 3D incompressible laminar conjugate heat transfer for Re 60–135; named wall flux/profile/momentum sensitivities replace detached RANS/LES definitions.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C15",
@@ -313,8 +411,15 @@
           "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 289,
+        "disposition": "Calibration reconstruction explicitly reruns the fitted resistance against temperatures and heat budget, followed by frozen separate-condition prediction.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C16",
@@ -333,8 +438,15 @@
           "excerpt": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 279,
+        "disposition": "Descriptive heading; one named fitted b group for the first study, explicit R_h data, bounded least squares, and separate later boundary/film groups.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C17",
@@ -353,8 +465,15 @@
           "excerpt": "VCU and ACU may require different coefficients or closure forms. The transferred product is first the reduction, observation and assessment procedure. Geometry, properties, heating/cooling and observation differences det"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 43,
+        "disposition": "Procedure transfer precedes testing closure-form and coefficient transfer, with geometry/property/observation differences identified.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C18",
@@ -373,8 +492,15 @@
           "excerpt": "Experimental preparation, CFD reduction, system-code compatibility checks and theoretical assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planne"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 21,
+        "disposition": "SAM is a candidate system code; explicit film-law selection, state-dependent evaluation, conjugate cooling, signed transport and regional budget access are the required capabilities.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C19",
@@ -393,8 +519,15 @@
           "excerpt": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collabor"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 50,
+        "disposition": "Function-first operator narrative and one concise attribution/role paragraph state who provides display/data connection; removed circumlocution.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C20",
@@ -419,8 +552,15 @@
           "excerpt": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified se"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 99,
+        "disposition": "Active prose now uses predict/prediction and response to prescribed changes. Forecast strings remain only in stable labels and TikZ identifiers, intentionally preserved.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C21",
@@ -445,8 +585,15 @@
           "excerpt": "The corresponding one-dimensional section model uses distance $s$ [m] along the pipe and elevation $z$ [m] upward. Here $g=|\\mathbf g|$ [m/s$^2$]. Within a straight, constant-area section, $\\rho$ and $p$ denote section-r"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 153,
+        "disposition": "Reviewed pressure terms contextually. Buoyancy head, regional pressure difference, wall-friction loss and apparent momentum-development contribution are distinguished; no global loss substitution.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C22",
@@ -465,8 +612,15 @@
           "excerpt": "System-code applications are particularly close precedents. \\citeauthor{zou2021ciet} assessed SAM against natural-circulation experiments in the CIET surrogate-fluid facility. Its model includes experimentally informed h"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 121,
+        "disposition": "Finite secondary heat transfer predicts the primary response from coolant inlet/flow. A short analytical coolant energy balance now gives secondary outlet temperature under explicit assumptions.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C23",
@@ -491,8 +645,15 @@
           "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 277,
+        "disposition": "Specified measurements from heated steady runs and heater-step transients throughout the compiled prose; kept future paired-campaign status.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C24",
@@ -511,8 +672,15 @@
           "excerpt": "An eliminated steady secondary has capacity rate $C_{sec}=m_{sec}c_{p,sec}$ (W/K), pipe/room conductances $UA_p,UA_r$ (W/K) and physical port ordering. For constant wall/room temperatures within the cell,"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 127,
+        "disposition": "Removed the eliminated-secondary label and placed the actual analytical steady coolant operation and its assumptions in the main methods.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C25",
@@ -531,8 +699,15 @@
           "excerpt": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 36,
+        "disposition": "Replaced the tagline with the requested descriptive governing-equations/closure heading.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C26",
@@ -551,8 +726,15 @@
           "excerpt": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 99,
+        "disposition": "Changed the workflow heading to predicted response to heater and cooler changes; preserved existing figure identifiers.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C27",
@@ -571,8 +753,15 @@
           "excerpt": "\\textbf{Conservation determines the balance; reconstruction and closures determine its rates.} This derivation connects local single-phase balances, section integrals and the steady thermal network. The steps below are a"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "MODEL_DOCUMENTATION.md",
+        "line": 35,
+        "disposition": "Removed the maxim-bearing detailed appendix from compilation. Main text integrates cell balances and identifies unresolved flux/force terms; archived source stays unchanged.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C28",
@@ -591,8 +780,15 @@
           "excerpt": "The expected dissertation products are CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, definitions suitable for engineering system codes such as SAM, and physical comparisons using the pla"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 52,
+        "disposition": "Names the actual operator decision: compare peak pipe temperatures and settling times for proposed heating/cooling settings.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C29",
@@ -611,8 +807,15 @@
           "excerpt": "Natural circulation transports heat through a closed pipe loop without a circulation pump in the primary fluid circuit. Heating reduces the fluid density in one part of the loop, while cooling produces a denser fluid els"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 32,
+        "disposition": "Replaced repeated buoyancy definition with heater, cooling-jacket and input/output identification in the loop figure.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C30",
@@ -631,8 +834,15 @@
           "excerpt": "An immersed temperature sensor has a sensing tip inside the fluid. It responds to conditions near that tip, subject to the instrument's thermal response. A surface thermocouple attached to the outside of a pipe measures "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 73,
+        "disposition": "Explains local versus bulk model temperature and outer-wall path directly, removing the obvious tip-inside definition.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C31",
@@ -651,8 +861,15 @@
           "excerpt": "\\caption{Two TRIDENT loop layouts and projected sensor references. Blue marks cooling and red heating. Circles mark wall/surface thermocouples, diamonds penetrating/immersion assemblies, and triangles fiber-related refer"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/02_evidence.tex",
+        "line": 24,
+        "disposition": "Fiber measurements are compared with CFD sampled along the actual fiber and the reconstructed reduced spatial profile, not with a generic mean.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C32",
@@ -671,8 +888,15 @@
           "excerpt": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will ident"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 100,
+        "disposition": "First assessment predicts peak outer-pipe temperature at 500 W after development at 250/750 W. The first thermal transient is separately specified as 500→600 W at Re100.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C33",
@@ -691,8 +915,15 @@
           "excerpt": "\\subsection{Sequence and completion criteria}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 4,
+        "disposition": "Work sequence starts with the exact study and branches on baseline pass, resolved correction gain, buoyancy failure, profile failure or inadequate reference.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C34",
@@ -711,8 +942,15 @@
           "excerpt": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and thermal boundary c"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 231,
+        "disposition": "Replaced unnamed Nu0 with the Sellars fully developed uniform-flux circular-tube limit 48/11; cited SAM Eq5.5 and stated the assumptions/conjugate-wall limitation.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C35",
@@ -731,8 +969,15 @@
           "excerpt": "The two alternatives are fitted separately using the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 239,
+        "disposition": "First fit b in [0,4], positive-entry family and development-only [0,8] sensitivity declared; later loop scale bounds [0.25,4] and sensitivity [0.125,8] have explicit search-range meaning.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C36",
@@ -751,8 +996,15 @@
           "excerpt": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified se"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 309,
+        "disposition": "Starts with time-dependent loop momentum. Quasi-steady simplification must differ by <0.5 K in peak temperature and <5% in settling time with adequate numerical resolution.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C37",
@@ -777,8 +1029,15 @@
           "excerpt": "\\subsection{Assess predictions, uncertainty and transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 323,
+        "disposition": "Primary peak outer-wall temperature target is 2 K, including 0.5 K reference and 0.25 K reduced numerical budgets. Acceptance and resolved improvement explicitly include both candidates’ numerical uncertainty.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C38",
@@ -803,8 +1062,15 @@
           "excerpt": "The numerical operating-range study will vary heating/cooling, circulation conditions, mesh and requested timestep over the selected case range. Each point will be classified by accepted time horizon, convergence, energy"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 327,
+        "disposition": "Named CFD and 1D grid families, radial/axial and time refinement; 0.25 K primary, 1% flow/heat and 2% settling changes plus estimated uncertainty budgets and conservation/iterative gates.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C39",
@@ -829,8 +1095,15 @@
           "excerpt": "CFD can provide the spatial detail needed for this development, but each three-dimensional transient resolves many more unknowns than a reduced model. Repeating it for possible operating changes and uncertain inputs may "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 313,
+        "disposition": "1200 s physical horizon, ≤1 s warm update on one core per 10 s update, including state estimation and displayed uncertainty; cold startup ≤5 s measured separately. Proposed, not demonstrated.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C40",
@@ -849,8 +1122,15 @@
           "excerpt": "\\caption{Proposed digital-twin workflow. Experimental measurements supply inputs and observations; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diag"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 126,
+        "disposition": "Caption now says the model predicts the response to prescribed heater/cooler changes, preserving diagram credit.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C41",
@@ -869,8 +1149,15 @@
           "excerpt": "\\item develop regional heat-transfer and hydraulic-loss closures from spatial CFD and the loop balances, then compare their coupled predictions of circulation, heat removal and temperature extrema with conventional relat"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 168,
+        "disposition": "Aims and surrounding prose compare predictions from CFD-informed and conventional closures under common conditions, not predictions with relations.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C42",
@@ -895,8 +1182,15 @@
           "excerpt": "The boundary handoff identifies the physical surface, area, heat-flow sign, retained solid layers, ambient history and units. An inferred fluid-to-ambient resistance already includes the intervening film and solid paths;"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 291,
+        "disposition": "Defined Tf/Twi/Tso/Ta, positive outward heat and K/W resistance series. Exterior resistance remains exterior; inner-film inference needs independently resolved intervening paths. Sources/storage invalidate a common-series-Q shortcut.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C43",
@@ -915,8 +1209,15 @@
           "excerpt": "A fluid probe observes a local temperature, while a reduced fluid state represents a section quantity such as an area mean. A velocity-weighted mean governing transported heat can differ from both the area mean and the p"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 267,
+        "disposition": "Mass flux including density weights transported enthalpy; constant-cp temperature equivalence is explicitly conditional and separated from area/local readings.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C44",
@@ -935,8 +1236,15 @@
           "excerpt": "Every term on the right is a heat rate [W]. Here $Q_{h,i}$ is heater input to the pipe, $Q_{wf,i}$ is heat transferred from pipe to fluid, $Q_{c,i}$ is heat removed through the cooler, and $Q_{r,i}$ is heat lost to the r"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 51,
+        "disposition": "Corrected watts statement without calling enthalpy advection heat transfer; shared exchange signs retained.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C45",
@@ -955,8 +1263,15 @@
           "excerpt": "Joint variation of power, properties, sensor calibration, boundary histories, initial states and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported o"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 341,
+        "disposition": "1000 samples doubled until 95% interval endpoints stabilize to 0.1 K twice; compare corresponding intervals with local-sensitivity intervals. Other scales and censored settling samples are handled explicitly.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C46",
@@ -975,8 +1290,15 @@
           "excerpt": "This is the Jin-labeled working HITEC branch in the ACU diagnostic library. Calculations must satisfy both the property-library bounds and the liquid-phase range of the selected salt composition."
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "MODEL_DOCUMENTATION.md",
+        "line": 39,
+        "disposition": "Detailed HITEC catalog removed from compilation; model/thesis source and diagnostic 400–605 K interval retained in documentation with unresolved original-fit and composition limits, without branch-name attribution.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C47",
@@ -995,8 +1317,15 @@
           "excerpt": "VCU solid-library revision v3 retains the steel functions and extends their lower calculation bound to $278.15\\ \\mathrm K$ by the October 7 author direction. The low-temperature extension is an extrapolation."
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "MODEL_DOCUMENTATION.md",
+        "line": 33,
+        "disposition": "Dated author-instruction rationale removed from rendered text with the appendix. Documentation explains the 5 C numerical domain versus unsupported extrapolation/physical validity and the supplied fiberglass fit interval.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C48",
@@ -1021,8 +1350,15 @@
           "excerpt": "The nominal geometry inputs are a 316L Schedule-40 pipe bore of $26.64\\ \\mathrm{mm}$ and outside diameter of $33.401\\ \\mathrm{mm}$, ordinary fiberglass insulation of about $50.8\\ \\mathrm{mm}$, and a heater strip of about"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 43,
+        "disposition": "Main text names Rev9 and run-specific heater/sensor configuration; documentation explicitly lists unresolved product-specific glycol rho/cp/k/mu selection instead of pin/revision jargon.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C49",
@@ -1041,8 +1377,15 @@
           "excerpt": "It supplies the apparent Fanning product $f_{F,app}\\mathrm{Re}$ in the thesis implementation; $f_{D,app}=4f_{F,app}$. The first child of a physical section uses the apparent entry demand, with its numerical length $L$; d"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 176,
+        "disposition": "Explains first axial cell length in the entry law separately from the F6 heater/cooler multiplier floor ≥1, and the physical consequences for pressure prediction.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C50",
@@ -1067,8 +1410,15 @@
           "excerpt": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and f"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/02_evidence.tex",
+        "line": 4,
+        "disposition": "Protocol, supplied measurements, comparison and demonstration functions lead the narrative; collaborator names are consolidated to one accurate role/credit paragraph.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C51",
@@ -1087,8 +1437,15 @@
           "excerpt": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The "
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/02_evidence.tex",
+        "line": 28,
+        "disposition": "Comparable ACU/VCU heated tests are selected by similitude. Cited the inspected original VCU Phase4 protocol, separately preserving its draft/facility scope, actual version/date and frozen-model rule.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C52",
@@ -1107,8 +1464,15 @@
           "excerpt": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collabor"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/01_motivation.tex",
+        "line": 132,
+        "disposition": "Operator-use explanation replaces name dropping; Ben Booth/NeutronOS credit is retained once with display/data roles per prior author direction.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C53",
@@ -1127,8 +1491,15 @@
           "excerpt": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and f"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/04_aims_plan.tex",
+        "line": 46,
+        "disposition": "Recorded-measurement demonstration precedes live use, conditioned on inputs and demonstrated runtime; no readiness or automatic control claim.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C54",
@@ -1153,8 +1524,15 @@
           "excerpt": "\\section{From Continuum Conservation to the Reduced Thermal Network}\\label{app:continuum-reduction}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "main.tex",
+        "line": 46,
+        "disposition": "Both detailed appendices excluded from compilation, exact tracked sources preserved and verified model-documentation routes provided. Essential 1D equations and assumptions stay in main text.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
     },
     {
       "id": "C55",
@@ -1173,8 +1551,39 @@
           "excerpt": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}"
         }
       ],
-      "status": "planned; manuscript not revised in this task",
-      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+      "status": "addressed in revised draft",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text.",
+      "implementation": {
+        "repository": "proposal",
+        "file": "sections/outline/03_methods.tex",
+        "line": 210,
+        "disposition": "Properties/averaging assumptions affecting the first comparison are beside the study, as are enthalpy, series-path and finite-secondary definitions; unused property-law catalogs are outside the rendered proposal.",
+        "scope": "manuscript/specification only; scientific studies remain proposed"
+      }
+    }
+  ],
+  "implementation_status": "all 55 feedback paragraphs addressed in revised manuscript or persistent guidance; no new scientific execution",
+  "implementation_proposal_revision": "ec725962b8623b3d75ce0b8bcc96c78030f91446",
+  "implementation_source_files": [
+    {
+      "path": "main.tex",
+      "sha256": "65797b56d31f370387e2490c4742bae926f62828951920fae23b09e6efd4c99c"
+    },
+    {
+      "path": "sections/outline/01_motivation.tex",
+      "sha256": "8d52568884e646b311e4552e1cb51c96430cc300c375b046a1dcdab2d87fe796"
+    },
+    {
+      "path": "sections/outline/02_evidence.tex",
+      "sha256": "18e5a0f7a73f998a701f7f97faa59b563187721ce7a27f92e2ae0b75397496cb"
+    },
+    {
+      "path": "sections/outline/03_methods.tex",
+      "sha256": "b207da9f85779c8f9a2eec8f3a5c460db72c41e748fb01913dca002bc85b2e35"
+    },
+    {
+      "path": "sections/outline/04_aims_plan.tex",
+      "sha256": "2d65a811f8663f9582826f07814a6cf95899b54b481e47778d4d97bd4360af3b"
     }
   ]
 }

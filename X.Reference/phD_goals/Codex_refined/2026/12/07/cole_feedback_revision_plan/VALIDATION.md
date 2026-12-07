@@ -1,6 +1,6 @@
-# Intake, routing and packaging checks
+# Initial intake, routing and packaging checks
 
-Checks performed December 7, 2026 on TACC (`c318-009`, Linux). The source and
+Initial planning-stage checks performed December 7, 2026 on TACC (`c318-009`, Linux). The source and
 manuscript revision are pinned in `REQUESTS.json`.
 
 - All **55 nonempty substantive feedback paragraphs/examples** are represented;
@@ -34,3 +34,12 @@ aliases resolve directly to the updated canonical notes rules; no independent
 mirrored rule set was installed. Unrelated
 working changes remain preserved. Packaging and link success do not establish
 scientific correctness, implementation of the manuscript tasks, or reader understanding.
+
+## Subsequent full implementation
+
+The author subsequently requested full manuscript implementation. Current source/
+build checks and all 55 dispositions are recorded in [IMPLEMENTATION.md](IMPLEMENTATION.md)
+and the proposal support `cole_feedback_plan/implementation/VALIDATION.json`.
+The original intake counts above are preserved as historical checks. Proposed
+CFD/experimental cases have not been executed. The clean revision and canonical
+checkout with its preserved unrelated deletion are checked separately.

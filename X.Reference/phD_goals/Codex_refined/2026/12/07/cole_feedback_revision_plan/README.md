@@ -1,6 +1,6 @@
 ---
 title: Dr. Cole feedback — complete revision plan
-status: planned
+status: implemented_in_draft
 created_date: 2026-12-07
 work_dates: [2026-12-07]
 owner: proposal writer for manuscript; notes for writing guidance
@@ -12,8 +12,10 @@ The draft names the right broad activities but leaves too many choices unspecifi
 for a reader to judge the study. The central repair is a conventional 1D formulation
 with explicit closure choices and one fully specified comparison. Opening structure,
 terminology, repeated explanations and excessive appendices then need revision around
-that argument. This is a plan and persistent instruction update; the substantive
-manuscript revisions and research decisions below have not been completed here.
+that argument. The author subsequently authorized full implementation. All 55 feedback items
+are now addressed in the revised manuscript or persistent guidance; see the
+[current item-by-item dispositions](IMPLEMENTATION.md) and [nine-question review](NINE_QUESTION_REVIEW.md).
+The proposed CFD/experimental studies remain future work, not completed evidence.
 
 The [complete request register](REQUEST_REGISTER.md) and [structured inventory](REQUESTS.json)
 preserve every substantive feedback paragraph/example, original line/page locator,
@@ -26,7 +28,7 @@ revision recorded in `REQUESTS.json`; quoted page numbers must not be assumed to
 match the current PDF. A changed quotation is not proof that the underlying issue
 has been fixed.
 
-## What the current source shows
+## Received-draft diagnosis — before implementation
 
 The abstract and opening still lead with test-loop operation. The methods already
 contain 1D mass, momentum and energy equations, enthalpy transport, a conventional /
@@ -91,9 +93,9 @@ labels or repair every incoming reference when moving paragraphs.
 ## Work packages and completion tests
 
 The request register assigns each source request to one primary work package;
-related packages below can share its implementation. W00 is the instruction work
-of this task. W01–W16 are planned manuscript/research-specification work. Sequence
-reflects dependencies, not permission to launch CFD, experiments or fitting.
+related packages below can share its implementation. W00 is the delivered instruction work. W01–W16 are now implemented as manuscript
+and research-specification changes; the table preserves their scope/dependencies
+and acceptance checks. Scientific execution remains proposed and separately owned.
 
 | Task | Scope and concrete output | Dependencies / completion test |
 |---|---|---|
@@ -207,6 +209,6 @@ operational receipts, source snapshots and links; it does not maintain another e
 task list. GitHub and Box delivery must be recorded separately. The pulled December 4 owner
 workflow supersedes the old export setup: the Mac must pull into its clean live
 Box worktree; a remote agent must not export over it. A TACC push alone leaves
-Mac/Box delivery pending. The proposal receives
-only instruction/navigation updates in this task; its .tex and current PDF stay at the
-source revision recorded in `REQUESTS.json` until W01–W16 are implemented.
+Mac/Box delivery pending. The original intake delivered instruction/navigation updates; the later full
+implementation also revised the manuscript. The proposal owns those edits: its .tex and current PDF are revised under the subsequent full-implementation
+authorization, with the final source revision recorded in `REQUESTS.json`.

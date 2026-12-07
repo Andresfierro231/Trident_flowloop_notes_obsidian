@@ -2,7 +2,7 @@
 
 Source: ['26_dec_7_cole_Proposal_feedback.md](../../../../../Feedback_historic/'26_dec_7_cole_Proposal_feedback.md). Original note is preserved byte for byte. SHA-256: `dceaa8c4535ff33847a17244801b0eed975f5ea4ed5188f9018d07d0f2d89846`.
 
-Current source mapping: proposal commit `192a49da47e8badcbe6179adf9dea2adf88bca43`. Dr. Cole’s reviewed PDF/commit is unspecified; page references below remain historical locators, not current pagination. Exact current anchors are in [REQUESTS.json](REQUESTS.json). This register distinguishes requested work from completed manuscript edits.
+Received-draft source mapping before implementation: proposal commit `192a49da47e8badcbe6179adf9dea2adf88bca43`. Dr. Cole’s reviewed PDF/commit is unspecified; page references below remain historical locators, not current pagination. Exact current anchors are in [REQUESTS.json](REQUESTS.json). This register preserves the intake request map. Current implemented locations and dispositions are in [IMPLEMENTATION.md](IMPLEMENTATION.md).
 
 | ID | Feedback line; original location | Request | Task; type | Current source anchor |
 |---|---|---|---|---|

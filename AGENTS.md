@@ -11,7 +11,8 @@ quantities and purposeful appendices. Use its nine review questions after
 substantive revision. Compile-only tasks need no prose pass. Preserve scientific
 meaning, credit, source evidence and owner scope; do not invent decisions/results.
 The [Cole request register and implementation plan](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md)
-own this feedback’s location-specific tasks; their planned status is not completion.
+record this feedback’s current item dispositions. Proposed scientific work is
+separate from completion of the manuscript revision.
 This style direction does not reinstate superseded bullet-format instructions;
 the active proposal’s newer connected-prose direction controls its format.
 

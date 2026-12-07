@@ -1,0 +1,509 @@
+{
+  "proposal_revision": "ec725962b8623b3d75ce0b8bcc96c78030f91446",
+  "limits": "Candidate search only; inspect full paragraphs/equations and unflagged prose. No style score, scientific verification or completeness claim.",
+  "questions": [
+    {
+      "category": "1_argument",
+      "question": "Am I starting in the wrong place or interrupting the argument?"
+    },
+    {
+      "category": "2_actions",
+      "question": "Am I making a simple action sound complicated?"
+    },
+    {
+      "category": "3_terminology",
+      "question": "Am I using awkward or imprecise technical terminology?"
+    },
+    {
+      "category": "4_headings",
+      "question": "Do headings or claims read like taglines?"
+    },
+    {
+      "category": "5_repetition",
+      "question": "Am I repeating statements or saying something that adds little?"
+    },
+    {
+      "category": "6_decisions",
+      "question": "Am I promising to make technical decisions later?"
+    },
+    {
+      "category": "7_meaning",
+      "question": "Does phrasing change or obscure technical meaning?"
+    },
+    {
+      "category": "8_internal",
+      "question": "Am I carrying internal project or code language into the report?"
+    },
+    {
+      "category": "9_names",
+      "question": "Am I naming collaborators or internal tools instead of explaining work?"
+    }
+  ],
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "65797b56d31f370387e2490c4742bae926f62828951920fae23b09e6efd4c99c"
+    },
+    {
+      "path": "sections/outline/01_motivation.tex",
+      "sha256": "8d52568884e646b311e4552e1cb51c96430cc300c375b046a1dcdab2d87fe796"
+    },
+    {
+      "path": "sections/outline/02_evidence.tex",
+      "sha256": "18e5a0f7a73f998a701f7f97faa59b563187721ce7a27f92e2ae0b75397496cb"
+    },
+    {
+      "path": "sections/outline/03_methods.tex",
+      "sha256": "b207da9f85779c8f9a2eec8f3a5c460db72c41e748fb01913dca002bc85b2e35"
+    },
+    {
+      "path": "sections/outline/04_aims_plan.tex",
+      "sha256": "2d65a811f8663f9582826f07814a6cf95899b54b481e47778d4d97bd4360af3b"
+    }
+  ],
+  "candidates": [
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Purpose and Research Contribution}\\label{sec:motivation-and-research-problem}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 5,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{MSR heat transport and the natural-circulation test loops}\\label{subsec:low-carbon-electricity-and-useful-heat}\\label{subsec:engineering-purpose}\\label{subsec:p",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{One-dimensional governing equations and closure terms}\\label{subsec:intro-loop-balances}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 71,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Measurements, section averages and CFD}\\label{subsec:why-a-reduced-model-is-needed}\\label{subsec:intro-observations-and-cfd}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\subsection{Predicted response to heater and cooler changes}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Predicted response to heater and cooler changes}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 101,
+      "matched": [
+        "forecast"
+      ],
+      "context": " response to a heater change proposed by the operator. Figure~\\ref{fig:operator-forecast-sequence} shows this sequence.",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 106,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "  forecaststage/.style={draw,rounded corners=2pt,align=center,text width=2.75cm,",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 109,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (measurements) at (0,0) {Measurements};",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 110,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (state) at (3.55,0) {Estimate current\\\\loop state};",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 111,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (change) at (7.10,0) {Proposed heater\\\\input change};",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 112,
+      "matched": [
+        "forecaststage",
+        "forecast"
+      ],
+      "context": "\\node[forecaststage] (forecast) at (10.65,0) {Predicted response\\\\for operator review};",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 115,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\draw[->] (change.east)--(forecast.west);",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 118,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\label{fig:operator-forecast-sequence}",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 134,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Prior models and the proposed comparison}\\label{subsec:literature-findings}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 162,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Research question and proposed advance}\\label{subsec:research-premise}\\label{subsec:proposed-useful-products}\\label{subsec:reduction-problem-and-research-gap}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 166,
+      "matched": [
+        "three aims"
+      ],
+      "context": "s, will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "disposition": "retained with reason",
+      "reason": "Retain the single concise aims list in the contribution section; repeated aims were removed from execution chapter."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Experimental Basis and Preparatory Work}\\label{sec:experimental-and-computational-evidence}\\label{sec:preliminary-work-and-research-readiness}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{TRIDENT loops and measurements}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 30,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Master's preparation: the TAMU loop and 3D flow effects}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 53,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Available evidence and remaining dependencies}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Methods}\\label{sec:theory-motivation-and-research-methodology}\\label{sec:the-custom-1d-model-and-observation-mapping}\\label{sec:assessment-uncertainty-",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 99,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Inputs, states and prediction outputs}\\label{subsec:prediction-problem}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 140,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Conventional closures, alternatives and applicability}\\label{subsec:closure-selection}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 209,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{First comparison: developing heat transfer in a heated pipe}\\label{subsec:first-comparison}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 245,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{CFD averaging and conservative reduction}\\label{subsec:cfd-reduction}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 266,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Observation models for local temperature measurements}\\label{subsec:temperature-observation}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 279,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Parameter estimation and testing on held-out cases}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 308,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Transient formulation, runtime and operating range}\\label{subsec:transients}\\label{subsec:model-to-sam}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 321,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Prediction error, uncertainty and facility transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Plan, Risks, and Deliverables}\\label{sec:research-questions-aims-and-staged-goals}\\label{sec:work-plan-and-deliverables}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Sequence and completion criteria}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 4,
+      "matched": [
+        "refinement or balance checks"
+      ],
+      "context": " development law or a fluid-profile state. A numerical reference that fails the refinement or balance checks in Section~\\ref{subsec:model-assessment} must be repaired before drawing any of those conclusions.",
+      "disposition": "retained with reason",
+      "reason": "Retain reference to explicitly numbered refinement/balance rules; quantitative gates are supplied in the assessment section."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 20,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Parallel work and the twelve-month schedule}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Risks and fallback decisions}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 45,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Operational demonstration and expected impact}",
+      "disposition": "retained with reason",
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan."
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 46,
+      "matched": [
+        "live measurements"
+      ],
+      "context": "The demonstration will first use recorded measurements, then live measurements once the required inputs are available and the model meets its runtime target. It will estimate the present state and predict the response to proposed heater o",
+      "disposition": "retained with reason",
+      "reason": "Retain functional one-time collaborator credit or conditional recorded/live demonstration sequence, preserving author directions."
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 50,
+      "matched": [
+        "Luciano",
+        "Ben Booth",
+        "NeutronOS"
+      ],
+      "context": "Experimental coordination includes Dr.~Nick~Luciano. Ben Booth and the NeutronOS collaborators provide the display and data connection; this dissertation provides the model, closure assessment and prediction unc",
+      "disposition": "retained with reason",
+      "reason": "Retain functional one-time collaborator credit or conditional recorded/live demonstration sequence, preserving author directions."
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 56,
+      "matched": [
+        "forecast"
+      ],
+      "context": "certainty-and-operator-interfaces}\\topiclabel{actionable-estimate-diagnosis-and-forecast}\\topiclabel{communicate-uncertainty-and-absent-information}\\topiclabel{collaborative-result-data-contract}\\topiclabel{later-operating-capabilities-and-added-ph",
+      "disposition": "retained with reason",
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response."
+    }
+  ]
+}

@@ -1,0 +1,2445 @@
+{
+  "proposal_revision": "192a49da47e8badcbe6179adf9dea2adf88bca43",
+  "limits": "Candidate search only; inspect full paragraphs/equations and unflagged prose. No style score, scientific verification or completeness claim.",
+  "questions": [
+    {
+      "category": "1_argument",
+      "question": "Am I starting in the wrong place or interrupting the argument?"
+    },
+    {
+      "category": "2_actions",
+      "question": "Am I making a simple action sound complicated?"
+    },
+    {
+      "category": "3_terminology",
+      "question": "Am I using awkward or imprecise technical terminology?"
+    },
+    {
+      "category": "4_headings",
+      "question": "Do headings or claims read like taglines?"
+    },
+    {
+      "category": "5_repetition",
+      "question": "Am I repeating statements or saying something that adds little?"
+    },
+    {
+      "category": "6_decisions",
+      "question": "Am I promising to make technical decisions later?"
+    },
+    {
+      "category": "7_meaning",
+      "question": "Does phrasing change or obscure technical meaning?"
+    },
+    {
+      "category": "8_internal",
+      "question": "Am I carrying internal project or code language into the report?"
+    },
+    {
+      "category": "9_names",
+      "question": "Am I naming collaborators or internal tools instead of explaining work?"
+    }
+  ],
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "9b4f9ca4999819ec987a0618705211fac034af62a093c6b02a6aa5487321f1b7"
+    },
+    {
+      "path": "sections/appendix/01_technical_reference.tex",
+      "sha256": "97c92d5ef33a3908e5dfde4e52fee189ab9be21a1c177fa550b941210fc7c524"
+    },
+    {
+      "path": "sections/appendix/02_continuum_reduction.tex",
+      "sha256": "a226a40390bbdceb0533279cc932c75d248cbaa181581b382a36c7500e7f9bb6"
+    },
+    {
+      "path": "sections/outline/01_motivation.tex",
+      "sha256": "842b2114ccf4199033f865f5be366015fab08f42e3f94249e85f5df825ab0776"
+    },
+    {
+      "path": "sections/outline/02_evidence.tex",
+      "sha256": "2c7f79a50b612437c61a43d426bf36622dfbb3ef735a0ad6a9c0cdac2855e44d"
+    },
+    {
+      "path": "sections/outline/03_methods.tex",
+      "sha256": "9cb741f3695fa864ed58614bcc73aa47329e2ed7b4cb2987bb63a03a844e75a6"
+    },
+    {
+      "path": "sections/outline/04_aims_plan.tex",
+      "sha256": "a44a5c921c7f7e499d4f215d3dfdfbf386620df733c576ce58991c682f3224b1"
+    }
+  ],
+  "candidates": [
+    {
+      "category": "3_terminology",
+      "file": "main.tex",
+      "line": 32,
+      "matched": [
+        "forecasts",
+        "Forecast"
+      ],
+      "context": "hose estimates and the heater, coolant and ambient inputs will be propagated to forecasts and assessed at separate operating conditions. Preparatory work includes the master's CFD-to-one-dimensional study and the TRIDENT thermal network. The primary",
+      "disposition": "revised or replaced",
+      "before_source_line": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescribing the primary circulation. This dissertation will develop and assess a reduced physical model that predicts circulation, fluid and pipe temperatures, heat removal and settling time after those settings change. The study will compare conventional exchange and pressure-loss relations with relations informed by computational fluid dynamics (CFD), and test when additional fluid-temperature variation, solid heat storage or sensor-location corrections are needed. Temperature and available flow measurements will determine which parameter combinations can be estimated. Uncertainty in those estimates and the heater, coolant and ambient inputs will be propagated to forecasts and assessed at separate operating conditions. Preparatory work includes the master's CFD-to-one-dimensional study and the TRIDENT thermal network. The primary target is closure development for Abilene Christian University's molten-salt loop, with Virginia Commonwealth University's surrogate loop providing an additional development and assessment setting. Future physical assessment will follow an experimental plan for similar tests on both facilities designed through similitude studies. Selected relations will be expressed for use in engineering thermal-hydraulic system codes, with SAM as a candidate implementation. Forecast accuracy and runtime will be tested against a stated operating-update requirement.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C06",
+        "C11",
+        "C20",
+        "C39"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "main.tex",
+      "line": 32,
+      "matched": [
+        "stated operating-update"
+      ],
+      "context": "andidate implementation. Forecast accuracy and runtime will be tested against a stated operating-update requirement.",
+      "disposition": "revised or replaced",
+      "before_source_line": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescribing the primary circulation. This dissertation will develop and assess a reduced physical model that predicts circulation, fluid and pipe temperatures, heat removal and settling time after those settings change. The study will compare conventional exchange and pressure-loss relations with relations informed by computational fluid dynamics (CFD), and test when additional fluid-temperature variation, solid heat storage or sensor-location corrections are needed. Temperature and available flow measurements will determine which parameter combinations can be estimated. Uncertainty in those estimates and the heater, coolant and ambient inputs will be propagated to forecasts and assessed at separate operating conditions. Preparatory work includes the master's CFD-to-one-dimensional study and the TRIDENT thermal network. The primary target is closure development for Abilene Christian University's molten-salt loop, with Virginia Commonwealth University's surrogate loop providing an additional development and assessment setting. Future physical assessment will follow an experimental plan for similar tests on both facilities designed through similitude studies. Selected relations will be expressed for use in engineering thermal-hydraulic system codes, with SAM as a candidate implementation. Forecast accuracy and runtime will be tested against a stated operating-update requirement.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C06",
+        "C11",
+        "C20",
+        "C39"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "main.tex",
+      "line": 33,
+      "matched": [
+        "forecast"
+      ],
+      "context": "In an operator-reviewed demonstration, the model will forecast the lowest and highest temperatures after a proposed heater change and estimate how long the loop will take to approach its next steady condition.",
+      "disposition": "revised or replaced",
+      "before_source_line": "In an operator-reviewed demonstration, the model will forecast the lowest and highest temperatures after a proposed heater change and estimate how long the loop will take to approach its next steady condition.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C06",
+        "C11",
+        "C20",
+        "C39"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 2,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Technical Reference: Material Properties and Model Inputs}\\label{app:technical-reference}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\section{Technical Reference: Material Properties and Model Inputs}\\label{app:technical-reference}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C54"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Temperature, units and calculation role}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Temperature, units and calculation role}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C54"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 11,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Salt-loop fluid, pipe and insulation candidates}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Salt-loop fluid, pipe and insulation candidates}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 12,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{HITEC working candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{HITEC working candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 22,
+      "matched": [
+        "Jin-labeled"
+      ],
+      "context": "This is the Jin-labeled working HITEC branch in the ACU diagnostic library. Calculations must satisfy both the property-library bounds and the liquid-phase range of the selected salt ",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "This is the Jin-labeled working HITEC branch in the ACU diagnostic library. Calculations must satisfy both the property-library bounds and the liquid-phase range of the selected salt composition.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C46"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 26,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{HITEC viscosity alternative}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{HITEC viscosity alternative}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 37,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{Salt-loop steel candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{Salt-loop steel candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 51,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{Salt-loop ceramic-insulation candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{Salt-loop ceramic-insulation candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 65,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{VCU solid candidates}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{VCU solid candidates}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 66,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU steel candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{VCU steel candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 75,
+      "matched": [
+        "author direction"
+      ],
+      "context": "d extends their lower calculation bound to $278.15\\ \\mathrm K$ by the October 7 author direction. The low-temperature extension is an extrapolation.",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "VCU solid-library revision v3 retains the steel functions and extends their lower calculation bound to $278.15\\ \\mathrm K$ by the October 7 author direction. The low-temperature extension is an extrapolation.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C47"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 79,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU main fiberglass candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{VCU main fiberglass candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 92,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU heater-strip candidate}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsubsection{VCU heater-strip candidate}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 105,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{VCU fluid and geometric inputs}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{VCU fluid and geometric inputs}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C48"
+      ]
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 107,
+      "matched": [
+        "must be pinned"
+      ],
+      "context": "ation: exact product/composition and functions for $\\rho$, $c_p$, $k$ and $\\mu$ must be pinned over the required temperature range.",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "The specified VCU fluid is a propylene-glycol mixture at $30\\%$ by mass. A complete numerical fluid-property selection remains open in the current HPC configuration: exact product/composition and functions for $\\rho$, $c_p$, $k$ and $\\mu$ must be pinned over the required temperature range.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C48"
+      ]
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 109,
+      "matched": [
+        "revision-qualified"
+      ],
+      "context": "the material laws; section coverage, contact and sensor placement come from the revision-qualified geometry.",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "The nominal geometry inputs are a 316L Schedule-40 pipe bore of $26.64\\ \\mathrm{mm}$ and outside diameter of $33.401\\ \\mathrm{mm}$, ordinary fiberglass insulation of about $50.8\\ \\mathrm{mm}$, and a heater strip of about $6.35\\ \\mathrm{mm}$. The nominal dimensions accompany the material laws; section coverage, contact and sensor placement come from the revision-qualified geometry.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C48"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 111,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Using the properties in the heat balance}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Using the properties in the heat balance}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C48"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 123,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Case-specific inputs}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Case-specific inputs}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 2,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{From Continuum Conservation to the Reduced Thermal Network}\\label{app:continuum-reduction}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\section{From Continuum Conservation to the Reduced Thermal Network}\\label{app:continuum-reduction}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C27",
+        "C54"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Question, system boundary and notation}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Question, system boundary and notation}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C27",
+        "C54"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 5,
+      "matched": [
+        "Conservation determines"
+      ],
+      "context": "\\textbf{Conservation determines the balance; reconstruction and closures determine its rates.} This derivation connects local single-phase balances, section integrals and the steady thermal n",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\textbf{Conservation determines the balance; reconstruction and closures determine its rates.} This derivation connects local single-phase balances, section integrals and the steady thermal network. The steps below are analyst integrations and approximations. The classical one-dimensional conservation and solid-conduction context is documented by \\citeauthor{hu2021samTheory}~\\cite[Sec.~2.1, pp.~6--7; Sec.~3.1, p.~14]{hu2021samTheory}.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C27",
+        "C54"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 13,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Local conservation and section quantities}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Local conservation and section quantities}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 43,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Fixed-volume mass and momentum}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Fixed-volume mass and momentum}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 72,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Integrated fluid and solid energy}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Integrated fluid and solid energy}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 93,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What one scalar temperature leaves unresolved}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{What one scalar temperature leaves unresolved}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 113,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Recover the steady thermal network}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Recover the steady thermal network}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 147,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{External powers, boundary reactions and secondary flow}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{External powers, boundary reactions and secondary flow}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 161,
+      "matched": [
+        "eliminated steady secondary"
+      ],
+      "context": "An eliminated steady secondary has capacity rate $C_{sec}=m_{sec}c_{p,sec}$ (W/K), pipe/room conductances $UA_p,UA_r$ (W/K) and physical port ordering. For constant wall/room temperatures wi",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "An eliminated steady secondary has capacity rate $C_{sec}=m_{sec}c_{p,sec}$ (W/K), pipe/room conductances $UA_p,UA_r$ (W/K) and physical port ordering. For constant wall/room temperatures within the cell,",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C24"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 171,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The actual steady circulation closure}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{The actual steady circulation closure}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 196,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Inherited developing-pressure alternatives}\\label{app:inherited-pressure}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{Inherited developing-pressure alternatives}\\label{app:inherited-pressure}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 204,
+      "matched": [
+        "first child"
+      ],
+      "context": "f_{F,app}\\mathrm{Re}$ in the thesis implementation; $f_{D,app}=4f_{F,app}$. The first child of a physical section uses the apparent entry demand, with its numerical length $L$; downstream children use $64/\\mathrm{Re}$~\\cite[Chap.~4]{fierroMasters2026}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "It supplies the apparent Fanning product $f_{F,app}\\mathrm{Re}$ in the thesis implementation; $f_{D,app}=4f_{F,app}$. The first child of a physical section uses the apparent entry demand, with its numerical length $L$; downstream children use $64/\\mathrm{Re}$~\\cite[Chap.~4]{fierroMasters2026}. A uniform-inlet straight-duct entry model needs an applicability check after a bend or recirculating region. Changing the numerical entry-cell length also changes the inherited evaluation.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": [
+        "C49"
+      ]
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 218,
+      "matched": [
+        "executable guard"
+      ],
+      "context": "y bounds heater/cooler multipliers below by one. Reproduction must preserve the executable guard alongside the printed power laws. F6 scales distributed/apparent demand on the corresponding cells; separately assigned local-loss coefficients remain separate",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "The archived helper additionally bounds heater/cooler multipliers below by one. Reproduction must preserve the executable guard alongside the printed power laws. F6 scales distributed/apparent demand on the corresponding cells; separately assigned local-loss coefficients remain separate.",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 222,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What the steady model can predict}\\label{app:term-ledger}",
+      "disposition": "withdrawn from compiled proposal; exact source preserved",
+      "before_source_line": "\\subsection{What the steady model can predict}\\label{app:term-ledger}",
+      "reason": "Detailed property/network material is routed to model documentation; essential definitions are in main text.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Purpose and Research Contribution}\\label{sec:motivation-and-research-problem}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\section{Purpose and Research Contribution}\\label{sec:motivation-and-research-problem}",
+      "after_line": 1,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C07",
+        "C09",
+        "C11"
+      ]
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 3,
+      "matched": [
+        "experimentalist operating"
+      ],
+      "context": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyan",
+      "disposition": "revised or replaced",
+      "before_source_line": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation against hydraulic resistance. This dissertation will develop and assess heat-transfer and hydraulic-loss closures informed by computational fluid dynamics (CFD) for a reduced model of two experimental loops. The model will predict how a heater or cooler change affects circulation, heat removal, the lowest and highest fluid and pipe temperatures, and the time to approach the next steady condition. An operator interface will present these forecasts to help the experimentalist compare operating changes. The primary research setting is the molten-salt loop at Abilene Christian University (ACU), with the surrogate loop at Virginia Commonwealth University (VCU) providing an additional setting for closure development and assessment.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C07",
+        "C09",
+        "C11"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 3,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "to approach the next steady condition. An operator interface will present these forecasts to help the experimentalist compare operating changes. The primary research setting is the molten-salt loop at Abilene Christian University (ACU), with the sur",
+      "disposition": "revised or replaced",
+      "before_source_line": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation against hydraulic resistance. This dissertation will develop and assess heat-transfer and hydraulic-loss closures informed by computational fluid dynamics (CFD) for a reduced model of two experimental loops. The model will predict how a heater or cooler change affects circulation, heat removal, the lowest and highest fluid and pipe temperatures, and the time to approach the next steady condition. An operator interface will present these forecasts to help the experimentalist compare operating changes. The primary research setting is the molten-salt loop at Abilene Christian University (ACU), with the surrogate loop at Virginia Commonwealth University (VCU) providing an additional setting for closure development and assessment.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C07",
+        "C09",
+        "C11"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 5,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The loop and the operating decision}\\label{subsec:low-carbon-electricity-and-useful-heat}\\label{subsec:engineering-purpose}\\label{subsec:prediction-tasks-and-qu",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{The loop and the operating decision}\\label{subsec:low-carbon-electricity-and-useful-heat}\\label{subsec:engineering-purpose}\\label{subsec:prediction-tasks-and-quantities-of-interest}\\label{subsec:why-acu-and-vcu}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C07",
+        "C09",
+        "C11",
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 7,
+      "matched": [
+        "highlighted red",
+        "connect a circuit"
+      ],
+      "context": "t and onward to the ultimate heat sink. The primary loop and secondary loop are highlighted red and yellow-green, respectively, in Figure~\\ref{fig:MSRE}. The heat-exchanger regions connect a circuit's thermal-hydraulic behavior to the heated and cooled re",
+      "disposition": "revised or replaced",
+      "before_source_line": "In liquid-fuel molten-salt reactor (MSR) designs with a secondary (non-fuel) salt circuit, heat exchangers transfer heat from the primary (fueled) circuit into the secondary salt and onward to the ultimate heat sink. The primary loop and secondary loop are highlighted red and yellow-green, respectively, in Figure~\\ref{fig:MSRE}. The heat-exchanger regions connect a circuit's thermal-hydraulic behavior to the heated and cooled regions of the test loops. Such circuits may use forced or natural circulation~\\cite[App.~A, Chap.~5]{belles2020msrGuidance}. For loss-of-forced-circulation conditions, such as loss of circulation-pump drive, reactor heat-removal studies assess whether natural circulation can carry the remaining decay heat to a heat sink. Fuel-salt calculations must also account for decay heat distributed in the primary loop~\\cite[Sec.~5.2]{belles2018msrRoadmap}. The proposed closure studies address the coupled heat transfer and hydraulic resistance governing loss-of-forced-circulation heat transport, most closely mapping to the secondary loop.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 19,
+      "matched": [
+        "forecasts",
+        "forecasts"
+      ],
+      "context": "now the resulting hottest pipe temperature, circulation, and response time. The forecasts will also show whether increasing secondary cooling can yield a requested experimental steady-state within specified operating limits, such as minimum temperat",
+      "disposition": "revised or replaced",
+      "before_source_line": "The Thermal-fluid Research \\& Irradiation Digital Engineering Network Testbed (TRIDENT), part of the Texas Nuclear Digital Twin Program, connects The University of Texas at Austin, ACU and VCU. TRIDENT's initial testbeds are ACU's HITEC salt loop and VCU's propylene-glycol surrogate loop~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. For example, after increasing electrical heater power while retaining the current cooling settings, an experimentalist needs to know the resulting hottest pipe temperature, circulation, and response time. The forecasts will also show whether increasing secondary cooling can yield a requested experimental steady-state within specified operating limits, such as minimum temperature. The proposed forecasts will compare such specified changes before the operator selects one.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C21",
+        "C29"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 22,
+      "matched": [
+        "gravitational driving"
+      ],
+      "context": "require composition- and temperature-specific property laws. Density determines gravitational driving, viscosity affects hydraulic resistance, and heat capacity and conductivity affect heat transport. Their liquid operating ranges matter to experiment design; p",
+      "disposition": "revised or replaced",
+      "before_source_line": "Molten salts require composition- and temperature-specific property laws. Density determines gravitational driving, viscosity affects hydraulic resistance, and heat capacity and conductivity affect heat transport. Their liquid operating ranges matter to experiment design; properties and their uncertainty are documented separately for different salt mixtures~\\cite[Secs.~1--2]{sohal2010engineering}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C21"
+      ]
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 32,
+      "matched": [
+        "heating and cooling to drive"
+      ],
+      "context": "Natural circulation loop systems use heating and cooling to drive flow, as illustrated by~\\cref{fig:loop_simple}. Electrical heaters transfer heat through the pipe wall into the circulating fluid. A cooling jacket transfers h",
+      "disposition": "revised or replaced",
+      "before_source_line": "Natural circulation loop systems use heating and cooling to drive flow, as illustrated by~\\cref{fig:loop_simple}. Electrical heaters transfer heat through the pipe wall into the circulating fluid. A cooling jacket transfers heat to a separate coolant stream. Changing the electrical heater power, secondary-coolant inlet temperature or secondary-coolant flow changes the heating or cooling applied to the primary loop. While a secondary-side pump may set coolant flow, primary-loop circulation must still be predicted.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C08",
+        "C25"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 51,
+      "matched": [
+        "Every term on the right"
+      ],
+      "context": "Every term on the right is a heat rate [W]. Here $Q_{h,i}$ is heater input to the pipe, $Q_{wf,i}$ is heat transferred from pipe to fluid, $Q_{c,i}$ is heat removed through the cooler",
+      "disposition": "revised or replaced",
+      "before_source_line": "Every term on the right is a heat rate [W]. Here $Q_{h,i}$ is heater input to the pipe, $Q_{wf,i}$ is heat transferred from pipe to fluid, $Q_{c,i}$ is heat removed through the cooler, and $Q_{r,i}$ is heat lost to the room. The signed terms $Q_{ax,f,i}$ and $Q_{ax,w,i}$ represent net axial conduction into the fluid and wall cells. The enthalpy difference represents the energy carried into and out of cell $i$ by positive circulation. For reverse flow, the incoming cell is $i+1$; the signed face-enthalpy formula in Equation~\\ref{eq:enthalpy-law} handles both directions. Heat transferred from wall to fluid leaves one balance and enters the other with the opposite sign. Heat capacities and enthalpies are evaluated using the selected material laws. Section~\\ref{subsec:physical-reduction} gives the underlying local equations, source allocation and retained terms in more detail~\\cite[Secs.~2.1 and 3.1]{hu2021samTheory}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C44"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 53,
+      "matched": [
+        "gravitational driving"
+      ],
+      "context": "sity approximation for its inertia. Retain temperature-dependent density in the gravitational driving term. The balance is",
+      "disposition": "revised or replaced",
+      "before_source_line": "For an overview of momentum, use a common loop circulation and a reference-density approximation for its inertia. Retain temperature-dependent density in the gravitational driving term. The balance is",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C44"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 63,
+      "matched": [
+        "gravitational driving",
+        "resistance demand"
+      ],
+      "context": "ents the pressure difference required to accelerate the circulating liquid. The gravitational driving $\\Delta p_b$ and the signed resistance demand $\\Delta p_r$ are in pascals. Resistance opposes either direction of flow. For the constant-area, reference-densit",
+      "disposition": "revised or replaced",
+      "before_source_line": "Here $s$ [m] follows the selected positive direction around the pipe, $z$ [m] is elevation measured upward, $g$ [m/s$^2$] is gravitational acceleration and $\\rho$ [kg/m$^3$] is fluid density. The positive inertance $\\mathcal I$ [1/m] represents the pressure difference required to accelerate the circulating liquid. The gravitational driving $\\Delta p_b$ and the signed resistance demand $\\Delta p_r$ are in pascals. Resistance opposes either direction of flow. For the constant-area, reference-density overview, $\\mathcal I=L/A$, with total path length $L$ and flow area $A$. For reference density $\\rho_0$ [kg/m$^3$] and uniform velocity $U$ [m/s], $\\dot m=\\rho_0AU$ converts the integrated acceleration term $\\rho_0L\\,dU/dt$ into $(L/A)d\\dot m/dt$. The gravitational integral uses the vertical change $dz=(dz/ds)ds$, so horizontal lengths have zero direct contribution to this head. Temperature differences between the rising and descending paths produce the net driving.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 71,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What measurements and CFD contribute}\\label{subsec:why-a-reduced-model-is-needed}\\label{subsec:intro-observations-and-cfd}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{What measurements and CFD contribute}\\label{subsec:why-a-reduced-model-is-needed}\\label{subsec:intro-observations-and-cfd}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C30"
+      ]
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 73,
+      "matched": [
+        "sensing tip inside"
+      ],
+      "context": "An immersed temperature sensor has a sensing tip inside the fluid. It responds to conditions near that tip, subject to the instrument's thermal response. A surface thermocouple attached to the outside of a pipe meas",
+      "disposition": "revised or replaced",
+      "before_source_line": "An immersed temperature sensor has a sensing tip inside the fluid. It responds to conditions near that tip, subject to the instrument's thermal response. A surface thermocouple attached to the outside of a pipe measures the outer pipe surface at its attachment. These are physical locations, whereas $T_{f,i}$ and $T_{w,i}$ are temperatures chosen to represent finite volumes in the calculation. The relationship between a solved model temperature and a predicted instrument reading must therefore be stated before comparing the calculation with data~\\cite{fierroMasters2026}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C30"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 95,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "cross-sections supplies quantities such as heat transferred from wall to fluid, pressure demand across a region, and the difference between a local sensor temperature and a bulk temperature. Those quantities allow candidate exchange, loss and observation ",
+      "disposition": "revised or replaced",
+      "before_source_line": "Experimental records supply heater and cooling histories, measured temperatures, available flow observations and information about the initial condition. CFD solves spatial conservation equations for velocity, pressure and temperature in a specified geometry. Integrating those fields over the same pipe cells and cross-sections supplies quantities such as heat transferred from wall to fluid, pressure demand across a region, and the difference between a local sensor temperature and a bulk temperature. Those quantities allow candidate exchange, loss and observation relations to be evaluated at the selected operating conditions. Separate operating conditions will be reserved for assessing the estimated relations.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C39"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 97,
+      "matched": [
+        "forecast"
+      ],
+      "context": " accuracy and computational cost; suitability for an online update requires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "disposition": "revised or replaced",
+      "before_source_line": "CFD can provide the spatial detail needed for this development, but each three-dimensional transient resolves many more unknowns than a reduced model. Repeating it for possible operating changes and uncertain inputs may vastly exceed the time available between experimental decisions. The proposed reduced model will retain the balances while replacing selected spatial calculations with fewer states and closure relations. The dissertation will measure the resulting accuracy and computational cost; suitability for an online update requires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C26",
+        "C39"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 97,
+      "matched": [
+        "target of seconds"
+      ],
+      "context": "uires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "disposition": "revised or replaced",
+      "before_source_line": "CFD can provide the spatial detail needed for this development, but each three-dimensional transient resolves many more unknowns than a reduced model. Repeating it for possible operating changes and uncertain inputs may vastly exceed the time available between experimental decisions. The proposed reduced model will retain the balances while replacing selected spatial calculations with fewer states and closure relations. The dissertation will measure the resulting accuracy and computational cost; suitability for an online update requires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C26",
+        "C39"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "forecast",
+        "forecast"
+      ],
+      "context": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C26",
+        "C39"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C26",
+        "C39"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 101,
+      "matched": [
+        "forecast",
+        "forecast"
+      ],
+      "context": "e model will use the latest measurements to estimate the current loop state and forecast the response to a heater change proposed by the operator. Figure~\\ref{fig:operator-forecast-sequence} shows this sequence.",
+      "disposition": "revised or replaced",
+      "before_source_line": "A digital twin combines observations with an evolving computational description of a particular physical system~\\cite{kapteyn2021digitaltwins}. For this project, the model will use the latest measurements to estimate the current loop state and forecast the response to a heater change proposed by the operator. Figure~\\ref{fig:operator-forecast-sequence} shows this sequence.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C26"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 106,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "  forecaststage/.style={draw,rounded corners=2pt,align=center,text width=2.75cm,",
+      "disposition": "retained with reason",
+      "before_source_line": "  forecaststage/.style={draw,rounded corners=2pt,align=center,text width=2.75cm,",
+      "after_line": 106,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 109,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (measurements) at (0,0) {Measurements};",
+      "disposition": "retained with reason",
+      "before_source_line": "\\node[forecaststage] (measurements) at (0,0) {Measurements};",
+      "after_line": 109,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 110,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (state) at (3.55,0) {Estimate current\\\\loop state};",
+      "disposition": "retained with reason",
+      "before_source_line": "\\node[forecaststage] (state) at (3.55,0) {Estimate current\\\\loop state};",
+      "after_line": 110,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 111,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (change) at (7.10,0) {Proposed heater\\\\input change};",
+      "disposition": "retained with reason",
+      "before_source_line": "\\node[forecaststage] (change) at (7.10,0) {Proposed heater\\\\input change};",
+      "after_line": 111,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 112,
+      "matched": [
+        "forecaststage",
+        "forecast"
+      ],
+      "context": "\\node[forecaststage] (forecast) at (10.65,0) {Predicted response\\\\for operator review};",
+      "disposition": "retained with reason",
+      "before_source_line": "\\node[forecaststage] (forecast) at (10.65,0) {Predicted response\\\\for operator review};",
+      "after_line": 112,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 115,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\draw[->] (change.east)--(forecast.west);",
+      "disposition": "retained with reason",
+      "before_source_line": "\\draw[->] (change.east)--(forecast.west);",
+      "after_line": 115,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 117,
+      "matched": [
+        "Forecast"
+      ],
+      "context": "\\caption{Forecast sequence for a heater change proposed by the operator.}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\caption{Forecast sequence for a heater change proposed by the operator.}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 118,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\label{fig:operator-forecast-sequence}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\label{fig:operator-forecast-sequence}",
+      "after_line": 118,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 120,
+      "matched": [
+        "Forecasting"
+      ],
+      "context": " and locations of temperature extrema, heating/cooling rates and settling time. Forecasting where heat is removed along the loop is a stretch goal, assessed when suitable regional heat-budget references are available.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The core outputs are circulation, fluid and pipe temperature histories, the values and locations of temperature extrema, heating/cooling rates and settling time. Forecasting where heat is removed along the loop is a stretch goal, assessed when suitable regional heat-budget references are available.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 126,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\caption{Proposed digital-twin workflow. Experimental measurements supply inputs and observations; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C40"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 126,
+      "matched": [
+        "forecasts specified"
+      ],
+      "context": "; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\caption{Proposed digital-twin workflow. Experimental measurements supply inputs and observations; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C40"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 130,
+      "matched": [
+        "forecast"
+      ],
+      "context": "guish a modeled difference from uncertainty in the information used to make the forecast. Assessment will check both the width of the predicted ranges and how often they contain the observed response~\\cite{jcgm2011vectorcovariance,kapteyn2021digita",
+      "disposition": "revised or replaced",
+      "before_source_line": "The study will quantify uncertainty in heater power, coolant inlet temperature and flow, ambient conditions, material and closure parameters, measurements and initial state, propagate it through the coupled model, and assess predicted ranges against separate operating conditions. The objective is to distinguish a modeled difference from uncertainty in the information used to make the forecast. Assessment will check both the width of the predicted ranges and how often they contain the observed response~\\cite{jcgm2011vectorcovariance,kapteyn2021digitaltwins}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C19",
+        "C52"
+      ]
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "provide the connection"
+      ],
+      "context": "onOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The user-interface collaborators provide the display and data connection; this dissertation supplies the",
+      "disposition": "revised or replaced",
+      "before_source_line": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The user-interface collaborators provide the display and data connection; this dissertation supplies the forecast model and its assessed uncertainty. The demonstration retains operator review and uses independently established equipment limits and operating procedures.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C19",
+        "C52"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "forecasts",
+        "forecasts",
+        "forecast"
+      ],
+      "context": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-i",
+      "disposition": "revised or replaced",
+      "before_source_line": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The user-interface collaborators provide the display and data connection; this dissertation supplies the forecast model and its assessed uncertainty. The demonstration retains operator review and uses independently established equipment limits and operating procedures.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C19",
+        "C52"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "NeutronOS",
+        "Ben Booth"
+      ],
+      "context": " adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The us",
+      "disposition": "revised or replaced",
+      "before_source_line": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The user-interface collaborators provide the display and data connection; this dissertation supplies the forecast model and its assessed uncertainty. The demonstration retains operator review and uses independently established equipment limits and operating procedures.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C19",
+        "C52"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 134,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What the closest prior work establishes}\\label{subsec:literature-findings}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{What the closest prior work establishes}\\label{subsec:literature-findings}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C19",
+        "C52"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 140,
+      "matched": [
+        "forecast",
+        "finite cooling"
+      ],
+      "context": "mark treats the outlet temperature as a supplied cooling condition. The present forecast will instead evaluate finite cooling from secondary-side inputs. \\citeauthor{reis2025sam} applies SAM to water and HITEC natural circulation and examines exper",
+      "disposition": "revised or replaced",
+      "before_source_line": "System-code applications are particularly close precedents. \\citeauthor{zou2021ciet} assessed SAM against natural-circulation experiments in the CIET surrogate-fluid facility. Its model includes experimentally informed heat losses and approximates the cooler by a large exterior heat-transfer coefficient driving the primary outlet toward a prescribed temperature~\\cite[Sec.~2.2]{zou2021ciet}. That benchmark treats the outlet temperature as a supplied cooling condition. The present forecast will instead evaluate finite cooling from secondary-side inputs. \\citeauthor{reis2025sam} applies SAM to water and HITEC natural circulation and examines experimentally informed friction~\\cite{reis2025sam}. The present closure study will use specified heater and secondary-cooler inputs, regional CFD heat and momentum quantities, and separate operating-condition tests to assess improvements over conventional relations.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C22"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 150,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ounting while testing whether an added relation or state improves the specified forecast.\\\\\\bottomrule",
+      "disposition": "revised or replaced",
+      "before_source_line": "Conservative reduction & Enforce conservation over selected groups of cells~\\cite{carlberg2018conservative}. & Preserve regional heat/momentum accounting while testing whether an added relation or state improves the specified forecast.\\\\\\bottomrule",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 154,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "hysical closures also require a precise domain. \\citeauthor{shah1978} addresses pressure demand during inlet-profile development, and \\citeauthor{evertsMeyer2020} examines simultaneous hydrodynamic and thermal development under forced and mixed convection",
+      "disposition": "revised or replaced",
+      "before_source_line": "The physical closures also require a precise domain. \\citeauthor{shah1978} addresses pressure demand during inlet-profile development, and \\citeauthor{evertsMeyer2020} examines simultaneous hydrodynamic and thermal development under forced and mixed convection~\\cite{shah1978,evertsMeyer2020}. These studies motivate checking whether a fully developed tube relation represents each modeled region. Heater contact, exterior heat loss, sensor position and participating solid heat capacity will be included in the comparison when they affect the same observations as an internal exchange relation.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 156,
+      "matched": [
+        "forecasts",
+        "forecasting"
+      ],
+      "context": "gher-order numerical trajectories, studied sparse and noisy sensing, and tested forecasts across operating conditions. Their effective coefficients represent omitted dynamics; assessment with real experimental data is proposed as future work~\\cite[S",
+      "disposition": "revised or replaced",
+      "before_source_line": "A recent, close comparison is the physics-structured natural-circulation model of \\citeauthor{matulis2026learning}. They learned reduced-model coefficients from higher-order numerical trajectories, studied sparse and noisy sensing, and tested forecasts across operating conditions. Their effective coefficients represent omitted dynamics; assessment with real experimental data is proposed as future work~\\cite[Secs.~2.1 and 4]{matulis2026learning}. Thus physics-based reduction, learned coefficients, sparse sensing and forecasting at different conditions are already combined in prior work. The proposed closure study adds regional heat and momentum comparisons and physical tests from the planned loop campaign. Boundary and sensor descriptions will be checked alongside each closure so its apparent predictive improvement can be attributed as far as the available observations allow.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 158,
+      "matched": [
+        "forecast"
+      ],
+      "context": "on for developing and assessing regional transport closures in the coupled loop forecast.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The reduction will build on the output-focused method of \\citeauthor{buithanh2007goal} and the regional conservation approach of \\citeauthor{carlberg2018conservative}~\\cite{buithanh2007goal,carlberg2018conservative}. Section~\\ref{subsec:cfd-reduction} describes how the reduced governing equations will be solved while selecting the spatial patterns, or basis functions, used to represent the fields, and how conservation over selected regions will be retained. Together, these methods provide the foundation for developing and assessing regional transport closures in the coupled loop forecast.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 160,
+      "matched": [
+        "forecast"
+      ],
+      "context": "egate of them. The proposed work will report that distinction and its effect on forecast uncertainty.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Parameter estimation must respect what the measurements can distinguish. Wall thermal inertia can alter a loop's transient response~\\cite{cammi2016wallinertia}. Statistical methods test whether different parameter combinations can explain the same observations~\\cite{raue2009identifiability,sanz2023thermal}. When individual coefficients remain ambiguous, prediction-oriented methods can instead assess the range of outputs consistent with the data~\\cite{kreutz2012prediction}. These methods support testing whether temperature and available flow measurements determine an internal exchange coefficient, an external loss, a storage term or only an aggregate of them. The proposed work will report that distinction and its effect on forecast uncertainty.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 162,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Research question and proposed advance}\\label{subsec:research-premise}\\label{subsec:proposed-useful-products}\\label{subsec:reduction-problem-and-research-gap}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Research question and proposed advance}\\label{subsec:research-premise}\\label{subsec:proposed-useful-products}\\label{subsec:reduction-problem-and-research-gap}",
+      "after_line": 162,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": []
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 164,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": "nd VCU loops?} The study will develop spatially informed closures, compare them with conventional relations under the same inputs and observation definitions, and test the coupled predictions at separate operating conditions. Future primary flow and temperature histo",
+      "disposition": "revised or replaced",
+      "before_source_line": "The central question is: \\emph{which heat-transfer and hydraulic-loss closures are needed for a reduced natural-circulation model to predict circulation, temperatures and heat removal after heater or cooler changes in the ACU and VCU loops?} The study will develop spatially informed closures, compare them with conventional relations under the same inputs and observation definitions, and test the coupled predictions at separate operating conditions. Future primary flow and temperature histories remain outputs of the calculation.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 166,
+      "matched": [
+        "three aims"
+      ],
+      "context": "ns will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "disposition": "revised or replaced",
+      "before_source_line": "The proposed contribution is the development and assessment of CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, with their uncertainty, predictive improvement and operating range established. Regional heat and momentum accounting will connect each closure to the transport it represents. Comparisons with conventional relations and alternative boundary and sensor descriptions will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C41"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 166,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": "ccounting will connect each closure to the transport it represents. Comparisons with conventional relations and alternative boundary and sensor descriptions will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "disposition": "revised or replaced",
+      "before_source_line": "The proposed contribution is the development and assessment of CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, with their uncertainty, predictive improvement and operating range established. Regional heat and momentum accounting will connect each closure to the transport it represents. Comparisons with conventional relations and alternative boundary and sensor descriptions will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C41"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 168,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": " their coupled predictions of circulation, heat removal and temperature extrema with conventional relations;",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\item develop regional heat-transfer and hydraulic-loss closures from spatial CFD and the loop balances, then compare their coupled predictions of circulation, heat removal and temperature extrema with conventional relations;",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C41"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 170,
+      "matched": [
+        "forecast"
+      ],
+      "context": "e heater/cooler conditions and transients from their applied inputs, and assess forecast accuracy, uncertainty and runtime before an operator-reviewed demonstration.",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\item retain the selected model and parameter-estimation procedure, predict separate heater/cooler conditions and transients from their applied inputs, and assess forecast accuracy, uncertainty and runtime before an operator-reviewed demonstration.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C41"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 172,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "informed by regional CFD transport will improve coupled circulation and thermal forecasts over conventional relations at separate operating conditions. Tests will compare the gain with reference and input uncertainty, assess its operating range, and",
+      "disposition": "revised or replaced",
+      "before_source_line": "The working hypothesis is that closures informed by regional CFD transport will improve coupled circulation and thermal forecasts over conventional relations at separate operating conditions. Tests will compare the gain with reference and input uncertainty, assess its operating range, and retain the simpler relation when it meets the requested accuracy. Boundary and observation comparisons will test the attribution of the gain; unresolved alternatives will remain explicit. Chapters~\\ref{sec:experimental-and-computational-evidence}--\\ref{sec:work-plan-and-deliverables} describe the available groundwork, detailed methods and completion tests.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Experimental Basis and Preparatory Work}\\label{sec:experimental-and-computational-evidence}\\label{sec:preliminary-work-and-research-readiness}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\section{Experimental Basis and Preparatory Work}\\label{sec:experimental-and-computational-evidence}\\label{sec:preliminary-work-and-research-readiness}",
+      "after_line": 1,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C14",
+        "C50",
+        "C51"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{TRIDENT loops and measurements}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{TRIDENT loops and measurements}",
+      "after_line": 3,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C14",
+        "C50",
+        "C51"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 4,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "sNaturalCirculationLoops}. The planned physical assessment will follow Dr.~Nick~Luciano's experimental plan, with similar tests on ACU and VCU designed through similitude studies. The campaign records will become available as those tests are perfo",
+      "disposition": "revised or replaced",
+      "before_source_line": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The planned physical assessment will follow Dr.~Nick~Luciano's experimental plan, with similar tests on ACU and VCU designed through similitude studies. The campaign records will become available as those tests are performed. Heated steady conditions and transients will supply closure-development and prediction tests once the geometry, material laws, heater and cooler histories, ambient conditions, installed channels and initial states are documented. Nominal dial-based heater power remains an initial input specification with its uncertainty.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C14",
+        "C50",
+        "C51"
+      ]
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 24,
+      "matched": [
+        "relevant observation"
+      ],
+      "context": "re profile helps assess spatial thermal structure associated with the flow; the relevant observation is the measured temperature along the fiber.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The drawings locate sensor assemblies and nominal references. Recorded experimental channels will be matched to the configuration of the selected run's date before estimation. The fiber temperature profile helps assess spatial thermal structure associated with the flow; the relevant observation is the measured temperature along the fiber.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 28,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "Dr.~Luciano's phased plan progresses through equilibrium characterization, thermal relaxation, steady heat-loss tests and an operating matrix with transitions. Its local p",
+      "disposition": "revised or replaced",
+      "before_source_line": "Dr.~Luciano's phased plan progresses through equilibrium characterization, thermal relaxation, steady heat-loss tests and an operating matrix with transitions. Its local protocol reserves conditions for assessment without refitting. The dissertation will coordinate closure-development and assessment roles with that experimental sequence, preserving the reserved tests. The paired-facility similitude studies will compare geometry ratios, dimensionless conditions and source placement to determine the appropriate operating conditions and closure parameters for each facility.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 30,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Master's preparation: the TAMU loop and 3D flow effects}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Master's preparation: the TAMU loop and 3D flow effects}",
+      "after_line": 30,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 53,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Available evidence and remaining dependencies}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Available evidence and remaining dependencies}",
+      "after_line": 53,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C23"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 54,
+      "matched": [
+        "heated records"
+      ],
+      "context": "FD and campaign measurements are prepared. Physical closure assessment will use heated records with the heater, coolant and ambient inputs and installation information needed for the selected facility and operating condition.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Table~\\ref{tab:evidence-status} summarizes the existing preparation and the inputs required for the planned comparisons. The TAMU reduction and system-code baseline can be developed while TRIDENT facility CFD and campaign measurements are prepared. Physical closure assessment will use heated records with the heater, coolant and ambient inputs and installation information needed for the selected facility and operating condition.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C23"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 62,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "Dr.~Luciano's campaign & Planned ACU/VCU tests with similitude studies; records not yet available & Agreed development/assessment conditions, synchronized inputs and obser",
+      "disposition": "revised or replaced",
+      "before_source_line": "Dr.~Luciano's campaign & Planned ACU/VCU tests with similitude studies; records not yet available & Agreed development/assessment conditions, synchronized inputs and observations, and facility-specific uncertainty.\\\\\\addlinespace",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 68,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "issing, the comparison will retain conventional relations and use the available heated measurements.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The CFD request follows the proposed reduction. Output-focused basis construction needs the chosen engineering outputs evaluated from solved reduced equations; conservative finite-volume reduction needs control-volume membership and regional flux, source and storage budgets~\\cite{buithanh2007goal,carlberg2018conservative}. Face mass and enthalpy fluxes will test transport, cell density and regional pressure terms will test buoyancy and hydraulic demand, and wall heat and sampled temperatures will test exchange and observation relations. Mesh/time sensitivity and regional balance checks determine which of these quantities can serve as a numerical reference. Where the required spatial data are missing, the comparison will retain conventional relations and use the available heated measurements.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C04"
+      ]
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 72,
+      "matched": [
+        "Reynolds-averaged",
+        "large-eddy"
+      ],
+      "context": "he time averaging of these quantities matters when turbulent motion is modeled. Reynolds-averaged models describe turbulent transport through averaged closure terms; large-eddy simulation resolves larger unsteady structures and models or filters smaller sca",
+      "disposition": "revised or replaced",
+      "before_source_line": "Heat-transfer and hydraulic closures will be compared with CFD wall heat rates and regional pressure terms. The time averaging of these quantities matters when turbulent motion is modeled. Reynolds-averaged models describe turbulent transport through averaged closure terms; large-eddy simulation resolves larger unsteady structures and models or filters smaller scales. Comparisons will use matching spatial regions and time intervals, with wall treatment and numerical resolution included in the reference uncertainty~\\cite{openfoamTurbulenceModels,nekrsLESFilter}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C42"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 74,
+      "matched": [
+        "converted through",
+        "inner film boundary"
+      ],
+      "context": "tside insulation and ambient belongs to the surface-to-ambient path. It must be converted through the wall and other retained resistances before it is used as an inner film boundary~\\cite[Sec.~3]{hu2021samTheory}. The inference-to-forward test in Section~\\r",
+      "disposition": "revised or replaced",
+      "before_source_line": "The experiments will also inform CFD boundaries. A resistance inferred between the outside insulation and ambient belongs to the surface-to-ambient path. It must be converted through the wall and other retained resistances before it is used as an inner film boundary~\\cite[Sec.~3]{hu2021samTheory}. The inference-to-forward test in Section~\\ref{subsec:inference-forward} checks this conversion explicitly.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C42"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Methods}\\label{sec:theory-motivation-and-research-methodology}\\label{sec:the-custom-1d-model-and-observation-mapping}\\label{sec:assessment-uncertainty-",
+      "disposition": "retained with reason",
+      "before_source_line": "\\section{Research Methods}\\label{sec:theory-motivation-and-research-methodology}\\label{sec:the-custom-1d-model-and-observation-mapping}\\label{sec:assessment-uncertainty-and-applicability}",
+      "after_line": 1,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C32"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Define the prediction and the information available}\\label{subsec:prediction-problem}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Define the prediction and the information available}\\label{subsec:prediction-problem}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C32"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "ation, heating/cooling rates and settling time. Spatially resolved heat-removal forecasts are a stretch goal; regional heat budgets remain part of conservation and closure assessment. Table~\\ref{tab:operating-outputs} connects these quantities to th",
+      "disposition": "revised or replaced",
+      "before_source_line": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will identify conditions for developing a closure and separate conditions for testing its predictions, retaining the plan's reserved assessment records. Later transient tests will specify a heater change or a change in cooler inlet temperature or coolant flow. The core requested outputs are the resulting temperature histories, the values and locations of fluid and pipe temperature extrema, circulation, heating/cooling rates and settling time. Spatially resolved heat-removal forecasts are a stretch goal; regional heat budgets remain part of conservation and closure assessment. Table~\\ref{tab:operating-outputs} connects these quantities to the operating decision. Section~\\ref{subsec:model-assessment} defines their assessment.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C32"
+      ]
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "Each comparison begins"
+      ],
+      "context": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the e",
+      "disposition": "revised or replaced",
+      "before_source_line": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will identify conditions for developing a closure and separate conditions for testing its predictions, retaining the plan's reserved assessment records. Later transient tests will specify a heater change or a change in cooler inlet temperature or coolant flow. The core requested outputs are the resulting temperature histories, the values and locations of fluid and pipe temperature extrema, circulation, heating/cooling rates and settling time. Spatially resolved heat-removal forecasts are a stretch goal; regional heat budgets remain part of conservation and closure assessment. Table~\\ref{tab:operating-outputs} connects these quantities to the operating decision. Section~\\ref{subsec:model-assessment} defines their assessment.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C32"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "he physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will identify conditions for developing a closure and separate conditions for testing its predictions, retaining ",
+      "disposition": "revised or replaced",
+      "before_source_line": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will identify conditions for developing a closure and separate conditions for testing its predictions, retaining the plan's reserved assessment records. Later transient tests will specify a heater change or a change in cooler inlet temperature or coolant flow. The core requested outputs are the resulting temperature histories, the values and locations of fluid and pipe temperature extrema, circulation, heating/cooling rates and settling time. Spatially resolved heat-removal forecasts are a stretch goal; regional heat budgets remain part of conservation and closure assessment. Table~\\ref{tab:operating-outputs} connects these quantities to the operating decision. Section~\\ref{subsec:model-assessment} defines their assessment.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C32"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 23,
+      "matched": [
+        "forecast"
+      ],
+      "context": "are unavailable; the imposed outlet temperature is then an input, excluded from forecast-error measures.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The preferred cooler model uses finite heat transfer through the retained wall and available secondary-side or ambient inputs, or an independently assessed net-removal relation. The primary cooler outlet temperature remains a prediction. Some SAM natural-circulation comparisons impose a cooler outlet target through a very large exterior heat-transfer coefficient~\\cite[Sec.~2.2]{zou2021ciet}. A temperature-constrained calculation can test the remaining loop response when the finite cooler inputs are unavailable; the imposed outlet temperature is then an input, excluded from forecast-error measures.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 26,
+      "matched": [
+        "Forecast"
+      ],
+      "context": "\\caption{Forecast outputs and the operating decisions they inform.}\\label{tab:operating-outputs}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\caption{Forecast outputs and the operating decisions they inform.}\\label{tab:operating-outputs}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}",
+      "after_line": 3,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C02"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 50,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "mass flow and $A$ [m$^2$] is flow area. Section length is $L_i$ [m]. The signed pressure demands $\\Delta p_{dist,i}$, $\\Delta p_{entry,i}$ and $\\Delta p_{local,i}$ [Pa] represent distributed friction, entry development and local geometry effects. Approxim",
+      "disposition": "revised or replaced",
+      "before_source_line": "The corresponding one-dimensional section model uses distance $s$ [m] along the pipe and elevation $z$ [m] upward. Here $g=|\\mathbf g|$ [m/s$^2$]. Within a straight, constant-area section, $\\rho$ and $p$ denote section-representative density and pressure. The representative axial velocity is $u=\\dot m/(\\rho A)$ [m/s], where $\\dot m$ [kg/s] is signed mass flow and $A$ [m$^2$] is flow area. Section length is $L_i$ [m]. The signed pressure demands $\\Delta p_{dist,i}$, $\\Delta p_{entry,i}$ and $\\Delta p_{local,i}$ [Pa] represent distributed friction, entry development and local geometry effects. Approximating the momentum flux per unit area by $\\rho u^2$ and neglecting axial viscous-stress gradients gives",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C21"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 58,
+      "matched": [
+        "pressure demand",
+        "resistance demand"
+      ],
+      "context": "es or geometric closures with upstream and downstream reference planes; a local pressure demand is distributed here over $L_i$. Every momentum term has units Pa/m. Upward travel has $dz/ds>0$, so gravity opposes positive upward flow; at rest the equation ",
+      "disposition": "revised or replaced",
+      "before_source_line": "The momentum-flux approximation sets the velocity-profile correction factor to one. Bends and area changes require junction balances or geometric closures with upstream and downstream reference planes; a local pressure demand is distributed here over $L_i$. Every momentum term has units Pa/m. Upward travel has $dz/ds>0$, so gravity opposes positive upward flow; at rest the equation reduces to hydrostatic balance. The coordinate direction stays fixed when flow reverses. Passive resistance demands have the sign of $u$, so their negative contribution opposes either flow direction. An apparent entry factor includes its development demand in the distributed/apparent term, counted once. Appendix~\\ref{app:continuum-reduction} retains the section momentum-flux integral and face-stress terms before these approximations.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 81,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "lared representative states and assigning relations for unresolved exchange and pressure demand gives the reduced network. Appendix~\\ref{app:continuum-reduction} develops this reduction and its retained/omitted terms; the standard system-code context is g",
+      "disposition": "revised or replaced",
+      "before_source_line": "Integrating the section equations over a pipe cell gives fluxes through its ends and heat exchange through the pipe wall. At steady state in an impermeable single loop, the same signed mass flow passes through each section. Replacing the spatial fields with declared representative states and assigning relations for unresolved exchange and pressure demand gives the reduced network. Appendix~\\ref{app:continuum-reduction} develops this reduction and its retained/omitted terms; the standard system-code context is given by \\citeauthor{hu2021samTheory}~\\cite{hu2021samTheory}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 141,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C01",
+        "C55"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 152,
+      "matched": [
+        "baseline Nusselt"
+      ],
+      "context": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and",
+      "disposition": "revised or replaced",
+      "before_source_line": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and thermal boundary condition~\\cite{evertsMeyer2020}. Integrated CFD wall heat and consistently defined wall/bulk temperatures will test the baseline relation. If a wall-to-bulk difference is too small to resolve reliably, the comparison will use heat rate directly. Exterior loss and the cooler are separate paths: an overall fluid-to-bath resistance must be decomposed before assigning a film coefficient to one surface.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C03",
+        "C34"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 154,
+      "matched": [
+        "pressure demand",
+        "pressure demand"
+      ],
+      "context": "ar, developing inlet profiles and local turns or area changes produce different pressure demands. Darcy--Weisbach normalizes the distributed pressure demand using a friction factor selected for the relevant flow and development conditions. Let $L_i$ [m] b",
+      "disposition": "revised or replaced",
+      "before_source_line": "Distributed wall shear, developing inlet profiles and local turns or area changes produce different pressure demands. Darcy--Weisbach normalizes the distributed pressure demand using a friction factor selected for the relevant flow and development conditions. Let $L_i$ [m] be section or cell length, $D_i$ [m] bore and $f_{D,i}$ a dimensionless Darcy factor. The local coefficient $K_j$ uses an explicitly stated reference density $\\rho_{ref}$ [kg/m$^3$] and velocity $U_{ref}$ [m/s]. For nonzero velocity, the signed demands are",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C03",
+        "C34"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 175,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "y factor $f_{D,app}=4f_{F,app}$. The apparent factor represents developing-flow pressure demand, including momentum-flux change as well as wall shear. $\\Delta p_{Shah,impl,i}$ uses $f_{D,app,i}$ in Equation~\\ref{eq:pressure-closures}; $\\ell_i$ identifies ",
+      "disposition": "revised or replaced",
+      "before_source_line": "Here $\\mathcal S_{impl}=f_{F,app}\\mathrm{Re}$ is the dimensionless apparent Fanning product, with apparent Fanning factor $f_{F,app}$ and Darcy factor $f_{D,app}=4f_{F,app}$. The apparent factor represents developing-flow pressure demand, including momentum-flux change as well as wall shear. $\\Delta p_{Shah,impl,i}$ uses $f_{D,app,i}$ in Equation~\\ref{eq:pressure-closures}; $\\ell_i$ identifies the physical leg. The CFD-calibrated regional pressure-demand multiplier, labeled F6 in the thesis, scales the inherited Shah demand by a leg-dependent function $\\phi$. The heater and cooler functions were fitted to three CFD-derived ratios per leg; the downcomer uses a three-point mean and the upcomer retains unity. The fitted range is approximately $60\\leq\\mathrm{Re}\\leq135$ in the source geometry. Regional momentum accounting is needed to attribute the pressure-demand correction to heating, inlet development or pressure recovery. New applicability tests are required outside the source conditions~\\cite[Chap.~4]{fierroMasters2026}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 184,
+      "matched": [
+        "Numeric bounds will"
+      ],
+      "context": "g the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable source range and independent information before fitting. Geometry and material-propert",
+      "disposition": "revised or replaced",
+      "before_source_line": "The two alternatives are fitted separately using the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable source range and independent information before fitting. Geometry and material-property laws stay common across the comparison. A pressure-demand factor or local-loss group is fitted only when flow-sensitive evidence can constrain it.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C05",
+        "C35"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 193,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "elt/film law with $a_h$. & CFD wall heat and compatible wall/bulk temperatures; heated measurements assess the predicted response. Retain a change only when it improves the selected output beyond reference uncertainty.\\\\\\addlinespace",
+      "disposition": "revised or replaced",
+      "before_source_line": "Fluid--wall exchange & Scale a stated Nusselt/film law with $a_h$. & CFD wall heat and compatible wall/bulk temperatures; heated measurements assess the predicted response. Retain a change only when it improves the selected output beyond reference uncertainty.\\\\\\addlinespace",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 204,
+      "matched": [
+        "target error tolerance"
+      ],
+      "context": "al and balance checks and predicts the separate assessment condition within the target error tolerance. Among candidates that pass, the comparison will prefer fewer estimated parameter groups and retained states; disagreements between those counts and runtime wi",
+      "disposition": "revised or replaced",
+      "before_source_line": "A candidate is retained when it passes the numerical and balance checks and predicts the separate assessment condition within the target error tolerance. Among candidates that pass, the comparison will prefer fewer estimated parameter groups and retained states; disagreements between those counts and runtime will be reported as a tradeoff. Parameter profiles and changes to uncertain input and observation assumptions will test whether the data distinguish the alternatives~\\cite{raue2009identifiability,kreutz2012prediction}. When different model or parameter combinations remain consistent with the observations and their uncertainty, the physical explanation stays unresolved even if one fit has a smaller residual.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C37"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 206,
+      "matched": [
+        "forecast"
+      ],
+      "context": ", or obtained at the expense of a failed balance, rejects the candidate for the forecast task.",
+      "disposition": "revised or replaced",
+      "before_source_line": "An internal correction or added temperature state must also explain a transport-sensitive quantity: regional wall heat, enthalpy transport, circulation or momentum demand. When these quantities are unavailable or equally explained by the alternatives, the study will identify the extra measurement or operating change needed to separate them. Improvement confined to the fitted trace, or obtained at the expense of a failed balance, rejects the candidate for the forecast task.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C37"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 208,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Reduce CFD and compare the same physical quantities}\\label{subsec:cfd-reduction}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Reduce CFD and compare the same physical quantities}\\label{subsec:cfd-reduction}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 209,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "definitions. Face mass and enthalpy rates, cell density, wall heat and regional pressure demand are compared before whole-loop output error. This cell-by-cell comparison exposes regional errors otherwise able to cancel in a single outlet temperature. Syst",
+      "disposition": "revised or replaced",
+      "before_source_line": "CFD and reduced-model outputs will use the same cell boundaries, reference planes and property definitions. Face mass and enthalpy rates, cell density, wall heat and regional pressure demand are compared before whole-loop output error. This cell-by-cell comparison exposes regional errors otherwise able to cancel in a single outlet temperature. System-code comparisons will use the same regional extraction and accounting.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 229,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Connect the prediction to each measurement}\\label{subsec:temperature-observation}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Connect the prediction to each measurement}\\label{subsec:temperature-observation}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C43"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/03_methods.tex",
+      "line": 230,
+      "matched": [
+        "velocity-weighted"
+      ],
+      "context": "ile a reduced fluid state represents a section quantity such as an area mean. A velocity-weighted mean governing transported heat can differ from both the area mean and the probe reading. A surface thermocouple observes the wall after heat has crossed the i",
+      "disposition": "revised or replaced",
+      "before_source_line": "A fluid probe observes a local temperature, while a reduced fluid state represents a section quantity such as an area mean. A velocity-weighted mean governing transported heat can differ from both the area mean and the probe reading. A surface thermocouple observes the wall after heat has crossed the internal film and pipe. Let $x$ contain model states, $u$ the inputs, $\\theta$ the parameters and $k$ the channel index. The observation map predicts the reading $\\widehat y_k$ [K]~\\cite{jcgm2020measurementmodels}. Its general form is",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C43"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 240,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "be distinguished from a change in heat transport. The final comparison will use heated measurements with the installed observation definitions.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The map will be developed on selected conditions, frozen and assessed on another condition. A direct bulk-temperature map supplies the conventional comparison. Both maps first use the same physical solution, so a sensor correction can be distinguished from a change in heat transport. The final comparison will use heated measurements with the installed observation definitions.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C16"
+      ]
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 242,
+      "matched": [
+        "inference--prediction loop"
+      ],
+      "context": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C16"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 242,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C16"
+      ]
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 252,
+      "matched": [
+        "inverse/forward meaning"
+      ],
+      "context": "and predict a different complete operating condition. Reconstruction checks the inverse/forward meaning; the separate condition assesses prediction.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with the original inference model. Second, use the inferred boundary definition in forward reduced-model and engineering system-code calculations, comparing heat budgets as well as temperatures; the implementation comparison will use a selected engineering system code, with SAM as one candidate. Third, freeze the learned quantities and predict a different complete operating condition. Reconstruction checks the inverse/forward meaning; the separate condition assesses prediction.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C10",
+        "C15",
+        "C23",
+        "C42"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 254,
+      "matched": [
+        "forecast"
+      ],
+      "context": "red fluid temperature can assess the wall calculation, but a separate-condition forecast must solve the fluid temperature from the applied heating, cooling and ambient inputs~\\cite[Sec.~3]{hu2021samTheory}.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The boundary handoff identifies the physical surface, area, heat-flow sign, retained solid layers, ambient history and units. An inferred fluid-to-ambient resistance already includes the intervening film and solid paths; applying the complete resistance again at the outside insulation would count those paths twice. A conditional wall reconstruction driven by measured fluid temperature can assess the wall calculation, but a separate-condition forecast must solve the fluid temperature from the applied heating, cooling and ambient inputs~\\cite[Sec.~3]{hu2021samTheory}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C10",
+        "C15",
+        "C23",
+        "C42"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 264,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Predict transients and establish the system-model operating range}\\label{subsec:transients}\\label{subsec:model-to-sam}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Predict transients and establish the system-model operating range}\\label{subsec:transients}\\label{subsec:model-to-sam}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C20",
+        "C36"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 265,
+      "matched": [
+        "forecast"
+      ],
+      "context": "tions driven by measured fluid temperature can test wall response, while a full forecast solves the fluid temperature from its own inputs and balances.",
+      "disposition": "revised or replaced",
+      "before_source_line": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified sequence of steady equilibria or a time-dependent momentum balance. The first treatment omits flow inertia; the second requires it explicitly. Conditional wall calculations driven by measured fluid temperature can test wall response, while a full forecast solves the fluid temperature from its own inputs and balances.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C20",
+        "C36"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 265,
+      "matched": [
+        "will state whether"
+      ],
+      "context": "nge. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified sequence of steady equilibria or a time-dependent momentum balance. The first treatment omits flow inertia; the second requires",
+      "disposition": "revised or replaced",
+      "before_source_line": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified sequence of steady equilibria or a time-dependent momentum balance. The first treatment omits flow inertia; the second requires it explicitly. Conditional wall calculations driven by measured fluid temperature can test wall response, while a full forecast solves the fluid temperature from its own inputs and balances.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C20",
+        "C36"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 267,
+      "matched": [
+        "forecast"
+      ],
+      "context": "sions will be documented separately from portable closure definitions, before a forecast depends on an unsupported feature. Code selection will depend on the required closure interfaces, liquid-flow regime, cooling boundaries, numerical behavior an",
+      "disposition": "revised or replaced",
+      "before_source_line": "The closure definitions will specify required states, inputs, units, geometry and validity limits so an engineering thermal-hydraulic system code can evaluate the relations. SAM is one documented candidate for checking compatibility because its pipe, solid and closure interfaces support steady and transient calculations~\\cite{hu2021samTheory}. A selected TAMU thermal/hydraulic model supplies the initial comparison, followed by tests of state-dependent closure and observation relations. A constant-coefficient check and an evolving closure-law comparison answer different questions. Analytical and component assessments provide the first numerical checks~\\cite{hu2023samAssessment}. Required code extensions will be documented separately from portable closure definitions, before a forecast depends on an unsupported feature. Code selection will depend on the required closure interfaces, liquid-flow regime, cooling boundaries, numerical behavior and access.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C20",
+        "C36",
+        "C38"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 273,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Assess predictions, uncertainty and transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}",
+      "disposition": "revised or replaced",
+      "before_source_line": "\\subsection{Assess predictions, uncertainty and transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C37"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 274,
+      "matched": [
+        "forecast"
+      ],
+      "context": "he conventional physical baseline and a simple persistence or one-time-constant forecast where appropriate~\\cite{oliver2014unobserved}.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Assessment will reserve complete operating conditions or whole transients before fitting. Before fitting, each comparison will state its target, observation locations, horizon, allowed inputs and prediction-error tolerance. The tolerance will reflect the operating decision and the measurement/reference resolution. Candidate models will share the same information and freedom to adjust uncertain inputs. Comparisons will include the conventional physical baseline and a simple persistence or one-time-constant forecast where appropriate~\\cite{oliver2014unobserved}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C37"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 274,
+      "matched": [
+        "tolerance will"
+      ],
+      "context": "ervation locations, horizon, allowed inputs and prediction-error tolerance. The tolerance will reflect the operating decision and the measurement/reference resolution. Candidate models will share the same information and freedom to adjust uncertain input",
+      "disposition": "revised or replaced",
+      "before_source_line": "Assessment will reserve complete operating conditions or whole transients before fitting. Before fitting, each comparison will state its target, observation locations, horizon, allowed inputs and prediction-error tolerance. The tolerance will reflect the operating decision and the measurement/reference resolution. Candidate models will share the same information and freedom to adjust uncertain inputs. Comparisons will include the conventional physical baseline and a simple persistence or one-time-constant forecast where appropriate~\\cite{oliver2014unobserved}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C37"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 282,
+      "matched": [
+        "forecast"
+      ],
+      "context": "puts and wall/surface relations will accompany the regional rates. An empirical forecast trained on the same development records will provide an additional comparison with the physical model, using the same available inputs, observation targets and",
+      "disposition": "revised or replaced",
+      "before_source_line": "As a stretch goal, heat-removal location will be assessed through predicted rates [W] assigned to the actual cooler and exposed-surface regions when corresponding references are available. The cooler rate and distributed loss to ambient will be reported separately, using positive rates for heat leaving the primary loop and retaining the sign of any local heat gain. The same region boundaries, heat-flow signs and time averaging will be used for the reduced model, CFD and available experimental heat budgets. Uncertainty in the inputs and wall/surface relations will accompany the regional rates. An empirical forecast trained on the same development records will provide an additional comparison with the physical model, using the same available inputs, observation targets and assessment conditions.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C45"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 284,
+      "matched": [
+        "forecast"
+      ],
+      "context": "native observation/input assumptions will identify which uncertainty drives the forecast~\\cite{jcgm2011vectorcovariance,jcgm2020measurementmodels}.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Joint variation of power, properties, sensor calibration, boundary histories, initial states and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported output ranges are stable at the declared resolution, and compared with local sensitivity propagation. Parameter profiles and alternative observation/input assumptions will identify which uncertainty drives the forecast~\\cite{jcgm2011vectorcovariance,jcgm2020measurementmodels}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C45"
+      ]
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/03_methods.tex",
+      "line": 284,
+      "matched": [
+        "sampling will"
+      ],
+      "context": "and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported output ranges are stable at the declared resolution, and compared with local sensitivity propagation. Parameter profiles and al",
+      "disposition": "revised or replaced",
+      "before_source_line": "Joint variation of power, properties, sensor calibration, boundary histories, initial states and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported output ranges are stable at the declared resolution, and compared with local sensitivity propagation. Parameter profiles and alternative observation/input assumptions will identify which uncertainty drives the forecast~\\cite{jcgm2011vectorcovariance,jcgm2020measurementmodels}.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C45"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 286,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ate the tested geometry and dimensionless ranges, coefficients, uncertainty and forecast errors for each paired comparison.",
+      "disposition": "revised or replaced",
+      "before_source_line": "ACU and VCU will be compared through the paired tests and similitude studies in the experimental program. Each comparison will identify the geometry ratios, source placement, material properties, dimensionless conditions and observation definitions used to establish comparability. Closure coefficients will be developed or re-estimated for each facility when those differences require it. Tests at separate conditions will determine whether a closure form can be retained across facilities and where it must change. The report will state the tested geometry and dimensionless ranges, coefficients, uncertainty and forecast errors for each paired comparison.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C45"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Plan, Risks, and Deliverables}\\label{sec:research-questions-aims-and-staged-goals}\\label{sec:work-plan-and-deliverables}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\section{Research Plan, Risks, and Deliverables}\\label{sec:research-questions-aims-and-staged-goals}\\label{sec:work-plan-and-deliverables}",
+      "after_line": 1,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C33"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Sequence and completion criteria}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Sequence and completion criteria}",
+      "after_line": 3,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C33"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 8,
+      "matched": [
+        "forecast"
+      ],
+      "context": "changes the observations can distinguish and which improve a separate-condition forecast.",
+      "disposition": "revised or replaced",
+      "before_source_line": "The central deliverables are heat-transfer and hydraulic-loss closures with explicit state and geometry dependence, uncertainty and tested operating ranges. Their value will be assessed against conventional relations using regional transport quantities and coupled predictions at conditions not used to develop them. Controlled comparisons will test whether an apparent gain instead comes from boundary inputs or sensor representation. The model-comparison and identifiability methods in Chapter~\\ref{sec:theory-motivation-and-research-methodology} will test which closure changes the observations can distinguish and which improve a separate-condition forecast.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 18,
+      "matched": [
+        "refinement and assessment checks"
+      ],
+      "context": "ions, rate windows and settling bands are explicit; completed trajectories meet refinement and assessment checks.\\\\\\addlinespace",
+      "disposition": "revised or replaced",
+      "before_source_line": "5. Transient assessment & Temperature/flow histories, located extrema and settling time & Storage and flow evolution, output locations, rate windows and settling bands are explicit; completed trajectories meet refinement and assessment checks.\\\\\\addlinespace",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C38"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 19,
+      "matched": [
+        "forecast"
+      ],
+      "context": "perating range, prediction error, uncertainty and runtime support the specified forecast.\\\\\\bottomrule",
+      "disposition": "revised or replaced",
+      "before_source_line": "6. Transfer and use & Paired-facility closure comparison and reviewed operating scenario & Reported operating range, prediction error, uncertainty and runtime support the specified forecast.\\\\\\bottomrule",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C38"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 23,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Parallel work and the twelve-month schedule}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Parallel work and the twelve-month schedule}",
+      "after_line": 20,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C18"
+      ]
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "interface example"
+      ],
+      "context": " inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Experimental preparation, CFD reduction, system-code compatibility checks and theoretical assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planned physical records; physical inference begins after the relevant heater, coolant and ambient inputs and installation information is received. A spatial reference is needed before identifying a profile relation. An implementation must expose the required closure inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C18"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ust expose the required closure inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "disposition": "revised or replaced",
+      "before_source_line": "Experimental preparation, CFD reduction, system-code compatibility checks and theoretical assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planned physical records; physical inference begins after the relevant heater, coolant and ambient inputs and installation information is received. A spatial reference is needed before identifying a profile relation. An implementation must expose the required closure inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C18"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planned physical records; physical inference begins after the relevant heater, coolant and ambient inputs and installation ",
+      "disposition": "revised or replaced",
+      "before_source_line": "Experimental preparation, CFD reduction, system-code compatibility checks and theoretical assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planned physical records; physical inference begins after the relevant heater, coolant and ambient inputs and installation information is received. A spatial reference is needed before identifying a profile relation. An implementation must expose the required closure inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C18"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 30,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "and inference & Prepare input/channel requirements and reconstruction under Dr.~Luciano's plan. & As campaign records arrive, estimate closure groups and reserve separate tests. & Joint steady/transient assessment. & Final observation and uncertai",
+      "disposition": "revised or replaced",
+      "before_source_line": "Measurements and inference & Prepare input/channel requirements and reconstruction under Dr.~Luciano's plan. & As campaign records arrive, estimate closure groups and reserve separate tests. & Joint steady/transient assessment. & Final observation and uncertainty report.\\\\\\addlinespace",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 37,
+      "matched": [
+        "forecast"
+      ],
+      "context": "r and observation comparisons; the study will measure its cost for the selected forecast. CFD extraction and new high-fidelity calculations require scheduled computing resources and source outputs with documented inputs, numerical sensitivity and b",
+      "disposition": "revised or replaced",
+      "before_source_line": "The existing reduced model supplies the initial parameter and observation comparisons; the study will measure its cost for the selected forecast. CFD extraction and new high-fidelity calculations require scheduled computing resources and source outputs with documented inputs, numerical sensitivity and balance checks. Wall time, memory and problem size will be measured in a bounded initial comparison before expanding a study. The plan uses the existing TAMU and steady-model foundation to make progress while the facility-specific spatial references are prepared.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 39,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Risks and fallback decisions}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Risks and fallback decisions}",
+      "after_line": 36,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": []
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 40,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "ion information. Input and observation requirements will be reconciled with Dr.~Luciano's plan before selecting development and assessment conditions. While acquisition is pending, existing TAMU and thermal-network work can establish the reduction",
+      "disposition": "revised or replaced",
+      "before_source_line": "The first risk is delayed campaign records or incomplete heater/coolant/ambient histories or installation information. Input and observation requirements will be reconciled with Dr.~Luciano's plan before selecting development and assessment conditions. While acquisition is pending, existing TAMU and thermal-network work can establish the reduction, numerical checks and closure interfaces. Physical assessment will begin when the corresponding campaign inputs and observations are available. Temperature-only inference will retain an aggregate parameter or output range when it cannot distinguish individual heat paths or capacities. Additional measurements will be proposed where sensitivity and parameter-profile checks show how they would resolve the ambiguity.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 42,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ation ranges and facility material limits are also required before an operating forecast can support a limit warning. The operating comparison will use the installed equipment ratings alongside the material-property calculation intervals. Limit war",
+      "disposition": "revised or replaced",
+      "before_source_line": "Installed sensor temperature ratings, calibration ranges and facility material limits are also required before an operating forecast can support a limit warning. The operating comparison will use the installed equipment ratings alongside the material-property calculation intervals. Limit warnings require documented equipment thresholds and their uncertainty.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": []
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 48,
+      "matched": [
+        "transferred product"
+      ],
+      "context": "VCU and ACU may require different coefficients or closure forms. The transferred product is first the reduction, observation and assessment procedure. Geometry, properties, heating/cooling and observation differences determine whether a coefficient",
+      "disposition": "revised or replaced",
+      "before_source_line": "VCU and ACU may require different coefficients or closure forms. The transferred product is first the reduction, observation and assessment procedure. Geometry, properties, heating/cooling and observation differences determine whether a coefficient is retained or re-estimated. The procedure can therefore be assessed within one facility while the salt-loop comparison retains its own geometry, property and measurement requirements.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C17",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 50,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Operational demonstration and expected impact}",
+      "disposition": "retained with reason",
+      "before_source_line": "\\subsection{Operational demonstration and expected impact}",
+      "after_line": 45,
+      "reason": "Retain descriptive section heading: names the actual content/operation; no maxim or slogan.",
+      "related_request_ids": [
+        "C17",
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "forecast",
+        "forecasts",
+        "forecast",
+        "forecast"
+      ],
+      "context": "and timing requirements are met. It will estimate the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/c",
+      "disposition": "revised or replaced",
+      "before_source_line": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/cooling rates and settling time with uncertainty. Regional heat-removal forecasts may be included as a stretch demonstration when their spatial assessment is supported. It will compare the forecast with the requested operating condition and documented limits, and the experiment operator will review the suggested change. A simple persistence or empirical forecast supplies a comparison, and the update must finish within the interval required by the intended use.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C17",
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "stated horizon"
+      ],
+      "context": "e the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/cooling rates and settling time with uncertainty. Regio",
+      "disposition": "revised or replaced",
+      "before_source_line": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/cooling rates and settling time with uncertainty. Regional heat-removal forecasts may be included as a stretch demonstration when their spatial assessment is supported. It will compare the forecast with the requested operating condition and documented limits, and the experiment operator will review the suggested change. A simple persistence or empirical forecast supplies a comparison, and the update must finish within the interval required by the intended use.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C17",
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "Ben Booth",
+        "NeutronOS",
+        "recorded replay",
+        "live measurements"
+      ],
+      "context": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It",
+      "disposition": "revised or replaced",
+      "before_source_line": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/cooling rates and settling time with uncertainty. Regional heat-removal forecasts may be included as a stretch demonstration when their spatial assessment is supported. It will compare the forecast with the requested operating condition and documented limits, and the experiment operator will review the suggested change. A simple persistence or empirical forecast supplies a comparison, and the update must finish within the interval required by the intended use.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C17",
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 53,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "rediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to the relations used in a practical",
+      "disposition": "revised or replaced",
+      "before_source_line": "The expected dissertation products are CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, definitions suitable for engineering system codes such as SAM, and physical comparisons using the planned heated-loop campaign. Each closure will be accompanied by its tested operating range and the accuracy, uncertainty and computational cost of its coupled predictions. The final comparisons will use the output definitions in Table~\\ref{tab:operating-outputs} and the assessment rules in Section~\\ref{subsec:model-assessment}. The work will show which spatial and storage details improve prediction and which can be omitted without affecting the intended decision. For TRIDENT, the resulting prediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to the relations used in a practical system model.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 53,
+      "matched": [
+        "informative experiments",
+        "clearer operating"
+      ],
+      "context": "ntended decision. For TRIDENT, the resulting prediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to t",
+      "disposition": "revised or replaced",
+      "before_source_line": "The expected dissertation products are CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, definitions suitable for engineering system codes such as SAM, and physical comparisons using the planned heated-loop campaign. Each closure will be accompanied by its tested operating range and the accuracy, uncertainty and computational cost of its coupled predictions. The final comparisons will use the output definitions in Table~\\ref{tab:operating-outputs} and the assessment rules in Section~\\ref{subsec:model-assessment}. The work will show which spatial and storage details improve prediction and which can be omitted without affecting the intended decision. For TRIDENT, the resulting prediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to the relations used in a practical system model.",
+      "reason": "The original paragraph/heading was replaced in the structural/technical revision; all applicable C-request repairs and after-locations are in IMPLEMENTATION.md.",
+      "related_request_ids": [
+        "C28",
+        "C50",
+        "C53"
+      ]
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 57,
+      "matched": [
+        "forecast"
+      ],
+      "context": "certainty-and-operator-interfaces}\\topiclabel{actionable-estimate-diagnosis-and-forecast}\\topiclabel{communicate-uncertainty-and-absent-information}\\topiclabel{collaborative-result-data-contract}\\topiclabel{later-operating-capabilities-and-added-ph",
+      "disposition": "retained with reason",
+      "before_source_line": "\\topiclabel{closest-prior-methods-and-completed-groundwork}\\topiclabel{candidate-contribution-packages-and-rejection-tests}\\topiclabel{which-additional-result-could-advance-the-framework}\\topiclabel{method-procedure-physics-and-facility-demonstration}\\topiclabel{a-useful-negative-result}\\researchlabel{uncertainty-and-operator-interfaces}\\topiclabel{actionable-estimate-diagnosis-and-forecast}\\topiclabel{communicate-uncertainty-and-absent-information}\\topiclabel{collaborative-result-data-contract}\\topiclabel{later-operating-capabilities-and-added-physics}",
+      "after_line": 56,
+      "reason": "Retain stable non-rendered LaTeX label or TikZ identifier; displayed prose uses prediction/response.",
+      "related_request_ids": []
+    }
+  ]
+}
