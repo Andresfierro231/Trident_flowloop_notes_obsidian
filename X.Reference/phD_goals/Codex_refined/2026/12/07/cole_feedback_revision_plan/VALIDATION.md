@@ -10,7 +10,12 @@ manuscript revision are pinned in `REQUESTS.json`.
   match the pinned proposal files; the initial audit covers all seven active
   prose sources and all nine questions (158 contextual category/line candidates).
 - New packet/reference links resolve in the notes tree. The maintained-navigation
-  checker passed: 17 documents, 107 local links, zero errors/debt in that scope.
+  checker passed in the clean isolated revision: 17 documents, 107 local links,
+  zero errors/debt in that scope. After synchronization, the canonical TACC
+  checkout still has the author’s pre-existing deletion of `Research/Clarno's
+  Special assignment/Nick's Steady State Heat Transfer Analysis.md`; its checker
+  reports that one missing target. That unrelated deletion was preserved, not
+  repaired or committed by this task.
 - Both changed skills pass `quick_validate.py`. The existing catalog check passes:
   eight skills, unchanged discovery metadata, largest entry point 2,434 characters.
 - A contextual walkthrough distinguishes a heat-rate wording error, a pressure
@@ -24,7 +29,8 @@ manuscript revision are pinned in `REQUESTS.json`.
 The notes Git commit is recorded in operational support after publication. The
 December 4 single-Box-worktree workflow requires a clean Mac pull to update the
 live Box tree; a TACC GitHub push does not establish Mac or Box delivery. Remote
-export is prohibited by that newer owner direction. Per-project local skill
-copies on TACC are refreshed/routed to the canonical notes rules. Unrelated
+export is prohibited by that newer owner direction. The three existing TACC project skill
+aliases resolve directly to the updated canonical notes rules; no independent
+mirrored rule set was installed. Unrelated
 working changes remain preserved. Packaging and link success do not establish
 scientific correctness, implementation of the manuscript tasks, or reader understanding.
