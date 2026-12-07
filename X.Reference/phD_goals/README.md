@@ -46,3 +46,9 @@ and the maintained [research roadmap](../../docs/project/RESEARCH_ROADMAP.md).
 [Refined index](Codex_refined/README.md) routes to these owners rather than
 maintaining a second copy of the goals. Exact numeric criteria and theory/method
 choices are still open; scope approval does not verify all claims in raw notes.
+
+## December 7, 2026: Cole proposal feedback
+
+- [Preserved feedback](Feedback_historic/'26_dec_7_cole_Proposal_feedback.md): professor’s structural/technical requests and wording examples; original bytes retained.
+- [Complete request register and revision plan](Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md): 55 traceable requests, 17 work packages, current proposal anchors and acceptance tests; planned manuscript changes, not completed research.
+- [Required engineering-writing guidance](../../.agents/skills/trident-writing/references/engineering-writing.md): author-adopted general rules; writing/manuscript skills and agent instructions route here.

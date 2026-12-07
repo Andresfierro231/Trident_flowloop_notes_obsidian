@@ -1,0 +1,1180 @@
+{
+  "created_date": "2026-12-07",
+  "work_dates": [
+    "2026-12-07"
+  ],
+  "owner": "notes/writer; proposal owns manuscript; modeling owners retain scientific execution",
+  "feedback_path": "X.Reference/phD_goals/Feedback_historic/'26_dec_7_cole_Proposal_feedback.md",
+  "feedback_sha256": "dceaa8c4535ff33847a17244801b0eed975f5ea4ed5188f9018d07d0f2d89846",
+  "feedback_provenance": "Professor direct framing and appendix requests; wording examples identified by professor as ChatGPT-assisted and supplied for revision. Examples are not scientific source verification.",
+  "reviewed_pdf_revision": "not supplied; original page references preserved, no exact PDF identity inferred",
+  "mapped_proposal_revision": "192a49da47e8badcbe6179adf9dea2adf88bca43",
+  "requests": [
+    {
+      "id": "C01",
+      "feedback_lines": [
+        1
+      ],
+      "original_location": "overall",
+      "work_package": "W03",
+      "kind": "decision",
+      "request": "Replace repeated intentions with named closures, locations, suspected mechanism and sufficient-treatment rule.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 141,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C02",
+      "feedback_lines": [
+        3
+      ],
+      "original_location": "technical organization",
+      "work_package": "W02",
+      "kind": "structure",
+      "request": "Organize conventional 1D balances → information lost → closure inventory; recommend SAM notation after symbol reconciliation; for each baseline give assumptions, loop applicability and proposed alternative.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 36,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C03",
+      "feedback_lines": [
+        5
+      ],
+      "original_location": "end-to-end study",
+      "work_package": "W04",
+      "kind": "decision",
+      "request": "Specify one complete wall–fluid comparison: named baseline, questionable heated-leg assumption, alternative, inputs and comparable predicted outputs.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 152,
+          "anchor_status": "current text located",
+          "excerpt": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and thermal boundary c"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C04",
+      "feedback_lines": [
+        6
+      ],
+      "original_location": "CFD development/assessment",
+      "work_package": "W05",
+      "kind": "decision",
+      "request": "Name CFD development cases and quantities, withheld complete conditions and the improvement criterion; record prior case use internally.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 68,
+          "anchor_status": "current text located",
+          "excerpt": "The CFD request follows the proposed reduction. Output-focused basis construction needs the chosen engineering outputs evaluated from solved reduced equations; conservative finite-volume reduction needs control-volume me"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C05",
+      "feedback_lines": [
+        7
+      ],
+      "original_location": "all proposed choices",
+      "work_package": "W04",
+      "kind": "principle",
+      "request": "Use concrete provisional choices with basis, applicability and evidence that would revise them.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 184,
+          "anchor_status": "current text located",
+          "excerpt": "The two alternatives are fitted separately using the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C06",
+      "feedback_lines": [
+        10
+      ],
+      "original_location": "opening",
+      "work_package": "W01",
+      "kind": "structure",
+      "request": "Lead with accurate MSR thermal-hydraulic predictions fast enough for real-time feedback and support of control optimization.",
+      "current_locations": [
+        {
+          "file": "main.tex",
+          "line": 32,
+          "anchor_status": "current text located",
+          "excerpt": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescr"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C07",
+      "feedback_lines": [
+        11
+      ],
+      "original_location": "opening",
+      "work_package": "W01",
+      "kind": "structure",
+      "request": "Explain natural-circulation relevance before introducing experimental loops as the study setting.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 3,
+          "anchor_status": "current text located",
+          "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C08",
+      "feedback_lines": [
+        12
+      ],
+      "original_location": "opening",
+      "work_package": "W01",
+      "kind": "structure",
+      "request": "Then motivate 1D speed/reduction and explain dependence on unresolved closure terms.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 36,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C09",
+      "feedback_lines": [
+        15
+      ],
+      "original_location": "whole draft",
+      "work_package": "W15",
+      "kind": "principle",
+      "request": "Use all nine wording categories as explicit review questions after substantive revision; preserve each source example.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 3,
+          "anchor_status": "current text located",
+          "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C10",
+      "feedback_lines": [
+        17
+      ],
+      "original_location": "whole draft",
+      "work_package": "W00",
+      "kind": "principle",
+      "request": "Require plain, precise engineering prose; use technical terms when they improve precision; replace elaborate wording with the actual operation.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 252,
+          "anchor_status": "current text located",
+          "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C11",
+      "feedback_lines": [
+        20
+      ],
+      "original_location": "abstract; p2",
+      "work_package": "W01",
+      "kind": "structure",
+      "request": "Rebuild abstract and introduction in MSR objective → natural circulation → loops order, then closure-centered contribution.",
+      "current_locations": [
+        {
+          "file": "main.tex",
+          "line": 32,
+          "anchor_status": "current text located",
+          "excerpt": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescr"
+        },
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 3,
+          "anchor_status": "current text located",
+          "excerpt": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyancy that drives circulation again"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C12",
+      "feedback_lines": [
+        21
+      ],
+      "original_location": "p2",
+      "work_package": "W01",
+      "kind": "source",
+      "request": "Explain which heat-transfer/circulation phenomena are represented by test-loop heating and cooling and how they motivate closure research.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 7,
+          "anchor_status": "current text located",
+          "excerpt": "In liquid-fuel molten-salt reactor (MSR) designs with a secondary (non-fuel) salt circuit, heat exchangers transfer heat from the primary (fueled) circuit into the secondary salt and onward to the ultimate heat sink. The"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C13",
+      "feedback_lines": [
+        22
+      ],
+      "original_location": "p2",
+      "work_package": "W01",
+      "kind": "local",
+      "request": "Keep circuit color identification in caption; body explains relevance of secondary circuit.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 7,
+          "anchor_status": "current text located",
+          "excerpt": "In liquid-fuel molten-salt reactor (MSR) designs with a secondary (non-fuel) salt circuit, heat exchangers transfer heat from the primary (fueled) circuit into the secondary salt and onward to the ultimate heat sink. The"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C14",
+      "feedback_lines": [
+        23
+      ],
+      "original_location": "pp12–13",
+      "work_package": "W05",
+      "kind": "decision",
+      "request": "Connect expected CFD formulation and turbulence treatment to the reference heat/momentum/temperature quantities and their sensitivity.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 4,
+          "anchor_status": "current text located",
+          "excerpt": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C15",
+      "feedback_lines": [
+        25
+      ],
+      "original_location": "p23",
+      "work_package": "W09",
+      "kind": "local",
+      "request": "Explain reconstruction: run the original model with fitted resistance, reproduce calibration case and heat budget, then test a separate condition.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 252,
+          "anchor_status": "current text located",
+          "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C16",
+      "feedback_lines": [
+        26
+      ],
+      "original_location": "p22",
+      "work_package": "W09",
+      "kind": "local",
+      "request": "Use descriptive parameter-estimation/held-out-testing heading; name estimated parameters and data in each step.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 242,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C17",
+      "feedback_lines": [
+        27
+      ],
+      "original_location": "p28",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Explain applying the same modeling and testing procedure to both loops before testing transfer of coefficients.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 48,
+          "anchor_status": "current text located",
+          "excerpt": "VCU and ACU may require different coefficients or closure forms. The transferred product is first the reduction, observation and assessment procedure. Geometry, properties, heating/cooling and observation differences det"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C18",
+      "feedback_lines": [
+        28
+      ],
+      "original_location": "p25",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Call SAM a candidate system code and name required closure inputs, implementation and testing capabilities.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 24,
+          "anchor_status": "current text located",
+          "excerpt": "Experimental preparation, CFD reduction, system-code compatibility checks and theoretical assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planne"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C19",
+      "feedback_lines": [
+        29
+      ],
+      "original_location": "p7",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Describe directly that the interface displays predictions; keep credit distinct from method explanation.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 132,
+          "anchor_status": "current text located",
+          "excerpt": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collabor"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C20",
+      "feedback_lines": [
+        31
+      ],
+      "original_location": "throughout",
+      "work_package": "W15",
+      "kind": "pattern",
+      "request": "Prefer predict transient response/prediction error for prescribed heater/cooler inputs; retain forecast only where its meaning is deliberate.",
+      "current_locations": [
+        {
+          "file": "main.tex",
+          "line": 32,
+          "anchor_status": "current text located",
+          "excerpt": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescr"
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 265,
+          "anchor_status": "current text located",
+          "excerpt": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified se"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C21",
+      "feedback_lines": [
+        32
+      ],
+      "original_location": "p4; pp15–20",
+      "work_package": "W07",
+      "kind": "physics",
+      "request": "Review buoyancy head, pressure difference and pressure loss by term/sign/reference planes; do not label gravity or momentum-flux change as irreversible loss.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 22,
+          "anchor_status": "current text located",
+          "excerpt": "Molten salts require composition- and temperature-specific property laws. Density determines gravitational driving, viscosity affects hydraulic resistance, and heat capacity and conductivity affect heat transport. Their "
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 50,
+          "anchor_status": "current text located",
+          "excerpt": "The corresponding one-dimensional section model uses distance $s$ [m] along the pipe and elevation $z$ [m] upward. Here $g=|\\mathbf g|$ [m/s$^2$]. Within a straight, constant-area section, $\\rho$ and $p$ denote section-r"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C22",
+      "feedback_lines": [
+        33
+      ],
+      "original_location": "p7",
+      "work_package": "W08",
+      "kind": "local",
+      "request": "State cooler calculation: predict primary outlet temperature from secondary inlet temperature/flow using finite heat transfer.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 140,
+          "anchor_status": "current text located",
+          "excerpt": "System-code applications are particularly close precedents. \\citeauthor{zou2021ciet} assessed SAM against natural-circulation experiments in the CIET surrogate-fluid facility. Its model includes experimentally informed h"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C23",
+      "feedback_lines": [
+        34
+      ],
+      "original_location": "pp12,22",
+      "work_package": "W15",
+      "kind": "pattern",
+      "request": "Replace heated records/measurements with measurements from heated runs; distinguish heated steady cases from heater-step transients.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 54,
+          "anchor_status": "current text located",
+          "excerpt": "Table~\\ref{tab:evidence-status} summarizes the existing preparation and the inputs required for the planned comparisons. The TAMU reduction and system-code baseline can be developed while TRIDENT facility CFD and campaig"
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 252,
+          "anchor_status": "current text located",
+          "excerpt": "The physical demonstration has three steps. First, infer a boundary or resistance group from a heated record with documented heater, coolant and ambient inputs and sensor installation and reconstruct the same record with"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C24",
+      "feedback_lines": [
+        35
+      ],
+      "original_location": "p36",
+      "work_package": "W14",
+      "kind": "local",
+      "request": "Explain analytical solution of steady secondary coolant energy balance for outlet temperature.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/02_continuum_reduction.tex",
+          "line": 161,
+          "anchor_status": "current text located",
+          "excerpt": "An eliminated steady secondary has capacity rate $C_{sec}=m_{sec}c_{p,sec}$ (W/K), pipe/room conductances $UA_p,UA_r$ (W/K) and physical port ordering. For constant wall/room temperatures within the cell,"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C25",
+      "feedback_lines": [
+        37
+      ],
+      "original_location": "p4",
+      "work_package": "W02",
+      "kind": "local",
+      "request": "Use descriptive heading One-dimensional governing equations and closure terms.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 36,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C26",
+      "feedback_lines": [
+        38
+      ],
+      "original_location": "p6",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Use descriptive heading Predicted response to heater and cooler changes.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 99,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C27",
+      "feedback_lines": [
+        39
+      ],
+      "original_location": "p32",
+      "work_package": "W14",
+      "kind": "local",
+      "request": "Replace appendix maxim with actual section integration and identification of fluxes/forces requiring closure.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/02_continuum_reduction.tex",
+          "line": 5,
+          "anchor_status": "current text located",
+          "excerpt": "\\textbf{Conservation determines the balance; reconstruction and closures determine its rates.} This derivation connects local single-phase balances, section integrals and the steady thermal network. The steps below are a"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C28",
+      "feedback_lines": [
+        40
+      ],
+      "original_location": "p28",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Name decision supported: compare peak pipe temperatures and settling times for candidate heater settings.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 53,
+          "anchor_status": "current text located",
+          "excerpt": "The expected dissertation products are CFD-informed heat-transfer and hydraulic-loss closures for reduced loop models, definitions suitable for engineering system codes such as SAM, and physical comparisons using the pla"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C29",
+      "feedback_lines": [
+        42
+      ],
+      "original_location": "p3",
+      "work_package": "W01",
+      "kind": "local",
+      "request": "Remove repeated buoyancy explanation; identify heated/cooled regions of loop figure.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 17,
+          "anchor_status": "current text located",
+          "excerpt": "Natural circulation transports heat through a closed pipe loop without a circulation pump in the primary fluid circuit. Heating reduces the fluid density in one part of the loop, while cooling produces a denser fluid els"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C30",
+      "feedback_lines": [
+        43
+      ],
+      "original_location": "p5",
+      "work_package": "W08",
+      "kind": "local",
+      "request": "Lead sensor explanation with difference between local measurement and bulk state in energy balance, not tip definition.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 73,
+          "anchor_status": "current text located",
+          "excerpt": "An immersed temperature sensor has a sensing tip inside the fluid. It responds to conditions near that tip, subject to the instrument's thermal response. A surface thermocouple attached to the outside of a pipe measures "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C31",
+      "feedback_lines": [
+        44
+      ],
+      "original_location": "p10",
+      "work_package": "W08",
+      "kind": "decision",
+      "request": "Specify model/CFD temperature profile and spatial sampling used for the fiber-profile comparison.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 18,
+          "anchor_status": "current text located",
+          "excerpt": "\\caption{Two TRIDENT loop layouts and projected sensor references. Blue marks cooling and red heating. Circles mark wall/surface thermocouples, diamonds penetrating/immersion assemblies, and triangles fiber-related refer"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C32",
+      "feedback_lines": [
+        45
+      ],
+      "original_location": "p13",
+      "work_package": "W04",
+      "kind": "decision",
+      "request": "State first actual input change and primary predicted output.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 4,
+          "anchor_status": "current text located",
+          "excerpt": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will ident"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C33",
+      "feedback_lines": [
+        46
+      ],
+      "original_location": "p25 §4.1",
+      "work_package": "W13",
+      "kind": "structure",
+      "request": "Replace repeated aims/method crosswalk with actual first comparison and result-dependent next steps.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 3,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Sequence and completion criteria}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C34",
+      "feedback_lines": [
+        48
+      ],
+      "original_location": "p18",
+      "work_package": "W03",
+      "kind": "source",
+      "request": "Name first internal heat-transfer correlation, region and applicability; identify assumption CFD may invalidate.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 152,
+          "anchor_status": "current text located",
+          "excerpt": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and thermal boundary c"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C35",
+      "feedback_lines": [
+        49
+      ],
+      "original_location": "p19",
+      "work_package": "W04",
+      "kind": "decision",
+      "request": "Supply numerical fit bounds with units/parameter definition, physical/source basis, uncertainty and conditions for revision before fitting.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 184,
+          "anchor_status": "current text located",
+          "excerpt": "The two alternatives are fitted separately using the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C36",
+      "feedback_lines": [
+        50
+      ],
+      "original_location": "p23",
+      "work_package": "W10",
+      "kind": "decision",
+      "request": "Choose initial transient circulation formulation and quantitative comparison for deciding whether to add flow inertia.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 265,
+          "anchor_status": "current text located",
+          "excerpt": "A transient starts from an assessed steady state and a specified heating or cooling change. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified se"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C37",
+      "feedback_lines": [
+        51
+      ],
+      "original_location": "pp20,24",
+      "work_package": "W06",
+      "kind": "decision",
+      "request": "Choose one primary output, numerical tolerance and reference-uncertainty rule for retaining an improvement.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 204,
+          "anchor_status": "current text located",
+          "excerpt": "A candidate is retained when it passes the numerical and balance checks and predicts the separate assessment condition within the target error tolerance. Among candidates that pass, the comparison will prefer fewer estim"
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 273,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Assess predictions, uncertainty and transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C38",
+      "feedback_lines": [
+        52
+      ],
+      "original_location": "p26",
+      "work_package": "W06",
+      "kind": "decision",
+      "request": "Specify spatial/time/other refinement variable, monitored outputs and numerical acceptance threshold.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 18,
+          "anchor_status": "current text located",
+          "excerpt": "5. Transient assessment & Temperature/flow histories, located extrema and settling time & Storage and flow evolution, output locations, rate windows and settling bands are explicit; completed trajectories meet refinement"
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 269,
+          "anchor_status": "current text located",
+          "excerpt": "The numerical operating-range study will vary heating/cooling, circulation conditions, mesh and requested timestep over the selected case range. Each point will be classified by accepted time horizon, convergence, energy"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C39",
+      "feedback_lines": [
+        53
+      ],
+      "original_location": "abstract; p6",
+      "work_package": "W11",
+      "kind": "decision",
+      "request": "State physical prediction horizon and wall-time target for it; include/exclude initialization and state estimation explicitly.",
+      "current_locations": [
+        {
+          "file": "main.tex",
+          "line": 32,
+          "anchor_status": "current text located",
+          "excerpt": "In a natural-circulation loop, heating and cooling change the fluid density distribution, which drives flow against hydraulic resistance. An experimentalist must therefore choose heater and cooler settings without prescr"
+        },
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 97,
+          "anchor_status": "current text located",
+          "excerpt": "CFD can provide the spatial detail needed for this development, but each three-dimensional transient resolves many more unknowns than a reduced model. Repeating it for possible operating changes and uncertain inputs may "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C40",
+      "feedback_lines": [
+        55
+      ],
+      "original_location": "p6 caption",
+      "work_package": "W15",
+      "kind": "physics",
+      "request": "Inputs are prescribed heater/cooler changes; model predicts the resulting response.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 126,
+          "anchor_status": "current text located",
+          "excerpt": "\\caption{Proposed digital-twin workflow. Experimental measurements supply inputs and observations; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diag"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C41",
+      "feedback_lines": [
+        56
+      ],
+      "original_location": "p9",
+      "work_package": "W15",
+      "kind": "physics",
+      "request": "Compare predictions from CFD-informed closures against predictions from conventional closures, not predictions against relations.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 168,
+          "anchor_status": "current text located; moved from feedback page/chapter context",
+          "excerpt": "\\item develop regional heat-transfer and hydraulic-loss closures from spatial CFD and the loop balances, then compare their coupled predictions of circulation, heat removal and temperature extrema with conventional relat"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C42",
+      "feedback_lines": [
+        57
+      ],
+      "original_location": "pp13,23",
+      "work_package": "W08",
+      "kind": "physics",
+      "request": "Define inferred resistance by its two temperatures, area, units and retained layers; distinguish equivalent boundary conversion from identifying inner film, avoiding double counting.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 74,
+          "anchor_status": "current text located",
+          "excerpt": "The experiments will also inform CFD boundaries. A resistance inferred between the outside insulation and ambient belongs to the surface-to-ambient path. It must be converted through the wall and other retained resistanc"
+        },
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 254,
+          "anchor_status": "current text located",
+          "excerpt": "The boundary handoff identifies the physical surface, area, heat-flow sign, retained solid layers, ambient history and units. An inferred fluid-to-ambient resistance already includes the intervening film and solid paths;"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C43",
+      "feedback_lines": [
+        58
+      ],
+      "original_location": "p22",
+      "work_package": "W08",
+      "kind": "physics",
+      "request": "Use mass-flux-weighted enthalpy; density participates; temperature equivalence needs stated constant-cp assumptions.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 230,
+          "anchor_status": "current text located",
+          "excerpt": "A fluid probe observes a local temperature, while a reduced fluid state represents a section quantity such as an area mean. A velocity-weighted mean governing transported heat can differ from both the area mean and the p"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C44",
+      "feedback_lines": [
+        59
+      ],
+      "original_location": "p4",
+      "work_package": "W07",
+      "kind": "physics",
+      "request": "Say every energy-balance term has units watts; distinguish enthalpy advection from heat exchange.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 51,
+          "anchor_status": "current text located",
+          "excerpt": "Every term on the right is a heat rate [W]. Here $Q_{h,i}$ is heater input to the pipe, $Q_{wf,i}$ is heat transferred from pipe to fluid, $Q_{c,i}$ is heat removed through the cooler, and $Q_{r,i}$ is heat lost to the r"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C45",
+      "feedback_lines": [
+        60
+      ],
+      "original_location": "p24",
+      "work_package": "W06",
+      "kind": "physics",
+      "request": "Increase sample count until prediction intervals stabilize; compare those intervals with local-sensitivity estimates using matching output/coverage conventions.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 284,
+          "anchor_status": "current text located",
+          "excerpt": "Joint variation of power, properties, sensor calibration, boundary histories, initial states and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported o"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C46",
+      "feedback_lines": [
+        62
+      ],
+      "original_location": "p29",
+      "work_package": "W14",
+      "kind": "source",
+      "request": "Use technical HITEC property-correlation name, verified original citation and temperature range instead of Jin/code-branch label.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/01_technical_reference.tex",
+          "line": 22,
+          "anchor_status": "current text located",
+          "excerpt": "This is the Jin-labeled working HITEC branch in the ACU diagnostic library. Calculations must satisfy both the property-library bounds and the liquid-phase range of the selected salt composition."
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C47",
+      "feedback_lines": [
+        63
+      ],
+      "original_location": "p30",
+      "work_package": "W14",
+      "kind": "source",
+      "request": "Explain physical/source rationale for lower temperature bound and identify extrapolation, keeping dated instruction history internally.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/01_technical_reference.tex",
+          "line": 75,
+          "anchor_status": "current text located",
+          "excerpt": "VCU solid-library revision v3 retains the steel functions and extends their lower calculation bound to $278.15\\ \\mathrm K$ by the October 7 author direction. The low-temperature extension is an extrapolation."
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C48",
+      "feedback_lines": [
+        64
+      ],
+      "original_location": "p31",
+      "work_package": "W14",
+      "kind": "source",
+      "request": "Name outstanding property selections and actual geometry revision defining heater coverage/sensor positions; replace pin/revision jargon.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/01_technical_reference.tex",
+          "line": 107,
+          "anchor_status": "current text located",
+          "excerpt": "The specified VCU fluid is a propylene-glycol mixture at $30\\%$ by mass. A complete numerical fluid-property selection remains open in the current HPC configuration: exact product/composition and functions for $\\rho$, $c"
+        },
+        {
+          "file": "sections/appendix/01_technical_reference.tex",
+          "line": 109,
+          "anchor_status": "current text located",
+          "excerpt": "The nominal geometry inputs are a 316L Schedule-40 pipe bore of $26.64\\ \\mathrm{mm}$ and outside diameter of $33.401\\ \\mathrm{mm}$, ordinary fiberglass insulation of about $50.8\\ \\mathrm{mm}$, and a heater strip of about"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C49",
+      "feedback_lines": [
+        65
+      ],
+      "original_location": "p37",
+      "work_package": "W14",
+      "kind": "physics",
+      "request": "Explain first axial mesh cell, multiplier floor of one and effects of first-cell length/floor on predicted pressure difference; keep inherited versus original law distinct.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/02_continuum_reduction.tex",
+          "line": 204,
+          "anchor_status": "current text located",
+          "excerpt": "It supplies the apparent Fanning product $f_{F,app}\\mathrm{Re}$ in the thesis implementation; $f_{D,app}=4f_{F,app}$. The first child of a physical section uses the apparent entry demand, with its numerical length $L$; d"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C50",
+      "feedback_lines": [
+        67
+      ],
+      "original_location": "collaboration sections",
+      "work_package": "W12",
+      "kind": "principle",
+      "request": "Explain experimental protocol, supplied data and demonstration tests before people or internal tools.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 4,
+          "anchor_status": "current text located",
+          "excerpt": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The "
+        },
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 51,
+          "anchor_status": "current text located",
+          "excerpt": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and f"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C51",
+      "feedback_lines": [
+        68
+      ],
+      "original_location": "p9",
+      "work_package": "W12",
+      "kind": "source",
+      "request": "Describe comparable ACU/VCU tests selected by similitude; cite protocol if available; preserve planned status and accurate credit.",
+      "current_locations": [
+        {
+          "file": "sections/outline/02_evidence.tex",
+          "line": 4,
+          "anchor_status": "current text located",
+          "excerpt": "The ACU salt loop provides the high-temperature setting, while the VCU surrogate loop supports instrumentation studies and controlled operating changes~\\cite{Clarno_TridentVision_2026,utexasNaturalCirculationLoops}. The "
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C52",
+      "feedback_lines": [
+        69
+      ],
+      "original_location": "p7",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "Explain operator comparison of heating/cooling responses; consolidate collaborator/interface credit in an appropriate single location.",
+      "current_locations": [
+        {
+          "file": "sections/outline/01_motivation.tex",
+          "line": 132,
+          "anchor_status": "current text located",
+          "excerpt": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collabor"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C53",
+      "feedback_lines": [
+        70
+      ],
+      "original_location": "p28",
+      "work_package": "W12",
+      "kind": "local",
+      "request": "State recorded-measurement demonstration first, live measurements after required inputs/runtime are ready.",
+      "current_locations": [
+        {
+          "file": "sections/outline/04_aims_plan.tex",
+          "line": 51,
+          "anchor_status": "current text located",
+          "excerpt": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It will estimate the current thermal state and f"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C54",
+      "feedback_lines": [
+        73
+      ],
+      "original_location": "appendices",
+      "work_package": "W14",
+      "kind": "structure",
+      "request": "Substantially shorten compiled appendices; preserve detailed correlations, configuration history and existing-network derivations in owning model documentation. Keep only needed formulation, closure assumptions and comparisons.",
+      "current_locations": [
+        {
+          "file": "sections/appendix/01_technical_reference.tex",
+          "line": 1,
+          "anchor_status": "current text located",
+          "excerpt": "% Narrative technical reference; pre-revision text preserved in external report_revision/before/."
+        },
+        {
+          "file": "sections/appendix/02_continuum_reduction.tex",
+          "line": 2,
+          "anchor_status": "current text located",
+          "excerpt": "\\section{From Continuum Conservation to the Reduced Thermal Network}\\label{app:continuum-reduction}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    },
+    {
+      "id": "C55",
+      "feedback_lines": [
+        74
+      ],
+      "original_location": "main text",
+      "work_package": "W14",
+      "kind": "structure",
+      "request": "Place property-law or derivation detail that affects a proposed choice beside that choice in main text.",
+      "current_locations": [
+        {
+          "file": "sections/outline/03_methods.tex",
+          "line": 141,
+          "anchor_status": "current text located",
+          "excerpt": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}"
+        }
+      ],
+      "status": "planned; manuscript not revised in this task",
+      "completion": "See work-package acceptance criteria; retain source-specific disposition and before/after text."
+    }
+  ]
+}

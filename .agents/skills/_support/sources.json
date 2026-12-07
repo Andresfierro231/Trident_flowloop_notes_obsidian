@@ -274,5 +274,19 @@
     "trident-equation-audit",
     "trident-hpc-jobs"
   ],
-  "scientific_limits": "Skills organize existing workflows. They do not approve a physical model or change evidence gates."
+  "scientific_limits": "Skills organize existing workflows. They do not approve a physical model or change evidence gates.",
+  "author_feedback": [
+    {
+      "source_path": "X.Reference/phD_goals/Feedback_historic/'26_dec_7_cole_Proposal_feedback.md",
+      "source_sha256": "dceaa8c4535ff33847a17244801b0eed975f5ea4ed5188f9018d07d0f2d89846",
+      "received_date": "2026-12-07",
+      "author_adoption": "User explicitly requested persistent style rules for future engineering/LaTeX agent writing.",
+      "local_skills": [
+        "trident-writing",
+        "trident-manuscript"
+      ],
+      "reference": ".agents/skills/trident-writing/references/engineering-writing.md",
+      "limits": "Direct professor framing/appendix feedback; nine wording categories include examples he identifies as ChatGPT-assisted. Writing guidance, not scientific verification or execution authorization."
+    }
+  ]
 }

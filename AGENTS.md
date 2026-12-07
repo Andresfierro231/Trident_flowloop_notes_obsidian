@@ -1,5 +1,21 @@
 # Trident writer and literature notes — agent instructions
 
+## Required engineering-writing guidance — December 7, 2026
+
+For engineering drafting or material prose revision, including **all LaTeX
+reports**, read and apply the [engineering-writing rules](.agents/skills/trident-writing/references/engineering-writing.md)
+and the relevant writing/manuscript skill. The author adopted Dr. Cole’s
+plain, precise style: objective-first argument, explicit conventional model and
+closure assumptions, concrete justified choices, direct operations, comparable
+quantities and purposeful appendices. Use its nine review questions after
+substantive revision. Compile-only tasks need no prose pass. Preserve scientific
+meaning, credit, source evidence and owner scope; do not invent decisions/results.
+The [Cole request register and implementation plan](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md)
+own this feedback’s location-specific tasks; their planned status is not completion.
+This style direction does not reinstate superseded bullet-format instructions;
+the active proposal’s newer connected-prose direction controls its format.
+
+
 First identify Mac/TACC/unknown from hostname, OS, TACC markers and verified paths. Read `X.Chat/00_navigation/agents/SHARED.md` and exactly one of `MAC.md` or `TACC.md`. These notes-owned maps distinguish machine instructions; the proposal keeps its own `doc_support/agent/` rules. Synchronize BOTH repositories independently. Then read `STATUS.md`, `PROJECT_MAP.md` and the relevant task/handoff; never infer HPC paths from Mac paths.
 
 This is a separate Git repository for writing, literature reviews, Obsidian

@@ -25,3 +25,5 @@ as commitments. Ethan thesis upload was received on 2026-10-20; CFD-001 records 
 - [Literature-review handoff prompt](../../../reports/proposal/2026/10/20/2026-10-20_LIT-001_proposal_literature_prompt/LITERATURE_REVIEW_PROMPT.md): self-contained questions, requested outputs and evidence rules for another agent; not a completed review.
 
 - [Project facts for the literature-review chat](../../../reports/proposal/2026/10/20/2026-10-20_LIT-001_proposal_literature_prompt/2026-10-20/LIT-002_project_facts/PROJECT_FACTS_FOR_LITERATURE_REVIEW.md): seven-part source-backed context attachment owned by trident_modeling_initiative; start at its AGENTS.md / START_HERE.md and the linked report README. Separates author direction, provisional facility inputs, measurement dependencies, draft protocol status and unknown CFD delivery. Existing-project synthesis, not a literature review or facility validation. Path verified 2026-10-20.
+
+- [December 7 Cole feedback implementation plan](2026/12/07/cole_feedback_revision_plan/README.md): exact feedback requests, current source map and staged repairs; notes owns this plan, proposal owns its future implementation.

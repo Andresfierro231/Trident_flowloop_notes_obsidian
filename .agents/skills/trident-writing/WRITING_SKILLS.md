@@ -5,6 +5,11 @@ papers, proposals, reports and explanations; it does not prescribe a new scienti
 project, bibliography, issue tracker or manuscript location. The author and the
 document owner control format, voice and evidence limits.
 
+For engineering drafting or material prose revision, first apply
+[plain, precise engineering writing](references/engineering-writing.md), including
+Dr. Cole’s nine contextual review questions. It applies to LaTeX reports as well
+as engineering Markdown; proposal-specific examples do not expand other reports’ scope.
+
 ## Choose the current job
 
 | Request | Read | Useful output |

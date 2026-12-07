@@ -8,6 +8,10 @@ description: "Revise or build the Trident LaTeX manuscripts while preserving aut
 Resolve the requested manuscript owner and read its current `AGENTS.md` and build
 entry point. An external reference's default manuscript does not change the task.
 
+- For engineering drafting or material prose revision, read and apply the
+  [engineering-writing rules](../trident-writing/references/engineering-writing.md),
+  including the nine-question review. This applies to all LaTeX reports; a
+  compile-only task does not require prose changes.
 - Edit the active source, not an archived staged copy. Preserve the author's
   current structure and format from its latest instructions, not an old template.
 - Preserve citation keys and source evidence. Use the owner's bibliography tool

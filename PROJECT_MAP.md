@@ -166,3 +166,7 @@ records source pins, evidence limits and checks.
 The December2 [method-clarity check](.agents/skills/trident-writing/references/clarity-edit.md#check-that-the-method-explains-a-decision)
 asks what is done, why and which decision follows; distinguishes unclear prose
 from missing evidence or a research choice. [Author-requested application](X.Chat/05_handoffs/2026-12-02_OPS-012_writing_method_clarity.md) records scope and evidence limits.
+
+## December 7 Cole feedback and required writing rules
+
+[Preserved source](X.Reference/phD_goals/Feedback_historic/'26_dec_7_cole_Proposal_feedback.md) → [request register and implementation plan](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md). Owner: notes/writer for feedback analysis and skills; separate dissertation proposal for manuscript edits (its `AGENTS.md`, `STATUS.md`, `SUPPORT_MAP.md`). Source supplied by author; original reviewed PDF unspecified; 55 requests mapped to proposal revision recorded in the plan. Planned scientific choices remain unresolved and authorize no runs. [Canonical engineering-writing rules](.agents/skills/trident-writing/references/engineering-writing.md) apply to future engineering drafting, including LaTeX reports.

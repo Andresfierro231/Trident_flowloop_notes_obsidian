@@ -1,0 +1,1677 @@
+{
+  "proposal_revision": "192a49da47e8badcbe6179adf9dea2adf88bca43",
+  "limits": "Candidate search only; inspect full paragraphs/equations and unflagged prose. No style score, scientific verification or completeness claim.",
+  "questions": [
+    {
+      "category": "1_argument",
+      "question": "Am I starting in the wrong place or interrupting the argument?"
+    },
+    {
+      "category": "2_actions",
+      "question": "Am I making a simple action sound complicated?"
+    },
+    {
+      "category": "3_terminology",
+      "question": "Am I using awkward or imprecise technical terminology?"
+    },
+    {
+      "category": "4_headings",
+      "question": "Do headings or claims read like taglines?"
+    },
+    {
+      "category": "5_repetition",
+      "question": "Am I repeating statements or saying something that adds little?"
+    },
+    {
+      "category": "6_decisions",
+      "question": "Am I promising to make technical decisions later?"
+    },
+    {
+      "category": "7_meaning",
+      "question": "Does phrasing change or obscure technical meaning?"
+    },
+    {
+      "category": "8_internal",
+      "question": "Am I carrying internal project or code language into the report?"
+    },
+    {
+      "category": "9_names",
+      "question": "Am I naming collaborators or internal tools instead of explaining work?"
+    }
+  ],
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "9b4f9ca4999819ec987a0618705211fac034af62a093c6b02a6aa5487321f1b7"
+    },
+    {
+      "path": "sections/appendix/01_technical_reference.tex",
+      "sha256": "97c92d5ef33a3908e5dfde4e52fee189ab9be21a1c177fa550b941210fc7c524"
+    },
+    {
+      "path": "sections/appendix/02_continuum_reduction.tex",
+      "sha256": "a226a40390bbdceb0533279cc932c75d248cbaa181581b382a36c7500e7f9bb6"
+    },
+    {
+      "path": "sections/outline/01_motivation.tex",
+      "sha256": "842b2114ccf4199033f865f5be366015fab08f42e3f94249e85f5df825ab0776"
+    },
+    {
+      "path": "sections/outline/02_evidence.tex",
+      "sha256": "2c7f79a50b612437c61a43d426bf36622dfbb3ef735a0ad6a9c0cdac2855e44d"
+    },
+    {
+      "path": "sections/outline/03_methods.tex",
+      "sha256": "9cb741f3695fa864ed58614bcc73aa47329e2ed7b4cb2987bb63a03a844e75a6"
+    },
+    {
+      "path": "sections/outline/04_aims_plan.tex",
+      "sha256": "a44a5c921c7f7e499d4f215d3dfdfbf386620df733c576ce58991c682f3224b1"
+    }
+  ],
+  "candidates": [
+    {
+      "category": "3_terminology",
+      "file": "main.tex",
+      "line": 32,
+      "matched": [
+        "forecasts",
+        "Forecast"
+      ],
+      "context": "hose estimates and the heater, coolant and ambient inputs will be propagated to forecasts and assessed at separate operating conditions. Preparatory work includes the master's CFD-to-one-dimensional study and the TRIDENT thermal network. The primary",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "main.tex",
+      "line": 32,
+      "matched": [
+        "stated operating-update"
+      ],
+      "context": "andidate implementation. Forecast accuracy and runtime will be tested against a stated operating-update requirement.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "main.tex",
+      "line": 33,
+      "matched": [
+        "forecast"
+      ],
+      "context": "In an operator-reviewed demonstration, the model will forecast the lowest and highest temperatures after a proposed heater change and estimate how long the loop will take to approach its next steady condition.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 2,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Technical Reference: Material Properties and Model Inputs}\\label{app:technical-reference}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Temperature, units and calculation role}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 11,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Salt-loop fluid, pipe and insulation candidates}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 12,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{HITEC working candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 22,
+      "matched": [
+        "Jin-labeled"
+      ],
+      "context": "This is the Jin-labeled working HITEC branch in the ACU diagnostic library. Calculations must satisfy both the property-library bounds and the liquid-phase range of the selected salt ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 26,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{HITEC viscosity alternative}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 37,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{Salt-loop steel candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 51,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{Salt-loop ceramic-insulation candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 65,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{VCU solid candidates}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 66,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU steel candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 75,
+      "matched": [
+        "author direction"
+      ],
+      "context": "d extends their lower calculation bound to $278.15\\ \\mathrm K$ by the October 7 author direction. The low-temperature extension is an extrapolation.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 79,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU main fiberglass candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 92,
+      "matched": [
+        "\\subsubsection{"
+      ],
+      "context": "\\subsubsection{VCU heater-strip candidate}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 105,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{VCU fluid and geometric inputs}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 107,
+      "matched": [
+        "must be pinned"
+      ],
+      "context": "ation: exact product/composition and functions for $\\rho$, $c_p$, $k$ and $\\mu$ must be pinned over the required temperature range.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 109,
+      "matched": [
+        "revision-qualified"
+      ],
+      "context": "the material laws; section coverage, contact and sensor placement come from the revision-qualified geometry.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 111,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Using the properties in the heat balance}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/01_technical_reference.tex",
+      "line": 123,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Case-specific inputs}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 2,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{From Continuum Conservation to the Reduced Thermal Network}\\label{app:continuum-reduction}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Question, system boundary and notation}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 5,
+      "matched": [
+        "Conservation determines"
+      ],
+      "context": "\\textbf{Conservation determines the balance; reconstruction and closures determine its rates.} This derivation connects local single-phase balances, section integrals and the steady thermal n",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 13,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Local conservation and section quantities}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 43,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Fixed-volume mass and momentum}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 72,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Integrated fluid and solid energy}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 93,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What one scalar temperature leaves unresolved}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 113,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Recover the steady thermal network}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 147,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{External powers, boundary reactions and secondary flow}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 161,
+      "matched": [
+        "eliminated steady secondary"
+      ],
+      "context": "An eliminated steady secondary has capacity rate $C_{sec}=m_{sec}c_{p,sec}$ (W/K), pipe/room conductances $UA_p,UA_r$ (W/K) and physical port ordering. For constant wall/room temperatures wi",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 171,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The actual steady circulation closure}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 196,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Inherited developing-pressure alternatives}\\label{app:inherited-pressure}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 204,
+      "matched": [
+        "first child"
+      ],
+      "context": "f_{F,app}\\mathrm{Re}$ in the thesis implementation; $f_{D,app}=4f_{F,app}$. The first child of a physical section uses the apparent entry demand, with its numerical length $L$; downstream children use $64/\\mathrm{Re}$~\\cite[Chap.~4]{fierroMasters2026}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "8_internal",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 218,
+      "matched": [
+        "executable guard"
+      ],
+      "context": "y bounds heater/cooler multipliers below by one. Reproduction must preserve the executable guard alongside the printed power laws. F6 scales distributed/apparent demand on the corresponding cells; separately assigned local-loss coefficients remain separate",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/appendix/02_continuum_reduction.tex",
+      "line": 222,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What the steady model can predict}\\label{app:term-ledger}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Purpose and Research Contribution}\\label{sec:motivation-and-research-problem}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 3,
+      "matched": [
+        "experimentalist operating"
+      ],
+      "context": "An experimentalist operating a natural-circulation loop must choose how much electrical heat to supply and how much cooling to apply. The resulting temperature distribution sets the buoyan",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 3,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "to approach the next steady condition. An operator interface will present these forecasts to help the experimentalist compare operating changes. The primary research setting is the molten-salt loop at Abilene Christian University (ACU), with the sur",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 5,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The loop and the operating decision}\\label{subsec:low-carbon-electricity-and-useful-heat}\\label{subsec:engineering-purpose}\\label{subsec:prediction-tasks-and-qu",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 7,
+      "matched": [
+        "highlighted red",
+        "connect a circuit"
+      ],
+      "context": "t and onward to the ultimate heat sink. The primary loop and secondary loop are highlighted red and yellow-green, respectively, in Figure~\\ref{fig:MSRE}. The heat-exchanger regions connect a circuit's thermal-hydraulic behavior to the heated and cooled re",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 19,
+      "matched": [
+        "forecasts",
+        "forecasts"
+      ],
+      "context": "now the resulting hottest pipe temperature, circulation, and response time. The forecasts will also show whether increasing secondary cooling can yield a requested experimental steady-state within specified operating limits, such as minimum temperat",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 22,
+      "matched": [
+        "gravitational driving"
+      ],
+      "context": "require composition- and temperature-specific property laws. Density determines gravitational driving, viscosity affects hydraulic resistance, and heat capacity and conductivity affect heat transport. Their liquid operating ranges matter to experiment design; p",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 32,
+      "matched": [
+        "heating and cooling to drive"
+      ],
+      "context": "Natural circulation loop systems use heating and cooling to drive flow, as illustrated by~\\cref{fig:loop_simple}. Electrical heaters transfer heat through the pipe wall into the circulating fluid. A cooling jacket transfers h",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{The balances the prediction model must solve}\\label{subsec:intro-loop-balances}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 51,
+      "matched": [
+        "Every term on the right"
+      ],
+      "context": "Every term on the right is a heat rate [W]. Here $Q_{h,i}$ is heater input to the pipe, $Q_{wf,i}$ is heat transferred from pipe to fluid, $Q_{c,i}$ is heat removed through the cooler",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 53,
+      "matched": [
+        "gravitational driving"
+      ],
+      "context": "sity approximation for its inertia. Retain temperature-dependent density in the gravitational driving term. The balance is",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 63,
+      "matched": [
+        "gravitational driving",
+        "resistance demand"
+      ],
+      "context": "ents the pressure difference required to accelerate the circulating liquid. The gravitational driving $\\Delta p_b$ and the signed resistance demand $\\Delta p_r$ are in pascals. Resistance opposes either direction of flow. For the constant-area, reference-densit",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 71,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What measurements and CFD contribute}\\label{subsec:why-a-reduced-model-is-needed}\\label{subsec:intro-observations-and-cfd}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 73,
+      "matched": [
+        "sensing tip inside"
+      ],
+      "context": "An immersed temperature sensor has a sensing tip inside the fluid. It responds to conditions near that tip, subject to the instrument's thermal response. A surface thermocouple attached to the outside of a pipe meas",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 95,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "cross-sections supplies quantities such as heat transferred from wall to fluid, pressure demand across a region, and the difference between a local sensor temperature and a bulk temperature. Those quantities allow candidate exchange, loss and observation ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 97,
+      "matched": [
+        "forecast"
+      ],
+      "context": " accuracy and computational cost; suitability for an online update requires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 97,
+      "matched": [
+        "target of seconds"
+      ],
+      "context": "uires the forecast to finish within the interval specified for that use, with a target of seconds~\\cite{buithanh2007goal,carlberg2018conservative,kapteyn2021digitaltwins}.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "forecast",
+        "forecast"
+      ],
+      "context": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 99,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{From an operating change to a forecast}\\label{subsec:intro-forecast-workflow}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 101,
+      "matched": [
+        "forecast",
+        "forecast"
+      ],
+      "context": "e model will use the latest measurements to estimate the current loop state and forecast the response to a heater change proposed by the operator. Figure~\\ref{fig:operator-forecast-sequence} shows this sequence.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 106,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "  forecaststage/.style={draw,rounded corners=2pt,align=center,text width=2.75cm,",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 109,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (measurements) at (0,0) {Measurements};",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 110,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (state) at (3.55,0) {Estimate current\\\\loop state};",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 111,
+      "matched": [
+        "forecaststage"
+      ],
+      "context": "\\node[forecaststage] (change) at (7.10,0) {Proposed heater\\\\input change};",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 112,
+      "matched": [
+        "forecaststage",
+        "forecast"
+      ],
+      "context": "\\node[forecaststage] (forecast) at (10.65,0) {Predicted response\\\\for operator review};",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 115,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\draw[->] (change.east)--(forecast.west);",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 117,
+      "matched": [
+        "Forecast"
+      ],
+      "context": "\\caption{Forecast sequence for a heater change proposed by the operator.}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 118,
+      "matched": [
+        "forecast"
+      ],
+      "context": "\\label{fig:operator-forecast-sequence}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 120,
+      "matched": [
+        "Forecasting"
+      ],
+      "context": " and locations of temperature extrema, heating/cooling rates and settling time. Forecasting where heat is removed along the loop is a stretch goal, assessed when suitable regional heat-budget references are available.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 126,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 126,
+      "matched": [
+        "forecasts specified"
+      ],
+      "context": "; CFD informs unresolved transport and observation relations; the reduced model forecasts specified operating changes. Diagram credits to Dr. Cole Gentry, UT Austin.}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 130,
+      "matched": [
+        "forecast"
+      ],
+      "context": "guish a modeled difference from uncertainty in the information used to make the forecast. Assessment will check both the width of the predicted ranges and how often they contain the observed response~\\cite{jcgm2011vectorcovariance,kapteyn2021digita",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "provide the connection"
+      ],
+      "context": "onOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The user-interface collaborators provide the display and data connection; this dissertation supplies the",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "forecasts",
+        "forecasts",
+        "forecast"
+      ],
+      "context": "The experimentalist can use these forecasts to compare a heater increase with a cooling adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-i",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 132,
+      "matched": [
+        "NeutronOS",
+        "Ben Booth"
+      ],
+      "context": " adjustment and to assess predicted approach to a documented temperature limit. NeutronOS, developed with the user-interface collaborators including Ben Booth, will provide the connection through which forecasts are presented to the operator. The us",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 134,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{What the closest prior work establishes}\\label{subsec:literature-findings}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 140,
+      "matched": [
+        "forecast",
+        "finite cooling"
+      ],
+      "context": "mark treats the outlet temperature as a supplied cooling condition. The present forecast will instead evaluate finite cooling from secondary-side inputs. \\citeauthor{reis2025sam} applies SAM to water and HITEC natural circulation and examines exper",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 150,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ounting while testing whether an added relation or state improves the specified forecast.\\\\\\bottomrule",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 154,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "hysical closures also require a precise domain. \\citeauthor{shah1978} addresses pressure demand during inlet-profile development, and \\citeauthor{evertsMeyer2020} examines simultaneous hydrodynamic and thermal development under forced and mixed convection",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 156,
+      "matched": [
+        "forecasts",
+        "forecasting"
+      ],
+      "context": "gher-order numerical trajectories, studied sparse and noisy sensing, and tested forecasts across operating conditions. Their effective coefficients represent omitted dynamics; assessment with real experimental data is proposed as future work~\\cite[S",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 158,
+      "matched": [
+        "forecast"
+      ],
+      "context": "on for developing and assessing regional transport closures in the coupled loop forecast.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 160,
+      "matched": [
+        "forecast"
+      ],
+      "context": "egate of them. The proposed work will report that distinction and its effect on forecast uncertainty.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 162,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Research question and proposed advance}\\label{subsec:research-premise}\\label{subsec:proposed-useful-products}\\label{subsec:reduction-problem-and-research-gap}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 164,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": "nd VCU loops?} The study will develop spatially informed closures, compare them with conventional relations under the same inputs and observation definitions, and test the coupled predictions at separate operating conditions. Future primary flow and temperature histo",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 166,
+      "matched": [
+        "three aims"
+      ],
+      "context": "ns will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 166,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": "ccounting will connect each closure to the transport it represents. Comparisons with conventional relations and alternative boundary and sensor descriptions will test whether an apparent improvement comes from the closure itself. The three aims are to",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 168,
+      "matched": [
+        "with conventional relations"
+      ],
+      "context": " their coupled predictions of circulation, heat removal and temperature extrema with conventional relations;",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 170,
+      "matched": [
+        "forecast"
+      ],
+      "context": "e heater/cooler conditions and transients from their applied inputs, and assess forecast accuracy, uncertainty and runtime before an operator-reviewed demonstration.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/01_motivation.tex",
+      "line": 172,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "informed by regional CFD transport will improve coupled circulation and thermal forecasts over conventional relations at separate operating conditions. Tests will compare the gain with reference and input uncertainty, assess its operating range, and",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Experimental Basis and Preparatory Work}\\label{sec:experimental-and-computational-evidence}\\label{sec:preliminary-work-and-research-readiness}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{TRIDENT loops and measurements}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 4,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "sNaturalCirculationLoops}. The planned physical assessment will follow Dr.~Nick~Luciano's experimental plan, with similar tests on ACU and VCU designed through similitude studies. The campaign records will become available as those tests are perfo",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 24,
+      "matched": [
+        "relevant observation"
+      ],
+      "context": "re profile helps assess spatial thermal structure associated with the flow; the relevant observation is the measured temperature along the fiber.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 28,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "Dr.~Luciano's phased plan progresses through equilibrium characterization, thermal relaxation, steady heat-loss tests and an operating matrix with transitions. Its local p",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 30,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Master's preparation: the TAMU loop and 3D flow effects}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 53,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Available evidence and remaining dependencies}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 54,
+      "matched": [
+        "heated records"
+      ],
+      "context": "FD and campaign measurements are prepared. Physical closure assessment will use heated records with the heater, coolant and ambient inputs and installation information needed for the selected facility and operating condition.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 62,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "Dr.~Luciano's campaign & Planned ACU/VCU tests with similitude studies; records not yet available & Agreed development/assessment conditions, synchronized inputs and obser",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 68,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "issing, the comparison will retain conventional relations and use the available heated measurements.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "1_argument",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 72,
+      "matched": [
+        "Reynolds-averaged",
+        "large-eddy"
+      ],
+      "context": "he time averaging of these quantities matters when turbulent motion is modeled. Reynolds-averaged models describe turbulent transport through averaged closure terms; large-eddy simulation resolves larger unsteady structures and models or filters smaller sca",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/02_evidence.tex",
+      "line": 74,
+      "matched": [
+        "converted through",
+        "inner film boundary"
+      ],
+      "context": "tside insulation and ambient belongs to the surface-to-ambient path. It must be converted through the wall and other retained resistances before it is used as an inner film boundary~\\cite[Sec.~3]{hu2021samTheory}. The inference-to-forward test in Section~\\r",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Methods}\\label{sec:theory-motivation-and-research-methodology}\\label{sec:the-custom-1d-model-and-observation-mapping}\\label{sec:assessment-uncertainty-",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Define the prediction and the information available}\\label{subsec:prediction-problem}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "ation, heating/cooling rates and settling time. Spatially resolved heat-removal forecasts are a stretch goal; regional heat budgets remain part of conservation and closure assessment. Table~\\ref{tab:operating-outputs} connects these quantities to th",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "5_repetition",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "Each comparison begins"
+      ],
+      "context": "Each comparison begins with an input change and an output to be predicted. The physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the e",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/03_methods.tex",
+      "line": 4,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "he physical closure studies will use the forthcoming ACU/VCU campaign under Dr.~Luciano's plan. With the experimental team, the study will identify conditions for developing a closure and separate conditions for testing its predictions, retaining ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 23,
+      "matched": [
+        "forecast"
+      ],
+      "context": "are unavailable; the imposed outlet temperature is then an input, excluded from forecast-error measures.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 26,
+      "matched": [
+        "Forecast"
+      ],
+      "context": "\\caption{Forecast outputs and the operating decisions they inform.}\\label{tab:operating-outputs}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 36,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Conservation and the reduced thermal network}\\label{subsec:physical-reduction}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 50,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "mass flow and $A$ [m$^2$] is flow area. Section length is $L_i$ [m]. The signed pressure demands $\\Delta p_{dist,i}$, $\\Delta p_{entry,i}$ and $\\Delta p_{local,i}$ [Pa] represent distributed friction, entry development and local geometry effects. Approxim",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 58,
+      "matched": [
+        "pressure demand",
+        "resistance demand"
+      ],
+      "context": "es or geometric closures with upstream and downstream reference planes; a local pressure demand is distributed here over $L_i$. Every momentum term has units Pa/m. Upward travel has $dz/ds>0$, so gravity opposes positive upward flow; at rest the equation ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 81,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "lared representative states and assigning relations for unresolved exchange and pressure demand gives the reduced network. Appendix~\\ref{app:continuum-reduction} develops this reduction and its retained/omitted terms; the standard system-code context is g",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 141,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Closure candidates and the quantities to be learned}\\label{subsec:closure-selection}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 152,
+      "matched": [
+        "baseline Nusselt"
+      ],
+      "context": "For internal exchange, a baseline Nusselt relation $\\mathrm{Nu}_0$ gives $h_{c,0}=k_f\\mathrm{Nu}_0/D$. Its arguments include the relevant Reynolds and Prandtl numbers, physical development distance and",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 154,
+      "matched": [
+        "pressure demand",
+        "pressure demand"
+      ],
+      "context": "ar, developing inlet profiles and local turns or area changes produce different pressure demands. Darcy--Weisbach normalizes the distributed pressure demand using a friction factor selected for the relevant flow and development conditions. Let $L_i$ [m] b",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 175,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "y factor $f_{D,app}=4f_{F,app}$. The apparent factor represents developing-flow pressure demand, including momentum-flux change as well as wall shear. $\\Delta p_{Shah,impl,i}$ uses $f_{D,app,i}$ in Equation~\\ref{eq:pressure-closures}; $\\ell_i$ identifies ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 184,
+      "matched": [
+        "Numeric bounds will"
+      ],
+      "context": "g the same observations, allowed input uncertainty and initial-state treatment. Numeric bounds will be fixed for the selected case from physical definitions, the applicable source range and independent information before fitting. Geometry and material-propert",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 193,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "elt/film law with $a_h$. & CFD wall heat and compatible wall/bulk temperatures; heated measurements assess the predicted response. Retain a change only when it improves the selected output beyond reference uncertainty.\\\\\\addlinespace",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 204,
+      "matched": [
+        "target error tolerance"
+      ],
+      "context": "al and balance checks and predicts the separate assessment condition within the target error tolerance. Among candidates that pass, the comparison will prefer fewer estimated parameter groups and retained states; disagreements between those counts and runtime wi",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 206,
+      "matched": [
+        "forecast"
+      ],
+      "context": ", or obtained at the expense of a failed balance, rejects the candidate for the forecast task.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 208,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Reduce CFD and compare the same physical quantities}\\label{subsec:cfd-reduction}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 209,
+      "matched": [
+        "pressure demand"
+      ],
+      "context": "definitions. Face mass and enthalpy rates, cell density, wall heat and regional pressure demand are compared before whole-loop output error. This cell-by-cell comparison exposes regional errors otherwise able to cancel in a single outlet temperature. Syst",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 229,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Connect the prediction to each measurement}\\label{subsec:temperature-observation}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/03_methods.tex",
+      "line": 230,
+      "matched": [
+        "velocity-weighted"
+      ],
+      "context": "ile a reduced fluid state represents a section quantity such as an area mean. A velocity-weighted mean governing transported heat can differ from both the area mean and the probe reading. A surface thermocouple observes the wall after heat has crossed the i",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 240,
+      "matched": [
+        "heated measurements"
+      ],
+      "context": "be distinguished from a change in heat transport. The final comparison will use heated measurements with the installed observation definitions.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 242,
+      "matched": [
+        "inference--prediction loop"
+      ],
+      "context": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 242,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Estimate parameters and close the inference--prediction loop}\\label{subsec:parameter-learning}\\label{subsec:inference-forward}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 252,
+      "matched": [
+        "inverse/forward meaning"
+      ],
+      "context": "and predict a different complete operating condition. Reconstruction checks the inverse/forward meaning; the separate condition assesses prediction.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 254,
+      "matched": [
+        "forecast"
+      ],
+      "context": "red fluid temperature can assess the wall calculation, but a separate-condition forecast must solve the fluid temperature from the applied heating, cooling and ambient inputs~\\cite[Sec.~3]{hu2021samTheory}.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 264,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Predict transients and establish the system-model operating range}\\label{subsec:transients}\\label{subsec:model-to-sam}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 265,
+      "matched": [
+        "forecast"
+      ],
+      "context": "tions driven by measured fluid temperature can test wall response, while a full forecast solves the fluid temperature from its own inputs and balances.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 265,
+      "matched": [
+        "will state whether"
+      ],
+      "context": "nge. Fluid and participating solid energy storage are retained. The calculation will state whether circulation follows a justified sequence of steady equilibria or a time-dependent momentum balance. The first treatment omits flow inertia; the second requires",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 267,
+      "matched": [
+        "forecast"
+      ],
+      "context": "sions will be documented separately from portable closure definitions, before a forecast depends on an unsupported feature. Code selection will depend on the required closure interfaces, liquid-flow regime, cooling boundaries, numerical behavior an",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/03_methods.tex",
+      "line": 273,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Assess predictions, uncertainty and transfer}\\label{subsec:model-assessment}\\label{subsec:uncertainty-applicability}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 274,
+      "matched": [
+        "forecast"
+      ],
+      "context": "he conventional physical baseline and a simple persistence or one-time-constant forecast where appropriate~\\cite{oliver2014unobserved}.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/03_methods.tex",
+      "line": 274,
+      "matched": [
+        "tolerance will"
+      ],
+      "context": "ervation locations, horizon, allowed inputs and prediction-error tolerance. The tolerance will reflect the operating decision and the measurement/reference resolution. Candidate models will share the same information and freedom to adjust uncertain input",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 282,
+      "matched": [
+        "forecast"
+      ],
+      "context": "puts and wall/surface relations will accompany the regional rates. An empirical forecast trained on the same development records will provide an additional comparison with the physical model, using the same available inputs, observation targets and",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 284,
+      "matched": [
+        "forecast"
+      ],
+      "context": "native observation/input assumptions will identify which uncertainty drives the forecast~\\cite{jcgm2011vectorcovariance,jcgm2020measurementmodels}.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "7_meaning",
+      "file": "sections/outline/03_methods.tex",
+      "line": 284,
+      "matched": [
+        "sampling will"
+      ],
+      "context": "and learned parameters will propagate uncertainty to the requested outputs. The sampling will be increased until the reported output ranges are stable at the declared resolution, and compared with local sensitivity propagation. Parameter profiles and al",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/03_methods.tex",
+      "line": 286,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ate the tested geometry and dimensionless ranges, coefficients, uncertainty and forecast errors for each paired comparison.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 1,
+      "matched": [
+        "\\section{"
+      ],
+      "context": "\\section{Research Plan, Risks, and Deliverables}\\label{sec:research-questions-aims-and-staged-goals}\\label{sec:work-plan-and-deliverables}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 3,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Sequence and completion criteria}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 8,
+      "matched": [
+        "forecast"
+      ],
+      "context": "changes the observations can distinguish and which improve a separate-condition forecast.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 18,
+      "matched": [
+        "refinement and assessment checks"
+      ],
+      "context": "ions, rate windows and settling bands are explicit; completed trajectories meet refinement and assessment checks.\\\\\\addlinespace",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 19,
+      "matched": [
+        "forecast"
+      ],
+      "context": "perating range, prediction error, uncertainty and runtime support the specified forecast.\\\\\\bottomrule",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 23,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Parallel work and the twelve-month schedule}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "interface example"
+      ],
+      "context": " inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ust expose the required closure inputs before it can supply a closure-dependent forecast; SAM is one candidate interface example, with code selection still open. The schedule in Table~\\ref{tab:schedule} makes the dependencies and overlaps explicit.",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 24,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "assessment can progress in parallel, but they meet at defined dependencies. Dr.~Luciano's forthcoming campaign supplies the planned physical records; physical inference begins after the relevant heater, coolant and ambient inputs and installation ",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 30,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "and inference & Prepare input/channel requirements and reconstruction under Dr.~Luciano's plan. & As campaign records arrive, estimate closure groups and reserve separate tests. & Joint steady/transient assessment. & Final observation and uncertai",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 37,
+      "matched": [
+        "forecast"
+      ],
+      "context": "r and observation comparisons; the study will measure its cost for the selected forecast. CFD extraction and new high-fidelity calculations require scheduled computing resources and source outputs with documented inputs, numerical sensitivity and b",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 39,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Risks and fallback decisions}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 40,
+      "matched": [
+        "Luciano"
+      ],
+      "context": "ion information. Input and observation requirements will be reconciled with Dr.~Luciano's plan before selecting development and assessment conditions. While acquisition is pending, existing TAMU and thermal-network work can establish the reduction",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 42,
+      "matched": [
+        "forecast"
+      ],
+      "context": "ation ranges and facility material limits are also required before an operating forecast can support a limit warning. The operating comparison will use the installed equipment ratings alongside the material-property calculation intervals. Limit war",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "2_actions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 48,
+      "matched": [
+        "transferred product"
+      ],
+      "context": "VCU and ACU may require different coefficients or closure forms. The transferred product is first the reduction, observation and assessment procedure. Geometry, properties, heating/cooling and observation differences determine whether a coefficient",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 50,
+      "matched": [
+        "\\subsection{"
+      ],
+      "context": "\\subsection{Operational demonstration and expected impact}",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "forecast",
+        "forecasts",
+        "forecast",
+        "forecast"
+      ],
+      "context": "and timing requirements are met. It will estimate the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/c",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "6_decisions",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "stated horizon"
+      ],
+      "context": "e the current thermal state and forecast candidate heater/cooler changes over a stated horizon. The display will present fluid and pipe temperature extrema with their locations, circulation, heating/cooling rates and settling time with uncertainty. Regio",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "9_names",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 51,
+      "matched": [
+        "Ben Booth",
+        "NeutronOS",
+        "recorded replay",
+        "live measurements"
+      ],
+      "context": "With Ben Booth and NeutronOS, the selected model will be connected first to a recorded replay and then to live measurements when the input and timing requirements are met. It",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 53,
+      "matched": [
+        "forecasts"
+      ],
+      "context": "rediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to the relations used in a practical",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "4_headings",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 53,
+      "matched": [
+        "informative experiments",
+        "clearer operating"
+      ],
+      "context": "ntended decision. For TRIDENT, the resulting prediction procedure supports more informative experiments and clearer operating forecasts. For nuclear thermal-hydraulic modeling, it provides a reproducible way to connect sparse measurements and detailed fields to t",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    },
+    {
+      "category": "3_terminology",
+      "file": "sections/outline/04_aims_plan.tex",
+      "line": 57,
+      "matched": [
+        "forecast"
+      ],
+      "context": "certainty-and-operator-interfaces}\\topiclabel{actionable-estimate-diagnosis-and-forecast}\\topiclabel{communicate-uncertainty-and-absent-information}\\topiclabel{collaborative-result-data-contract}\\topiclabel{later-operating-capabilities-and-added-ph",
+      "disposition": "needs contextual review; match is not a defect verdict"
+    }
+  ]
+}

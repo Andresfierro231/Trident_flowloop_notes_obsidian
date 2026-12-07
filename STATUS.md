@@ -67,3 +67,7 @@ tasks; the proposal's agent status owns manuscript claims.
 - OPS-012 method-clarity amendment / December2: author-requested action/purpose/decision check, concrete criteria and consolidated qualifications added to trident-writing. Applied to the proposal with preserved before-text; author acceptance and scientific assessment remain separate. Handoff: `X.Chat/05_handoffs/2026-12-02_OPS-012_writing_method_clarity.md`. Git/Box verification is recorded outside notes by the publication receipt.
 
 - OPS-016 / Mac: reconciled Box, Projects and GitHub; canonical owner is the real Box `Trident_FlowLoop_Notes` folder, Git database outside Box. See the December 4 handoff and external verification receipt.
+
+## December 7 — Cole feedback analysis and writing rules
+
+Writer owns [feedback inventory and implementation plan](X.Reference/phD_goals/Codex_refined/2026/12/07/cole_feedback_revision_plan/README.md): exact source preserved; general rules installed in writing/manuscript skills and agent routes. Manuscript tasks W01–W16 remain planned; no scientific execution. Git commit/checks are recorded in the task support receipt. December 4 single-Box-worktree workflow applies: after remote push, Mac must pull at a clean checkpoint; remote export over the live tree is prohibited.
