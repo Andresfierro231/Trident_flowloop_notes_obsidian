@@ -23,6 +23,9 @@ Use [WRITING_SKILLS.md](WRITING_SKILLS.md) to choose other guidance as needed:
 - Author feedback: [review and workshop](references/review-and-workshop.md).
 
 Establish question, supported claim and evidence before substantial drafting.
+After a major rewrite, explicitly perform the paragraph-purpose and sentence-coherence
+pass in the engineering-writing rules. Keep a brief working reverse outline outside
+the manuscript; check each sentence's role, connection and need at this point.
 Use the citation map; distinguish source statements, interpretation, proposed
 tests and implemented/assessed methods. Abstract matches do not verify citations.
 Unavailable support narrows wording or leaves an explicit internal question.

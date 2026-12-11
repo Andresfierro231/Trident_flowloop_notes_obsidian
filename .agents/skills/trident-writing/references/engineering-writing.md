@@ -6,6 +6,26 @@ appendices and captions. The document owner still controls scope and format.
 Read this reference when drafting or materially revising engineering prose;
 compile-only work does not require a prose review.
 
+## Paragraph purpose and coherence — author direction December 11, 2026
+
+Before drafting a paragraph, identify its central idea and why the reader needs
+it at that point in the argument. Every sentence must develop that idea through
+a claim, evidence, explanation, qualification or necessary transition. Check:
+
+- What am I trying to convey with this paragraph?
+- What purpose does this sentence serve?
+- How does it build upon the preceding discussion?
+- Why does the reader need this information here?
+
+After a major rewrite, explicitly schedule and perform a separate paragraph-purpose
+and sentence-coherence pass before delivery. State each paragraph's job in a short
+working reverse outline, inspect how consecutive sentences connect, and revise
+jumps, repetition, unsupported detours and material introduced before its need.
+A connective word alone does not repair a missing logical step. Keep that working
+analysis outside the rendered manuscript; report completion and remaining content
+questions without claiming author approval. For small edits, apply the questions
+locally rather than imposing a chapter-wide review ritual.
+
 ## Build the technical argument
 
 Start with the engineering objective and the decision the work supports. Explain
