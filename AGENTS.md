@@ -1,7 +1,8 @@
 # Trident writer and literature notes — agent instructions
 
-For major engineering rewrites, explicitly perform the paragraph-purpose and
-sentence-coherence pass in the canonical engineering-writing rules before delivery.
+The purposeful writing rule is a default, high-priority requirement for engineering
+writing. Apply it while drafting/revising; after major rewrites explicitly perform
+its sentence-by-sentence coherence review before delivery.
 Identify each paragraph's central idea and check every sentence's purpose,
 connection to the preceding discussion and need at this point. Keep the working
 reverse outline outside the rendered manuscript. Author direction: December11,2026.

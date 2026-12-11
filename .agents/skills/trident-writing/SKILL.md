@@ -5,6 +5,10 @@ description: "Draft or edit research prose, remove empty AI phrasing, plan paper
 
 # Research writing
 
+The **purposeful writing rule** is a default, high-priority author requirement.
+Apply its four questions while drafting and revising, and perform the explicit
+sentence-by-sentence coherence review after major rewrites.
+
 Resolve document owner, reader and requested change. Preserve author text/comments
 and use the owner’s source, case and bibliography records. Writing authorizes no
 new research, other-owner edits or stronger claims.
@@ -23,8 +27,8 @@ Use [WRITING_SKILLS.md](WRITING_SKILLS.md) to choose other guidance as needed:
 - Author feedback: [review and workshop](references/review-and-workshop.md).
 
 Establish question, supported claim and evidence before substantial drafting.
-After a major rewrite, explicitly perform the paragraph-purpose and sentence-coherence
-pass in the engineering-writing rules. Keep a brief working reverse outline outside
+After a major rewrite, explicitly perform the purposeful-writing
+review in the engineering-writing rules. Keep a brief working reverse outline outside
 the manuscript; check each sentence's role, connection and need at this point.
 Use the citation map; distinguish source statements, interpretation, proposed
 tests and implemented/assessed methods. Abstract matches do not verify citations.

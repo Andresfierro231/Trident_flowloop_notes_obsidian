@@ -6,7 +6,11 @@ appendices and captions. The document owner still controls scope and format.
 Read this reference when drafting or materially revising engineering prose;
 compile-only work does not require a prose review.
 
-## Paragraph purpose and coherence — author direction December 11, 2026
+## Purposeful writing rule — default, high-priority author requirement
+
+Apply this rule by default throughout drafting, revision and review. Treat it as a
+high-priority writing requirement, not an optional check reserved for major rewrites.
+It does not override scientific accuracy, source evidence or author-text protections.
 
 Before drafting a paragraph, identify its central idea and why the reader needs
 it at that point in the argument. Every sentence must develop that idea through
@@ -17,8 +21,8 @@ a claim, evidence, explanation, qualification or necessary transition. Check:
 - How does it build upon the preceding discussion?
 - Why does the reader need this information here?
 
-After a major rewrite, explicitly schedule and perform a separate paragraph-purpose
-and sentence-coherence pass before delivery. State each paragraph's job in a short
+After a major rewrite, explicitly schedule and perform a separate purposeful-writing
+review before delivery. State each paragraph's job in a short
 working reverse outline, inspect how consecutive sentences connect, and revise
 jumps, repetition, unsupported detours and material introduced before its need.
 A connective word alone does not repair a missing logical step. Keep that working
